@@ -22,6 +22,7 @@ Validado = rodou, com log. Não validado = registro de leitura, marcado.
 | 02 | [02-triagem-candidatas](02-triagem-candidatas.md) | 289 papers triados: 11 passam nos quatro critérios, com fila ordenada e motivo de exclusão dos outros |
 | 03 | [03-espaco-g2-MI-vs-DM](03-espaco-g2-MI-vs-DM.md) | **RESULTADO.** Área zero em g2 (MI, 1710.03096) não se cumpre: 3,45σ interno→externo. Mas a assimetria com o teste invertido (1,48σ) mostra que o número é dominado por viés de extrapolação com 3 pontos internos. Kill criteria definido |
 | 04 | [04-loop-verificador-exato](04-loop-verificador-exato.md) | **RESULTADO.** Arquitetura gerador/verificador exato/loop com ilhas sobre códigos binários A(n,d). Certificador dual em aritmética racional: 41/41 válidos, 19/41 apertados, 0 violações. Delsarte de 1ª ordem é pior que a literatura publicada em 20/20 casos abertos. Loop evolutivo verifica tudo e alcança 20–54% do ótimo: o gargalo é o gerador, não o verificador |
+| 05 | [05-gerador-algebrico](05-gerador-algebrico.md) | **RESULTADO.** Passo 1 executado e **reprovado no próprio critério**: 5 operadores algébricos corretos (Hamming, simplex, Reed–Muller, Golay, produto) + BCH validado, reproduzem 36/88 = 41% da tabela de Brouwer, razão média 0,517. n ≤ 16: 88%; n ≥ 17: 13%. BCH não move nada (n=31 fora da faixa). Encurtamento ingênuo destrói o código (razão 0,016). 5 bugs de implementação encontrados pela própria medição |
 
 ## Tripé de validação (`scripts/tripe.py`)
 

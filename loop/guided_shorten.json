@@ -1,0 +1,55 @@
+{
+ "rows": [
+  {
+   "n": 15,
+   "d": 8,
+   "lb": 16,
+   "size": 4,
+   "ratio": 0.25,
+   "name": "guided(bch(m=5,d>=6),n->15)",
+   "reached": false
+  },
+  {
+   "n": 16,
+   "d": 8,
+   "lb": 32,
+   "size": 4,
+   "ratio": 0.125,
+   "name": "guided(bch(m=5,d>=6),n->16)",
+   "reached": false
+  },
+  {
+   "n": 17,
+   "d": 8,
+   "lb": 36,
+   "size": 8,
+   "ratio": 0.2222,
+   "name": "guided(bch(m=5,d>=6),n->17)",
+   "reached": false
+  },
+  {
+   "n": 18,
+   "d": 8,
+   "lb": 64,
+   "size": 8,
+   "ratio": 0.125,
+   "name": "guided(bch(m=5,d>=6),n->18)",
+   "reached": false
+  },
+  {
+   "n": 19,
+   "d": 8,
+   "lb": 128,
+   "size": 16,
+   "ratio": 0.125,
+   "name": "guided(bch(m=5,d>=6),n->19)",
+   "reached": false
+  }
+ ],
+ "summary": {
+  "n_cells": 5,
+  "n_reached": 0,
+  "frac": 0.0,
+  "mean_ratio": 0.1694
+ }
+}
