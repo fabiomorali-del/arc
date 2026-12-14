@@ -1,2 +1,0 @@
-retry 1 for all:"quantum reference frame": HTTP Error 429: Too Many Requests
-retry 2 for all:"quantum reference frame": HTTP Error 429: Unknown Error
