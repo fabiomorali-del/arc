@@ -19,7 +19,8 @@ Validado = rodou, com log. Não validado = registro de leitura, marcado.
 | # | Documento | O que contém |
 |---|---|---|
 | 01 | [01-teste-piso-aceleracao-SPARC](01-teste-piso-aceleracao-SPARC.md) | **RESULTADO.** QMI de Gillot (2507.11524) refutada como descrição da RAR: piso rígido em 1,8e-11 excluído por 124 pontos a >3σ (pior 38σ); ajuste QMI perde para MOND por Δχ²=12 088 |
-| 02 | arxiv_scan.json / arxiv_scan2.json | 37 queries, 289 papers únicos coletados em 2026-12-14 |
+| 02 | [02-triagem-candidatas](02-triagem-candidatas.md) | 289 papers triados: 11 passam nos quatro critérios, com fila ordenada e motivo de exclusão dos outros |
+| 03 | [03-espaco-g2-MI-vs-DM](03-espaco-g2-MI-vs-DM.md) | **RESULTADO.** Área zero em g2 (MI, 1710.03096) não se cumpre: 3,45σ interno→externo. Mas a assimetria com o teste invertido (1,48σ) mostra que o número é dominado por viés de extrapolação com 3 pontos internos. Kill criteria definido |
 
 ## Tripé de validação (`scripts/tripe.py`)
 
