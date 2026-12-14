@@ -125,13 +125,57 @@ n=13 R=1 duplicado=    970 ->     951 tabela=[598,704] cobre=True   79.5s  pior 
 
 **Por que a duplicação não basta:** a tabela real tem razão `UB(n+1)/UB(n) ≈ 1.25–1.6`, bem abaixo de 2. A duplicação é ótima só quando o código é **perfeito** (Hamming, n=2^r−1). Para as células abertas é preciso *estender* explorando a estrutura da bola, não dobrar.
 
+## Camada 1c — lifting: previsão 4 FALSIFICADA (`cover/lift.py`)
+
+Tentativa de fechar o fator 1,033 de n=10 sem duplicar. O raciocínio: `{c‖0}` cobre toda a metade `v=0` e parte da `v=1`; acrescentar só o necessário para o anel residual deveria custar menos que `|C|` extra.
+
+**Erro de premissa, pego pelo verificador (não por mim):** escrevi "`(c,0)` cobre `(w,1)` sse `d(c,w) ≤ R`". Falso — `d((c,0),(w,1)) = d(c,w)+1`, logo só vale `d(c,w) ≤ R−1`. Teste isolado:
+
+```
+n=3, c=0, w=011, R=1
+d(c,w) = 2
+d((c,0),(w,1)) = 3      > R
+=> (c,0) NAO cobre (w,1)
+```
+
+Corrigida a premissa e removido o teto artificial de 200 passos, o lifting passa a produzir códigos **válidos** — e o resultado é que ele perde da duplicação em todos os níveis:
+
+```
+n=10 ring=  450 added=  71 total=  133 tabela=[107,120]  cobre=True  0.0s
+n=11 ring=  891 added= 133 total=  266 tabela=[180,192]  cobre=True  0.1s
+n=12 ring= 1782 added= 251 total=  517 tabela=[342,380]  cobre=True  0.4s
+n=13 ring= 3579 added= 482 total=  999 tabela=[598,704]  cobre=True  1.8s
+n=14 ring= 7193 added= 911 total= 1910 tabela=[1172,1408] cobre=True 7.4s
+```
+
+| n | duplicação | lifting | UB | vencedor |
+|---|---|---|---|---|
+| 10 | **124** | 133 | 120 | duplicação |
+| 11 | **248** | 266 | 192 | duplicação |
+| 12 | **485** | 517 | 380 | duplicação |
+| 13 | **951** | 999 | 704 | duplicação |
+
+**Por que falhou, medido:** `|anel| ≈ 7·|C|`, então `added ≈ 2·|C|` — o lifting paga `3×|C|` onde a duplicação paga `2×|C|`. A intuição "o anel é pequeno" era falsa por um fator de 7.
+
+**Lição:** o lifting só compensaria se o anel residual fosse `o(|C|)`. Para códigos de cobertura de raio 1 ele é `Θ(|C|)`. Não insisto sem um argumento de que o anel encolhe.
+
 ## Falsificabilidade
 
 1. ~~Se o warm start for o fator decisivo, `n=10` deve chegar a ≤ 125.~~ **Confirma­do:** `n=10 → 124` via duplicação da semente de n=9. Mas 124 > 120: o warm start é necessário, não suficiente.
 2. Se o limitante é diversidade e não orçamento, semear as ilhas com o código de `n=9` estendido deve superar o aleatório. **Confirmado** (124 vs 131 aleatório).
 3. Se a duplicação aproxima o UB dentro de 5%, ela é a peça certa. **Falsificado:** 124/120 = 1,033 (dentro de 5%, mas ainda acima) e piora em n=11 (248/192 = 1,29). A duplicação é ótima só para Hamming perfeito.
-4. **Aberto:** estender por "levantamento" (lift — adicionar coordenada e manter só as palavras que preservam a cobertura) em vez de duplicar deve fechar o fator 1,033 em n=10. Teste: construir `lift(C, n→n+1)` com poda exata e medir.
-5. **Aberto:** um gerador que use a estrutura da bola (cada palavra cobre V(n,R) palavras, e faltam ≤ V(n,R)/2 após a duplicação) deve bater 120 em n=10 se o teto for de algoritmo, não de hardware.
+4. ~~**Aberto:** estender por "levantamento" (lift) deve fechar o fator 1,033 em n=10.~~ **Falsificado:** lifting dá 133 vs 124 da duplicação; paga 3×|C| onde a duplicação paga 2×|C|, porque |anel| ≈ 7|C|.
+5. **Aberto:** um gerador que use a estrutura da bola (cada palavra cobre V(n,R) palavras) deve bater 120 em n=10 se o teto for de algoritmo, não de hardware.
+6. ~~**Aberto e barato:** minar o código de 124 em n=10.~~ **Falsificado por medição direta:** a duplicação produz 62 pares completos `(c‖0, c‖1)`; cada bola tem 11 pontos e as duas se cruzam em exatamente 2 — desperdício de 9,1% por par. Para minerar seria preciso substituir 2 palavras por 1 que cubra 20 pontos, mas o máximo de uma bola é 11. Impossível por construção, não por orçamento.
+
+```
+palavras=124  bases=62  pares_completos=62  cover_ok=True
+bola de (c,0): 11 pontos   bola de (c,1): 11 pontos
+interseccao = 2 pontos ({(c,0),(c,1)})
+uniao cobre 20 de 22 pontos -> desperdicio 2 pontos por par (9,1%)
+```
+
+**E isso fecha a questão:** a duplicação é localmente ótima no nível de par. O fator 1,033 de n=10 contra o UB publicado **não está na duplicação** — está no fato de que o ótimo de n=9 (62) não é o objeto certo para estender. A tabela de Kéri chega a 120 por um caminho que não preserva a estrutura de n=9.
 
 ## Onde a fronteira está agora
 
