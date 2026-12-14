@@ -1,7 +1,7 @@
 # 02 — Triagem: 289 papers, o que dá para testar hoje
 
 Data: 2026-12-14. Fonte: `docs/arXiv_raw_scan.json` + `docs/arXiv_raw_scan2.json`
-(37 queries, 289 papers únicos, coletados via API do arXiv).
+(40 queries, 289 papers únicos, coletados via API do arXiv).
 
 ## Critério de triagem
 
