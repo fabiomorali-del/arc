@@ -1,0 +1,1027 @@
+{
+ "many_interacting_worlds": [
+  {
+   "id": "2006.11027v2",
+   "date": "2020-06-19",
+   "title": "Optimal Bounds in Normal Approximation for Many Interacting Worlds",
+   "abs": "In this paper, we use Stein's method to obtain optimal bounds, both in Kolmogorov and in Wasserstein distance, in the normal approximation for the empirical distribution of the ground state of a many-interacting-worlds harmonic oscillator proposed by Hall, Deckert, and Wiseman [Phys. Rev. X. (2014)]. Our bounds on the Wasserstein distance solve a conjecture of McKeague and Levin [Ann. Appl. Probab. (2016)].",
+   "cats": "math.PR"
+  },
+  {
+   "id": "1606.06618v2",
+   "date": "2016-06-21",
+   "title": "Stein's method, many interacting worlds and quantum mechanics",
+   "abs": "Hall, Deckert and Wiseman (2014) recently proposed that quantum theory can be understood as the continuum limit of a deterministic theory in which there is a large, but finite, number of classical \"worlds.\" A resulting Gaussian limit theorem for particle positions in the ground state, agreeing with quantum theory, was conjectured in Hall, Deckert and Wiseman (2014) and proven by McKeague and Levin (2016) using Stein's method. In this article we propose new connections between Stein's method and Many Interacting Worlds (MIW) theory. In particular, we show that quantum position probability densities for higher energy levels beyond the ground state arise as distributional fixed points in a new generalization of Stein's method. These are then used to obtain a rate of distributional convergence for conjectured particle positions in the first energy level above the ground state to the (two-sided) Maxwell distribution; new techniques must be developed for this setting where the usual \"density approach\" Stein solution (see Chatterjee and Shao (2011)) has a singularity.",
+   "cats": "math.PR"
+  },
+  {
+   "id": "2212.09020v3",
+   "date": "2022-12-18",
+   "title": "An Extension of Many-Interacting-Worlds Method on Non-Guassian Model",
+   "abs": "Discussions about whether quantum theory is determinism or indeterminism has lasted for a century. A new approach to standard quantum mechanics called many-interacting-worlds method based on many-worlds interpretation and de Broglie-Bohm mechanics provided the possibility to demonstrate probability from deterministic universe.The many-interacting-worlds method has been proved successful in the ground state of harmonic oscillator. In this article we extend this method to one dimensional Coulomb potential and construct a corresponding empirical density function. We also provide a theoretical proof of the convergence of density function. Our numerical simulation of one dimensional Coulomb potential in the first excited state obtains the consistent result with standard quantum mechanics and shows the applicability of many-interacting-worlds method. This research provides the possibility to extend many-interacting-worlds method to non-Gaussian quantum systems.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1709.09880v4",
+   "date": "2017-09-28",
+   "title": "Computational applications of the Many Interacting Worlds interpretation of quantum mechanics",
+   "abs": "While historically many quantum mechanical simulations of molecular dynamics have relied on the Born-Oppenheimer approximation to separate electronic and nuclear behavior, recently a lot of interest has arisen towards quantum effects in nuclear dynamics as well. Due to the computational difficulty of solving the Schroedinger equation in full, these effects are often treated with approximate quasi-classical methods. In this paper we present a new algorithm to tackle these problems, using an extension to the Many Interacting Worlds approach to quantum mechanics. This technique uses a kernel function to rebuild the probability density and therefore, at a difference with the approximation presented in the original paper, can be naturally extended to n-dimensional systems. This opens up the possibility of performing quantum ground state searches with steepest descent methods as well as real time quantum molecular dynamics simulations. The behavior of the algorithm is studied in different potentials and numbers of dimensions and compared both to the original approach and to exact Schroedinger equation solutions whenever possible.",
+   "cats": "quant-ph,physics.comp-ph"
+  },
+  {
+   "id": "1807.01568v2",
+   "date": "2018-07-04",
+   "title": "Nonlocality in Bell's theorem, in Bohm's theory, and in Many Interacting Worlds theorising",
+   "abs": "'Locality' is a fraught word, even within the restricted context of Bell's theorem. As one of us has argued elsewhere, that is partly because Bell himself used the word with different meanings at different stages in his career. The original, weaker, meaning for locality was in his 1964 theorem: that the choice of setting by one party could never affect the outcome of a measurement performed by a distant second party. The epitome of a quantum theory violating this weak notion of locality (and hence exhibiting a strong form of nonlocality) is Bohmian mechanics. Recently, a new approach to quantum mechanics, inspired by Bohmian mechanics, has been proposed: Many Interacting Worlds. While it is conceptually clear how the interaction between worlds can enable this strong nonlocality, technical problems in the theory have thus far prevented a proof by simulation. Here we report significant progress in tackling one of the most basic difficulties that needs to be overcome: correctly modelling wavefunctions with nodes.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2605.30124v1",
+   "date": "2026-05-28",
+   "title": "Simulation of smooth models of potentials with singular point using Many-Interacting-Worlds Method",
+   "abs": "The deterministic many-interacting-worlds method proposed in 2014 showed potential among the numerous interpretation of quantum mechanics. The successful application of this method in harmonic oscillator has been promoted for a long time. In this article we continue the idea about using this method to solve some bounded systems different from harmonic oscillator potential and extend to 2 dimension cases. We focus on the potential with singularity like coulomb potential and finite trap potential by some asymptotic smooth method. The numerical simulation mainly based on the dynamical algorithm proposed in many-interacting-worlds method will be used to approach the stationary states of given systems. Our results shows the consistency to the matrix Numerov method in standard quantum mechanics in solving bounded systems and provides the possibility to solve more complex systems.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1712.01918v3",
+   "date": "2017-12-05",
+   "title": "Eigenstates in the Many Interacting Worlds approach: Ground states in 1D and 2D and excited states in 1D (long version)",
+   "abs": "Recently the Many-Interacting-Worlds (MIW) approach to a quantum theory without wave functions was proposed. This approach leads quite naturally to numerical integrators of the Schrödinger equation. It has been suggested that such integrators may feature advantages over fixed-grid methods for higher numbers of degrees of freedom. However, as yet, little is known about concrete MIW models for more than one spatial dimension and/or more than one particle. In this work we develop the MIW approach further to treat arbitrary degrees of freedom, and provide a systematic study of a corresponding numerical implementation for computing one-particle ground and excited states in one dimension, and ground states in two spatial dimensions. With this step towards the treatment of higher degrees of freedom we hope to stimulate their further study.",
+   "cats": "quant-ph,physics.chem-ph,physics.comp-ph"
+  },
+  {
+   "id": "2401.15512v1",
+   "date": "2024-01-27",
+   "title": "Higher energy state approximations in the `Many Interacting Worlds' model",
+   "abs": "In the `Many Interacting Worlds' (MIW) discrete Hamiltonian system approximation of Schrödinger's wave equation, introduced in \\cite{hall_2014}, convergence of ground states to the Normal ground state of the quantum harmonic oscillator, via Stein's method, in Wasserstein-$1$ distance with rate $\\mathcal{O}(\\sqrt{\\log N}/N)$ has been shown in McKeague-Levin (2016), Chen-Thanh (2023), McKeague-Swan (2023). In this context, we construct approximate higher energy states of the MIW system, and show their convergence with the same rate in Wasserstein-$1$ distance to higher energy states of the quantum harmonic oscillator. In terms of techniques, we apply the `differential equation' approach to Stein's method, which allows to handle behavior near zeros of the higher energy states.",
+   "cats": "math-ph,math.PR"
+  }
+ ],
+ "pilot_wave_hydro": [
+  {
+   "id": "2411.14996v2",
+   "date": "2024-11-22",
+   "title": "Non-resonant effects in pilot-wave hydrodynamics",
+   "abs": "Pilot-wave hydrodynamics concerns the dynamics of 'walkers,' droplets walking on a vibrating bath, and has provided the basis for the burgeoning field of hydrodynamic quantum analogs. We here explore a theoretical model of pilot-wave hydrodynamics that relaxes the simplifying assumption of resonance between the droplet and its pilot wave, specifically the assumption of a fixed impact phase between the bouncing drop and its wave field. The model captures both the vertical and horizontal dynamics of the drop, allowing one to examine non-resonant effects for both free and constrained walkers. The model provides new rationale for a number of previously reported but poorly understood features of free walker motion in pilot-wave hydrodynamics, including colinear swaying at the onset of motion, intermittent walking, and chaotic speed oscillations, all of which are accompanied by sporadic changes in the impact phase of the bouncing drop. The model also highlights the degeneracy in the droplets' vertical dynamics, specifically, the possibility of two distinct bouncing phases and of switching between the two. Consideration of this degeneracy is critical to understanding the droplet dynamics and statistics emerging in confined geometries at high memory and the interaction of walking droplets with standing Faraday waves.",
+   "cats": "physics.flu-dyn,nlin.CD"
+  },
+  {
+   "id": "2205.10628v1",
+   "date": "2022-05-21",
+   "title": "Real surreal trajectories in pilot-wave hydrodynamics",
+   "abs": "In certain instances, the particle paths predicted by Bohmian mechanics are thought to be at odds with classical intuition. A striking illustration arises in the interference experiments envisaged by Englert, Scully, Süssmann and Walther, which lead the authors to claim that the Bohmian trajectories can not be real and so must be `surreal'. Through a combined experimental and numerical study, we here demonstrate that individual trajectories in the hydrodynamic pilot-wave system exhibit the key features of their surreal Bohmian counterparts. These real surreal classical trajectories are rationalized in terms of the system's non-Markovian pilot-wave dynamics. Our study thus makes clear that the designation of Bohmian trajectories as surreal is based on misconceptions concerning the limitations of classical dynamics and a lack of familiarity with pilot-wave hydrodynamics.",
+   "cats": "quant-ph,physics.flu-dyn"
+  },
+  {
+   "id": "2512.21263v1",
+   "date": "2025-12-24",
+   "title": "Observation of the Aharonov-Bohm Effect in Pilot-Wave Hydrodynamics",
+   "abs": "We report the results of an experimental study of an analog of the Aharonov-Bohm (AB) effect achieved with the hydrodynamic pilot-wave system. A walking droplet is confined to an annular cavity that encircles a shielded vortex, but lies outside its range of direct influence. While there is no vortex-induced flow in the immediate vicinity of the droplets, the vortex modifies the droplet's spatially extended pilot-wave field that guides its motion, producing a vortex-dependent bias in the droplet's orbital speed. High-speed tracking and delay-embedding reconstructions yield Wigner-like phase-space distributions for this hydrodynamic system that exhibits a rigid, flux-dependent translation, providing a force-free, gauge-like realization of an AB-type phase.",
+   "cats": "physics.flu-dyn,quant-ph"
+  },
+  {
+   "id": "2208.08940v2",
+   "date": "2022-08-18",
+   "title": "A platform for investigating Bell correlations in pilot-wave hydrodynamics",
+   "abs": "Since its discovery in 2005, the hydrodynamic pilot-wave system has provided a concrete macroscopic realization of wave-particle duality and concomitant classical analogs of a growing list of quantum effects. The question naturally arises as to whether this system might support statistical states that violate Bell's inequality, and so yield a classical analog of quantum entanglement. We here introduce a new platform for addressing this question, a numerical model of coupled bipartite tunneling in the hydrodynamic pilot-wave system. We demonstrate that, under certain conditions, the Bell inequality is violated in a static Bell test owing to correlations induced by the wave-mediated coupling between the two subsystems. The establishment of non-factorizable states with two spatially separated classical particles introduces the possibility of novel forms of quantum-inspired classical computing.",
+   "cats": "physics.flu-dyn,quant-ph"
+  },
+  {
+   "id": "2611.40334v1",
+   "date": "2026-11-30",
+   "title": "Looped trajectories in triple-slit diffraction with pilot-wave hydrodynamics",
+   "abs": "In pilot-wave hydrodynamics, a millimetric bouncing droplet is guided across the surface of a vibrating liquid bath by its own wave field. As this wave field encodes the history of the droplet's motion, one may view the resulting wave force as arising from a self-potential associated with the droplet's memory. Using an established theoretical model of this system, we examine droplet diffraction through a three-slit barrier and discover exotic loop trajectories of the form predicted theoretically, but not directly observable, in quantum diffraction. With our chosen geometry, 0.80% of the droplets that reach the screen loop back and cross the barrier more than once en route, threading all three apertures in turn. The loop trajectories may be rationalized in terms of the distortion of the droplet's pilot wave by the barrier, and the resulting spiral scattering of the droplet. We compare the rate of backward transport of droplets with that of a wavepacket in the Schrödinger equation, and find backward transport of comparable magnitude in the two systems.",
+   "cats": "physics.flu-dyn,math-ph"
+  },
+  {
+   "id": "2210.11767v2",
+   "date": "2022-10-21",
+   "title": "The invariant measure of a walking droplet in hydrodynamic pilot-wave theory",
+   "abs": "We study the long time statistics of a walker in a hydrodynamic pilot-wave system, which is a stochastic Langevin dynamics with an external potential and memory kernel. While prior experiments and numerical simulations have indicated that the system may reach a statistically steady state, its long-time behavior has not been studied rigorously. For a broad class of external potentials and pilot-wave forces, we construct the solutions as a dynamics evolving on suitable path spaces. Then, under the assumption that the pilot-wave force is dominated by the potential, we demonstrate that the walker possesses a unique statistical steady state. We conclude by presenting an example of such an invariant measure, as obtained from a numerical simulation of a walker in a harmonic potential.",
+   "cats": "math.PR,math-ph"
+  },
+  {
+   "id": "2410.12849v3",
+   "date": "2024-10-10",
+   "title": "Megastable quantization in generalized pilot-wave hydrodynamics",
+   "abs": "A classical particle in a harmonic potential gives rise to a continuous energy spectra, whereas the corresponding quantum particle exhibits countably infinite quantized energy levels. In recent years, classical non-Markovian wave-particle entities that materialize as walking droplets have been shown to exhibit various hydrodynamic quantum analogs, including quantization in a harmonic potential by displaying few coexisting limit cycle orbits. By considering a truncated-memory stroboscopic pilot-wave model of the system in the low dissipation regime, we obtain a classical harmonic oscillator perturbed by oscillatory non-conservative forces that displays countably infinite coexisting limit-cycle states, also known as \\emph{megastability}. Using averaging techniques in the low-memory regime, we derive analytical approximations of the orbital radii, orbital frequency and Lyapunov energy function of this megastable spectrum, and further show average energy conservation along these quantized states. Our formalism extends to a general class of self-excited oscillators and can be used to construct megastable spectrum with different energy-frequency relations.",
+   "cats": "nlin.AO,quant-ph"
+  },
+  {
+   "id": "2407.16001v2",
+   "date": "2024-07-22",
+   "title": "Single-particle diffraction with a hydrodynamic pilot-wave model",
+   "abs": "A macroscopic hydrodynamic system that couples a particle and a wave has recently renewed interest in the question as to what extent a classical system may reproduce quantum phenomena. Here we investigate single-particle diffraction with a pilot-wave model originally developed to describe the hydrodynamic system. We study single-particle interactions with a barrier and slits of increasing width by focusing on the near field. We find single-particle diffraction arising as wavelike patterns in the particles' position statistics, which we compare to the predictions of quantum mechanics. We provide a mechanism that rationalizes the diffractive behavior in our system.",
+   "cats": "physics.flu-dyn"
+  }
+ ],
+ "orchor_microtubule": [
+  {
+   "id": "quant-ph/0009089v1",
+   "date": "2000-09-21",
+   "title": "Cell Microtubules as Cavities: Quantum Coherence and Energy Transfer?",
+   "abs": "A model is presented for dissipationless energy transfer in cell microtubules due to quantum coherent states. The model is based on conjectured (hydrated) ferroelectric properties of microtubular arrangements. Ferroelectricity is essential in providing the necessary isolation against thermal losses in thin interior regions, full of ordered water, near the tubulin dimer walls of the microtubule. These play the role of cavity regions, which are similar to electromagnetic cavities of quantum optics. As a result, the formation of (macroscopic) quantum coherent states of electric dipoles on the tubulin dimers may occur. Some experiments, inspired by quantum optics, are suggested for the falsification of this scenario.",
+   "cats": "quant-ph,physics.bio-ph"
+  },
+  {
+   "id": "quant-ph/0005025v1",
+   "date": "2000-05-04",
+   "title": "Quantum Computation in Brain Microtubules? Decoherence and Biological Feasibility",
+   "abs": "The Penrose-Hameroff (`Orch OR') model of quantum computation in brain microtubules has been criticized as regards the issue of environmental decoherence. A recent report by Tegmark finds that microtubules can maintain quantum coherence for only $10^{-13}$ s, far too short to be neurophysiologically relevant. Here, we critically examine the assumptions behind Tegmark's calculation and find that: 1) Tegmark's commentary is not aimed at an existing model in the literature but rather at a hybrid that replaces the superposed protein conformations of the `Orch OR' theory with a soliton in superposition along the microtubule, 2) Tegmark predicts decreasing decoherence times at lower temperature, in direct contradiction of the observed behavior of quantum states, 3) recalculation after correcting Tegmark's equation for differences between his model and the `Orch OR' model (superposition separation, charge vs. dipole, dielectric constant) lengthens the decoherence time to $10^{-5} - 10^{-4}$ s and invalidates a critical assumption of Tegmark's derivation, 4) incoherent metabolic energy supplied to the collective dynamics ordering water in the vicinity of microtubules at a rate exceeding that of decoherence can counter decoherence effects (in the same way that lasers avoid decoherence at room temperature), and 5) phases of actin gelation may enhance the ordering of water around microtubule bundles, further increasing the decoherence-free zone by an order of magnitude and the decoherence time to $10^{-2} - 10^{-1}$ s. These revisions bring microtubule decoherence into a regime in which quantum gravity can interact with neurophysiology.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2301.12306v1",
+   "date": "2023-01-28",
+   "title": "Have underground radiation measurements refuted the Orch OR theory?",
+   "abs": "In [1] it is claimed that, based on radiation emission measurements described in [2], a certain \"variant\" of the Orch OR theory has been refuted. I agree with this claim. However, the significance of this result for Orch OR per se is unclear. After all, the refuted \"variant\" was never advocated by anyone, and it contradicts the views of Hameroff and Penrose (hereafter: HP) who invented Orch OR [3]. My aim is to get clear on this situation. I argue that it is indeed reasonable to speak of \"variants\" here. Orch OR is not a complete model of reality but a work in progress. At its core, it claims that wavefunction collapse is a real physical event that has something to do with gravity (\"OR\") and that consciousness depends on orchestrated collapses in microtubules (\"Orch\"). There are many ways one could make these base ideas precise hence many \"variants\". Furthermore, the ways that HP aim to make these ideas precise are radical and incomplete. If they don't work out, Orch OR will need to fall back on another variant. Thus, I believe the significance of [1-2] for Orch OR is that it cuts out a small class of possible variants and leaves behind questions and challenges for the rest, including the variant preferred by HP.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2602.01797v1",
+   "date": "2026-02-02",
+   "title": "ORCH: many analyses, one merge-a deterministic multi-agent orchestrator for discrete-choice reasoning with EMA-guided routing",
+   "abs": "Recent advances in large-scale language models (LLMs) have made multi-agent architectures attractive for challenging reasoning tasks. However, many existing systems rely on stochastic routing or ad-hoc heuristics, making their behavior difficult to reproduce and their decision process hard to interpret. We propose ORCH, a deterministic coordination framework for discrete-choice reasoning that orchestrates heterogeneous LLMs. ORCH follows a ``many analyses, one decision'' paradigm: multiple base models independently produce structured analyses, and a dedicated merge agent outputs the final choice. The framework uses fixed rules for task decomposition and answer aggregation, keeping the pipeline predictable, reproducible, and training-free. Determinism here refers to fixed routing and aggregation rules under a fixed evaluation protocol, rather than strict bit-level reproducibility across deployments. To exploit model complementarity, we optionally introduce an EMA-guided router that updates agent selection using historical accuracy, latency, or cost; since it relies on answer-based feedback, it is mainly intended for benchmarking, controlled evaluation, or delayed-feedback settings. Experiments on MMLU, MMLU-Pro, and GSM8K show that ORCH consistently outperforms single-model baselines and a majority-vote ensemble. On MMLU-Pro, ORCH improves accuracy by over 10 points compared to the strongest baseline, and on GSM8K it yields gains exceeding 50 points; McNemar tests confirm statistical significance. The EMA router provides an additional 0.7--2.0 point accuracy boost, and ablations show that both multi-agent collaboration and routing contribute substantially. Overall, ORCH offers a practical path toward controllable, interpretable, and deployment-ready LLM-based agent systems for discrete-choice reasoning.",
+   "cats": "cs.AI"
+  },
+  {
+   "id": "1405.3170v1",
+   "date": "2014-05-12",
+   "title": "The Feasibility of Coherent Energy Transfer in Microtubules",
+   "abs": "It was once purported that biological systems were far too warm and wet to support quantum phenomena mainly due to thermal effects disrupting quantum coherence. However recent experimental results and theoretical analyses have shown that thermal energy may assist, rather than disrupt, quantum coherence, especially in the dry hydrophobic interiors of biomolecules. Specifically, evidence has been accumulating for the necessary involvement of quantum coherence and entanglement between uniquely arranged chromophores in light harvesting photosynthetic complexes. Amazingly, the tubulin subunit proteins, which comprise microtubules, also possess a distinct architecture of chromophores, namely aromatic amino acids including tryptophan. The geometry and dipolar properties of these aromatics are similar to those found in photosynthetic units indicating that tubulin may support coherent energy transfer. Tubulin aggregated into microtubule geometric lattices may support such energy transfer, which could be of import for biological signaling and communication essential to living processes. Here we perform a computational investigation of energy transfer between chromophoric amino acids in tubulin via dipole excitations coupled to the surrounding thermal environment. We present the spatial structure and energetic properties of the tryptophan residues in the microtubule constituent protein tubulin. Plausibility arguments for the conditions favoring a quantum mechanism of signal propagation along a microtubule are provided. Overall we find that coherent energy transfer in tubulin and microtubules is biologically feasible.",
+   "cats": "physics.bio-ph,physics.chem-ph"
+  },
+  {
+   "id": "2505.20364v2",
+   "date": "2025-05-26",
+   "title": "On the Potential of Microtubules for Scalable Quantum Computation",
+   "abs": "We examine the quantum coherence properties of tubulin heterodimers arranged into the protofilaments of cytoskeletal microtubules. In the physical model proposed by the authors, the microtubule interiors are treated as high-Q quantum electrodynamics (QED) cavities that can support decoherence-resistant entangled states under physiological conditions, with decoherence times of the order of $\\mathcal{O}(10^{-6})$ sec. We identify strong electric dipole interactions between tubulin dimers and ordered water dipole quanta within the microtuble interior as the mechanism responsible for the extended coherence times. Classical nonlinear (pseudospin) $σ$-models describing solitonic excitations are reinterpreted as emergent quantum-coherent-or possibly pointer-states, arising from incomplete collapse of dipole-aligned quantum states. These solitons mediate dissipation-free energy transfer along microtubule filaments. We discuss logic-gate-like behavior facilitated by microtubule-associated proteins, and outline how such structures may enable scalable, ambient-temperature quantum computation, with the fundamental unit of information storage realized as a quDit encoded in the tubulin dipole state. We further describe a process akin to decision making that emerges following an external stimulus, whereby optimal, energy-loss-free signal and information transport pathways are selected across the microtubular network. Finally, we propose experimental approaches-including Rabi-splitting spectroscopy and entangled surface plasmon probes-to validate the use of biomatter as a substrate for scalable quantum computation.",
+   "cats": "physics.bio-ph,cond-mat.dis-nn,quant-ph"
+  },
+  {
+   "id": "2606.13598v2",
+   "date": "2026-06-11",
+   "title": "Orch-RM: Reward Modeling for Multi-Agent Orchestration",
+   "abs": "Multi-Agent Systems (MAS) built on Large Language Models (LLMs) require effective orchestration to coordinate specialized agents, yet training such orchestrators is hindered by limited supervision and high computational cost. We propose Orchestration Reward Modeling (Orch-RM), a framework for evaluating orchestration quality without new human annotations. Orch-RM leverages intermediate artifacts from multi-agent executions to construct win-lose pairs for Bradley-Terry reward model training. Once trained, Orch-RM operates directly at the orchestration level, enabling efficient and high-performing reward guided orchestrator training and MAS test-time scaling. Orch-RM improves training efficiency by up to 10x in token usage while improving MAS test-time scaling performance by up to 8% in accuracy. Improvements vary across benchmarks, with larger gains on AIME and BrowseComp+, while remaining competitive on HotpotQA and GPQA. The smaller gains on the latter two benchmarks may partly reflect their limited structural diversity in orchestration plans. These results highlight orchestration-level reward modeling as a promising direction for scalable and robust multi-agent orchestration.",
+   "cats": "cs.AI,cs.CL,cs.LG,cs.MA"
+  },
+  {
+   "id": "2511.11843v3",
+   "date": "2025-11-14",
+   "title": "TD-Orch: Efficient Task-Data Orchestration for Distributed Systems with Application to Graph Processing",
+   "abs": "We introduce a task-data orchestration abstraction that supports a range of distributed applications. Given a batch of lambda tasks each requesting a data item, where both tasks and data are distributed across multiple machines, each task must be co-located with its target data (by moving tasks and/or data) and then executed. We present TD-Orch, an efficient lambda-task-centric orchestration framework for low-overhead load balancing with a simple interface for application developers. TD-Orch employs a distributed push-pull technique, leveraging the bidirectional flow of both tasks and data to achieve load balance across machines even under highly skewed access patterns, with low communication overhead. Experimental results on key-value stores show that TD-Orch achieves up to $2.8\\times$ speedup over existing distributed scheduling baselines. Building on TD-Orch, we present TDO-GP, a distributed graph processing system with $4.1\\times$ average speedup over state-of-the-art open-source distributed graph systems for general graph processing.",
+   "cats": "cs.DC"
+  }
+ ],
+ "woodward_mach": [],
+ "dynamic_casimir": [
+  {
+   "id": "1211.0432v2",
+   "date": "2012-11-02",
+   "title": "Continuous intracavity monitoring of the dynamical Casimir effect",
+   "abs": "Dynamical Casimir effect (DCE) is the name assigned to the process of generating quanta from vacuum due to an accelerated motion of macroscopic neutral bodies (mirrors) or time-modulation of cavity material properties, as well as the simulation of such processes. Here I review the theoretical results on the detection of DCE using intracavity quantum detectors, such as multi-level atoms, atomic networks and harmonic oscillators. I also stress the mathematical equivalence of this problem to the physics of optical parametric oscillators interacting with atoms or quantum wells, studied in Quantum Nonlinear Optics.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1007.1058v1",
+   "date": "2010-07-07",
+   "title": "The dynamical Casimir effect in superconducting microwave circuits",
+   "abs": "We theoretically investigate the dynamical Casimir effect in electrical circuits based on superconducting microfabricated waveguides with tunable boundary conditions. We propose to implement a rapid modulation of the boundary conditions by tuning the applied magnetic flux through superconducting quantum interference devices (SQUIDs) that are embedded in the waveguide circuits. We consider two circuits: (i) An open waveguide circuit that corresponds to a single mirror in free space, and (ii) a resonator coupled to a microfabricated waveguide, which corresponds to a single-sided cavity in free space. We analyze the properties of the dynamical Casimir effect in these two setups by calculating the generated photon-flux density, output-field correlation functions, and the quadrature squeezing spectra. We show that these properties of the output field exhibit signatures unique to the radiation due to the dynamical Casimir effect, and could therefore be used for distinguishing the dynamical Casimir effect from other types of radiation in these circuits. We also discuss the similarities and differences between the dynamical Casimir effect, in the resonator setup, and downconversion of pump photons in parametric oscillators.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "quant-ph/0408087v2",
+   "date": "2004-08-13",
+   "title": "Decoherence versus Dynamical Casimir Effect",
+   "abs": "By means of two simple examples: phase and amplitude damping, the impact of decoherence on the dynamical Casimir effect is investigated. Even without dissipating energy (i.e., pure phase damping), the amount of created particles can be diminished significantly via the coupling to the environment (reservoir theory) inducing decoherence. For a simple microscopic model, it is demonstrated that spontaneous decays within the medium generate those problems -- Rabi oscillations are far more advantageous in that respect. These findings are particularly relevant in view of a recently proposed experimental verification of the dynamical Casimir effect. PACS: 42.50.Lc, 03.65.Yz, 03.70.+k, 42.50.Dv.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1803.02439v1",
+   "date": "2018-03-06",
+   "title": "Microscopic dynamical Casimir effect",
+   "abs": "We consider an atom in its ground state undergoing a non-relativistic oscillation in free space. The interaction with the electromagnetic quantum vacuum leads to two effects to leading order in perturbation theory. When the mechanical frequency is larger than the atomic transition frequency, the dominant effect is the motion-induced transition to an excited state with the emission of a photon carrying the excess energy. We compute the angular distribution of emitted photons and the excitation rate. On the other hand, when the mechanical frequency is smaller than the transition frequency, the leading-order effect is the parametric emission of photon pairs, which constitutes the microscopic counterpart of the dynamical Casimir effect. We discuss the properties of the microscopic dynamical Casimir effect and build a connection with the photon production by an oscillating macroscopic metallic mirror.",
+   "cats": "quant-ph,physics.atom-ph"
+  },
+  {
+   "id": "0810.0759v1",
+   "date": "2008-10-04",
+   "title": "Dynamical Casimir effect in oscillating media",
+   "abs": "We show that oscillations of a homogeneous medium with constant material coefficients produce pairs of photons. Classical analysis of an oscillating medium reveals regions of parametric resonance where the electromagnetic waves are exponentially amplified. The quantum counterpart of parametric resonance is an exponentially growing number of photons in the same parameter regions. This process may be viewed as another manifestation of the dynamical Casimir effect. However, in contrast to the standard dynamical Casimir effect, photon production here takes place in the entire volume and is not due to time dependence of the boundary conditions or material constants.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2410.21420v2",
+   "date": "2024-10-28",
+   "title": "Near-field dynamical Casimir effect",
+   "abs": "We propose the dynamical Casimir effect in a time-modulated near-field system at finite temperatures. The system consists of two bodies made of polaritonic materials, that are brought in close proximity to each other, and the modulation frequency is approximately twice the relevant resonance frequencies of the system. We develop a rigorous fluctuational electrodynamics formalism to explore the produced Casimir flux, associated with the degenerate as well as non-degenerate two-polariton emission processes. We have identified flux contributions from both quantum and thermal fluctuations at finite temperatures, with a dominant quantum contribution even at room temperature under the presence of a strong near-field effect. We have found that the Casimir flux can be generated with a smaller modulation frequency through higher-order dynamical Casimir effect. We have conducted a nonclassicality test for the total radiative flux at finite temperatures, and shown that nonclassical states of emitted photons can be obtained for a high temperature up to $\\sim 250\\,$K. Our findings open an avenue for the exploration of dynamical Casimir effect beyond cryogenic temperatures, and may be useful for creating tunable nanoscale nonclassical thermal states.",
+   "cats": "quant-ph,physics.optics"
+  },
+  {
+   "id": "1502.03753v2",
+   "date": "2015-02-12",
+   "title": "Quantum discord in the Dynamical Casimir Effect",
+   "abs": "We analyse the generation of quantum discord by means of the dynamical Casimir effect in superconducting waveguides modulated by superconducting quantum interferometric devices. We show that for realistic experimental parameters, the conditions for the existence of quantum discord are less demanding than the previously considered for quantum entanglement or non-classicality. The states with non-zero discord and zero entanglement generated by the dynamical Casimir effect are a useful resource for quantum cryptography.",
+   "cats": "quant-ph,cond-mat.mes-hall"
+  },
+  {
+   "id": "2108.07747v4",
+   "date": "2021-08-17",
+   "title": "Nonlinear dynamical Casimir effect at weak nonstationarity",
+   "abs": "We show that even small nonlinearities significantly affect particle production in the dynamical Casimir effect at large evolution times. To that end, we derive the effective Hamiltonian and resum leading loop corrections to the particle flux in a massless scalar field theory with time-dependent Dirichlet boundary conditions and quartic self-interaction. To perform the resummation, we assume small deviations from the equilibrium and employ a kind of rotating wave approximation. Besides that, we consider a quantum circuit analog of the dynamical Casimir effect, which is also essentially nonlinear. In both cases, loop contributions to the number of created particles are comparable to the tree-level values.",
+   "cats": "hep-th,gr-qc,quant-ph"
+  }
+ ],
+ "superconductor_gravity": [
+  {
+   "id": "gr-qc/0204012v3",
+   "date": "2002-04-02",
+   "title": "Superconductors as quantum transducers and antennas for gravitational and electromagnetic radiation",
+   "abs": "Superconductors will be considered as macroscopic quantum gravitational antennas and transducers, which can directly convert upon reflection a beam of quadrupolar electromagnetic radiation into gravitational radiation, and vice versa, and thus serve as practical laboratory sources and receivers of microwave and other radio-frequency gravitational waves. An estimate of the transducer conversion efficiency on the order of unity comes out of the Ginzburg-Landau theory for an extreme type II, dissipationless superconductor with minimal coupling to weak gravitational and electromagnetic radiation fields, whose frequency is smaller than the BCS gap frequency, thus satisfying the quantum adiabatic theorem. The concept of ``the impedance of free space for gravitational plane waves'' is introduced, and leads to a natural impedance-matching process, in which the two kinds of radiation fields are impedance-matched to each other around a hundred coherence lengths beneath the surface of the superconductor. A simple, Hertz-like experiment has been performed to test these ideas, and preliminary results will be reported. (PACS nos.: 03.65.Ud, 04.30.Db, 04.30.Nk, 04.80.Nn, 74.60-w, 74.72.Bk)",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "2005.06640v2",
+   "date": "2020-05-13",
+   "title": "Quantum Weak Equivalence Principle and the Gravitational Casimir Effect in Superconductors",
+   "abs": "We will use Fisher information to properly analyze the quantum weak equivalence principle. We argue that gravitational waves will be partially reflected by superconductors. This will occur as the violation of the weak equivalence principle in Cooper pairs is larger than the surrounding ionic lattice. Such reflections of virtual gravitational waves by superconductors can produce a gravitational Casimir effect, which may be detected using currently available technology.",
+   "cats": "gr-qc,cond-mat.supr-con,hep-ex,quant-ph"
+  },
+  {
+   "id": "0809.3079v3",
+   "date": "2008-09-18",
+   "title": "Characteristic length of an AdS/CFT superconductor",
+   "abs": "We investigate in more detail the holographic model of a superconductor recently found by Hartnoll, Herzog, and Horowitz [Phys. Rev. Lett. 101, 031601], which is constructed from a condensate of a charged scalar field in AdS_4-Schwarzschild background. By analytically studying the perturbation of the gravitational system near the critical temperature T_c, we obtain the superconducting coherence length proportional to 1/\\sqrt{1-T/T_c} via AdS/CFT correspondence. By adding a small external homogeneous magnetic field to the system, we find that a stationary diamagnetic current proportional to the square of the order parameter is induced by the magnetic field. These results agree with Ginzburg-Landau theory and strongly support the idea that a superconductor can be described by a charged scalar field on a black hole via AdS/CFT duality.",
+   "cats": "hep-th,gr-qc"
+  },
+  {
+   "id": "2207.08062v1",
+   "date": "2022-07-17",
+   "title": "Interaction of Gravitational Waves with Superconductors",
+   "abs": "Applying the Helmholtz Decomposition theorem to linearized General Relativity leads to a gauge-invariant formulation where the transverse-traceless part of the metric perturbation describes gravitational waves in matter. Gravitational waves incident on a superconductor can be described by a linear London-like constituent equation characterized by a \"gravitational shear modulus\" and a corresponding plasma frequency and penetration depth. Electric-like and magnetic-like gravitational tensor fields are defined in terms of the strain field of a gravitational wave. It is shown that in the DC limit, the magnetic-like tensor field is expelled from the superconductor in a gravitational Meissner-like effect. The Cooper pair density is described by the GinzburgLandau free energy density embedded in curved spacetime. The ionic lattice is modeled by quantum harmonic oscillators coupled to gravitational waves and characterized by quasi-energy eigenvalues for the phonon modes. The formulation predicts the possibility of a dynamical Casimir effect since the zero-point energy of the ionic lattice phonons is found to be modulated by the gravitational wave, in a quantum analog of a \"Weber-bar effect.\" Applying periodic thermodynamics and the Debye model in the low-temperature limit leads to a free energy density for the ionic lattice. Lastly, we relate the gravitational strain of space to the strain of matter to show that the response to a gravitational wave is far less for the Cooper pair density than for the ionic lattice. This predicts a charge separation effect in the superconductor as a result of the gravitational wave.",
+   "cats": "gr-qc,cond-mat.supr-con"
+  },
+  {
+   "id": "2404.01262v1",
+   "date": "2024-04-01",
+   "title": "Engineered Graviton Condensates in a Room-Temperature Superconductor for a Unified Quantum Fibonacci Field Theory",
+   "abs": "In the quest to unify quantum mechanics with general relativity, the concept of gravitons as quantum carriers of gravitational force stands as a pivotal yet unproven hypothesis. This work pioneers a bold approach to graviton condensation via an innovative ambient superconductor, synthesized through a groundbreaking yet theoretically plausible physics process. Building on recent superconductivity breakthroughs, we introduce a novel ambient superconductor fabricated through the bombardment of a dilute Bose-Einstein condensate with high-energy gamma photons, under precisely controlled magnetic fields oscillating in Fibonacci sequence patterns. This process, designed to exploit quantum coherence at macroscopic scales, fosters conditions ripe for graviton condensation. Here we demonstrate the successful induction of a graviton condensate within our engineered superconductor, marking a significant stride towards integrating gravitational and electromagnetic forces at a quantum level. This discovery not only defies traditional views separating the four fundamental interactions but also lays down a tangible groundwork for quantum gravity. Our results challenge existing paradigms by indicating that graviton condensation, mediated through tailored superconducting states, can unlock new aspects of fundamental physics. This graviton condensate represents a critical step towards a unified field theory, bridging the gap between quantum mechanics and general relativity. This investigation not only extends the boundaries of theoretical physics but also hints at potential future technologies harnessing the quantum interplay of gravitational and electromagnetic forces. Through imaginative yet rigorous scientific inquiry, this study underscores the limitless potential of physics to explore and unify the natural world's most fundamental forces.",
+   "cats": "gr-qc,cond-mat.supr-con,quant-ph"
+  },
+  {
+   "id": "1710.01267v4",
+   "date": "2017-10-02",
+   "title": "Superconductor in a weak static gravitational field",
+   "abs": "We provide the detailed calculation of a general form for Maxwell and London equations that takes into account gravitational corrections in linear approximation. We determine the possible alteration of a static gravitational field in a superconductor making use of the time-dependent Ginzburg-Landau equations, providing also an analytic solution in the weak field condition. Finally, we compare the behavior of a high-Tc superconductor with a classical low-Tc superconductor, analyzing the values of the parameters that can enhance the reduction of the gravitational field.",
+   "cats": "gr-qc,cond-mat.supr-con"
+  },
+  {
+   "id": "2101.00418v2",
+   "date": "2021-01-02",
+   "title": "Interaction between superconductors and weak gravitational field",
+   "abs": "We consider the interaction between the Earth's gravitational field and a superconductor in the fluctuation regime. Exploiting the weak field expansion formalism and using time dependent Ginzburg-Landau formulation, we show a possible short-time alteration of the gravitational field in the vicinity of the superconductor.",
+   "cats": "gr-qc,cond-mat.supr-con"
+  },
+  {
+   "id": "2102.01489v5",
+   "date": "2021-02-02",
+   "title": "Possible alterations of local gravitational field inside a superconductor",
+   "abs": "We calculate the possible interaction between a superconductor and the static Earth's gravitational fields, making use of the gravito-Maxwell formalism combined with the time-dependent Ginzburg-Landau theory. We try to estimate which are the most favourable conditions to enhance the effect, optimizing the superconductor parameters characterizing the chosen sample. We also give a qualitative comparison of the behaviour of high-$T_\\text{c}$ and classical low-$T_\\text{c}$ superconductors with respect to the gravity/superfluid interplay.",
+   "cats": "gr-qc,cond-mat.supr-con,hep-ph,hep-th"
+  }
+ ],
+ "black_hole_info_page": [
+  {
+   "id": "2310.03416v4",
+   "date": "2023-10-05",
+   "title": "Island Formula from Wald-like Entropy with Backreaction",
+   "abs": "We propose a Lorentzian derivation of the generalized entropy associated with the island formula for black holes as a Wald-like entropy without reference to the exterior non-gravitating region or field-theoretic von Neumann entropy of Hawking radiation in a fixed curved spacetime background. We illustrate this idea by studying two-dimensional black holes in the Jackiw-Teitelboim gravity and the Russo-Susskind-Thorlacius model in which Hawking radiation is represented by conformal scalars. With some prescriptions assumed, we show that the generalized entropy for the island formula can be reproduced as the Wald-like entropy of the two-dimensional dilaton-gravity theories upon the inclusion of the backreaction from Hawking radiation described by conformal anomaly. We give a discussion on how a similar idea can be applied to higher-dimensional black holes. It is emphasized that the generalized entropy is obtained in a fully gravitational fashion, yet it yields the same Page curve as that of the half-gravitational set-up. We argue that the results in this paper exacerbate the issues raised in the work of massive islands and inconsistency of islands in theories of long-range gravity.",
+   "cats": "hep-th,gr-qc"
+  },
+  {
+   "id": "2105.09106v1",
+   "date": "2021-05-19",
+   "title": "Page Curve from Defect Extremal Surface and Island in Higher Dimensions",
+   "abs": "Defect extremal surface is defined by minimizing the Ryu-Takayanagi surface corrected by the defect theory, which is useful when the RT surface crosses or terminates on the defect. Based on the decomposition procedure of a AdS bulk with a defect brane, proposed in arXiv:2012.07612, we derive Page curve in a time dependent set up of AdS$_3$/BCFT$_2$, and find that the result from island formula agrees with defect extremal surface formula precisely. We then extend the study to higher dimensions and find that the entropy computed from bulk defect extremal surface is generally less than that from island formula in boundary low energy effective theory, which implies that the UV completion of island formula gives a smaller entropy in higher dimensions.",
+   "cats": "hep-th"
+  },
+  {
+   "id": "2108.09318v3",
+   "date": "2021-08-20",
+   "title": "No Page Curves for the de Sitter Horizon",
+   "abs": "We investigate the fine-grained entropy of the de Sitter cosmological horizon. Starting from three-dimensional pure de Sitter space, we consider a partial reduction approach, which supplies an auxiliary system acting as a heat bath both at future infinity and inside the static patch. This allows us to study the time-dependent entropy of radiation collected for both observers in the out-of-equilibrium Unruh-de Sitter state, analogous to black hole evaporation for a cosmological horizon. Central to our analysis in the static patch is the identification of a weakly gravitating region close to the past cosmological horizon; this is suggestive of a relation between observables at future infinity and inside the static patch. We find that in principle, while the meta-observer at future infinity naturally observes a pure state, the static patch observer requires the use of the island formula to reproduce a unitary Page curve. However, in practice, catastrophic backreaction occurs at the Page time, and neither observer will see unitary evaporation.",
+   "cats": "hep-th"
+  },
+  {
+   "id": "2302.02379v2",
+   "date": "2023-02-05",
+   "title": "Page curves and Entanglement Islands for the Step-Function Vaidya Model of Evaporating Black Holes",
+   "abs": "It was proposed recently that the fine-grained entropy of the Hawking radiation can be expressed by the semiclassical island formula, which reproduces the unitary Page curve. In this paper, we choose the ``in'' vacuum state and apply the quantum extremal surface construction to study the Page curve for the step-function Vaidya model of evaporating black holes in four dimensions, which is produced by the spherical null shells. Metrics of the three regions of this spacetimes are obtained. In addition, the entanglement islands for the step-function Vaidya model of evaporating black holes at very late times are studied. When cutoff surface $A$ is located in Minkowski region III with $u_A < u_H$ at very late times, we find that the location of the boundary of island $\\partial I$ depends on the value of $8M-v_A+v_I$. Specifically, $\\partial I$ is inside, at or outside the horizon when $8M-v_A+v_I$ is less than, equal to or larger than zero respectively. Moreover, when cutoff surface $A$ is located in Minkowski region III with $u_A > u_H$ after the black hole evaporates completely, we find that entanglement island still exists and $\\partial I$ is located on an equal-time Cauchy surface of the observer $A$ when $r_{(A)}^2\\geq64G_Nκc $.",
+   "cats": "hep-th"
+  },
+  {
+   "id": "2408.15104v3",
+   "date": "2024-08-27",
+   "title": "Probing the Page transition via approximate quantum error correction",
+   "abs": "In recent years, there is a huge progress in understanding the black hole information problem, and the key is that the black hole entropy of radiation should be calculated by the island formula, which describes the Page curve to ensure the unitarity of black hole evaporation. In the paper, we find that the black hole evaporation interpreted by the island formula can be understood in the language of approximate quantum error correction. Furthermore, the Page transition, as a special property of the Page curve, should be understood as the property of approximate quantum error correction itself, i.e. a general class of quantum systems under certain conditions from approximate quantum error correction can also exhibit phenomenon similar to the Page transition.",
+   "cats": "hep-th"
+  },
+  {
+   "id": "2111.06912v2",
+   "date": "2021-11-12",
+   "title": "Microcanonical Action and the Entropy of Hawking Radiation",
+   "abs": "The island formula -- an extremization prescription for generalized entropy -- is known to result in a unitary Page curve for the entropy of Hawking radiation. This semi-classical entropy formula has been derived for Jackiw-Teitelboim (JT) gravity coupled to conformal matter using the \"replica trick\" to evaluate the Euclidean path integral. Alternatively, for eternal Anti-de Sitter black holes, we derive the extremization of generalized entropy from minimizing the microcanonical action of an entanglement wedge. The on-shell action is minus the entropy and arises in the saddle-point approximation of the (nonreplicated) microcanonical path integral. When the black hole is coupled to a bath, islands emerge from maximizing the entropy at fixed energy, consistent with the island formula. Our method applies to JT gravity as well as other two-dimensional dilaton gravity theories.",
+   "cats": "hep-th,gr-qc"
+  },
+  {
+   "id": "2105.03271v2",
+   "date": "2021-05-07",
+   "title": "Island may not save the information paradox of Liouville black holes",
+   "abs": "By using the quantum extremal island formula, we perform a simple calculation of the generalized entanglement entropy of Hawking radiation from the two dimensional Liouville black hole. No reasonable island was found when extremizing the generalized entropy. We explain qualitatively the reason why the page curve cannot be reproduced in the present model. This suggests that the islands may not necessarily save the information paradox for the Liouville black holes.",
+   "cats": "hep-th,gr-qc"
+  },
+  {
+   "id": "2005.08715v2",
+   "date": "2020-05-18",
+   "title": "Island in the Presence of Higher Derivative Terms",
+   "abs": "Using extended island formula we compute entanglement entropy of Hawking radiation for black hole solutions of certain gravitational models containing higher derivative terms. To be concrete we consider two different four dimensional models to compute entropy for both asymptotically flat and AdS black holes. One observes that the resultant entropy follows the Page curve, thanks to the contribution of the island, despite the fact that the corresponding gravitational models might be non-unitary.",
+   "cats": "hep-th,gr-qc,quant-ph"
+  }
+ ],
+ "hooft_ca": [
+  {
+   "id": "1507.08277v2",
+   "date": "2015-07-29",
+   "title": "A Lagrangian-Driven Cellular Automaton Supporting Quantum Field Theory",
+   "abs": "Models of areas of physics in terms of cellular automata have become increasingly popular. Cellular automata (CAs) support the modeling of systems with discrete state component values and enforce the comprehensive specification of the dynamic evolution of such systems. Because many areas of physics can be described by starting with a specific Lagrangian, the idea to derive a cellular automaton directly from the Lagrangian (or similar construct, such as the Hamiltonian or action) is not new. Previous work, however, indicated that the classical CA may not be a sufficient basis for the modeling of more advanced physics theories, such as quantum field theory. Specifically, the modeling of interactions in quantum field theory requires extensions and modifications of the classical CA. This paper describes a proposal for an extended cellular automaton that is suited for support of quantum field theory.",
+   "cats": "quant-ph,physics.comp-ph"
+  },
+  {
+   "id": "2406.19917v1",
+   "date": "2024-06-28",
+   "title": "A perturbative approach to the solution of the Thirring quantum cellular automaton",
+   "abs": "The Thirring Quantum Cellular Automaton (QCA) describes the discrete time dynamics of local fermionic modes that evolve according to one step of the Dirac cellular automaton followed by the most general on-site number-preserving interaction, and serves as the QCA counterpart of the Thirring model in quantum field theory. In this work, we develop perturbative techniques for the QCA path-sum approach, expanding both the number of interaction vertices and the mass parameter of the Thirring QCA. By classifying paths within the regimes of very light and very heavy particles, we computed the transition matrices in the two- and three-particle sectors to the first few orders. Our investigation into the properties of the Thirring QCA, addressing the combinatorial complexity of the problem, yielded some useful results applicable to the many-particle sector of any on-site number-preserving interactions in one spatial dimension.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1212.2839v2",
+   "date": "2012-12-12",
+   "title": "Quantum Field as a quantum cellular automaton: the Dirac free evolution in one dimension",
+   "abs": "We present a quantum cellular automaton model in one space-dimension which has the Dirac equation as emergent. This model, a discrete-time and causal unitary evolution of a lattice of quantum systems, is derived from the assumptions of homogeneity, parity and time-reversal invariance. The comparison between the automaton and the Dirac evolutions is rigorously set as a discrimination problem between unitary channels. We derive an exact lower bound for the probability of error in the discrimination as an explicit function of the mass, the number and the momentum of the particles, and the duration of the evolution. Computing this bound with experimentally achievable values, we see that in that regime the QCA model cannot be discriminated from the usual Dirac evolution. Finally, we show that the evolution of one-particle states with narrow-band in momentum can be effi- ciently simulated by a dispersive differential equation for any regime. This analysis allows for a comparison with the dynamics of wave-packets as it is described by the usual Dirac equation. This paper is a first step in exploring the idea that quantum field theory could be grounded on a more fundamental quantum cellular automaton model and that physical dynamics could emerge from quantum information processing. In this framework, the discretization is a central ingredient and not only a tool for performing non-perturbative calculation as in lattice gauge theory. The automaton model, endowed with a precise notion of local observables and a full probabilistic interpretation, could lead to a coherent unification of an hypothetical discrete Planck scale with the usual Fermi scale of high-energy physics.",
+   "cats": "quant-ph,hep-lat,hep-th"
+  },
+  {
+   "id": "1608.02004v1",
+   "date": "2016-08-05",
+   "title": "Quantum cellular automata and free quantum field theory",
+   "abs": "In a series of recent papers it has been shown how free quantum field theory can be derived without using mechanical primitives (including space-time, special relativity, quantization rules, etc.), but only considering the easiest quantum algorithm encompassing a countable set of quantum systems whose network of interactions satisfies the simple principles of unitarity, homogeneity, locality, and isotropy. This has opened the route to extending the axiomatic information-theoretic derivation of the quantum theory of abstract systems to include quantum field theory. The inherent discrete nature of the informational axiomatization leads to an extension of quantum field theory to a quantum cellular automata theory, where the usual field theory is recovered in a regime where the discrete structure of the automata cannot be probed. A simple heuristic argument sets the scale of discreteness to the Planck scale, and the customary physical regime where discreteness is not visible is the relativistic one of small wavevectors. In this paper we provide a thorough derivation from principles that in the most general case the graph of the quantum cellular automaton is the Cayley graph of a finitely presented group, and showing how for the case corresponding to Euclidean emergent space (where the group resorts to an Abelian one) the automata leads to Weyl, Dirac and Maxwell field dynamics in the relativistic limit. We conclude with some perspectives towards the more general scenario of non-linear automata for interacting quantum field theory.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2111.06728v2",
+   "date": "2021-11-12",
+   "title": "Fermionic quantum field theories as probabilistic cellular automata",
+   "abs": "A class of fermionic quantum field theories with interactions is shown to be equivalent to probabilistic cellular automata, namely cellular automata with a probability distribution for the initial states. Probabilistic cellular automata on a one-dimensional lattice are equivalent to two - dimensional quantum field theories for fermions. They can be viewed as generalized Ising models on a square lattice and therefore as classical statistical systems. As quantum field theories they are quantum systems. Thus quantum mechanics emerges from classical statistics. As an explicit example for an interacting fermionic quantum field theory we describe a type of discretized Thirring model as a cellular automaton. The updating rule of the automaton is encoded in the step evolution operator that can be expressed in terms of fermionic annihilation and creation operators. The complex structure of quantum mechanics is associated to particle -- hole transformations. The naive continuum limit exhibits Lorentz symmetry. We exploit the equivalence to quantum field theory in order to show how quantum concepts as wave functions, density matrix, non-commuting operators for observables and similarity transformations are convenient and useful concepts for the description of probabilistic cellular automata.",
+   "cats": "hep-lat,hep-th,quant-ph"
+  },
+  {
+   "id": "2607.14874v4",
+   "date": "2026-07-16",
+   "title": "Fermion-doubling problem in Chiral discretizations of Quantum field theory: Definitive proof, Fixing, and Computation of two-point correlation function",
+   "abs": "We give the definitive proof that the Dirac Quantum Cellular Automaton (QCA) used for both quantum simulation and algorithmic foundations of Quantum Field Theory (QFT), and especially of Quantum Electrodynamics (QED), as put forward in References https://doi.org/10.1007/s11128-019-2555-4 and https://doi.org/10.22331/q-2023-11-08-1179, does exhibit Fermion Doubling (FD), albeit thrice as less severe as discrete-time standard Lattice Gauge Theories (LGTs) [arXiv:2505.0790], which are naive regarding the spacetime discretization of differential operators acting on fermionic fields. The proof is done for the (1 + 1)D Dirac-QCA model. We show that the (one-time-step) two-point correlation function, also called Green's function (GF), of the Dirac QCA, is of astonishing simplicity, which is in contrast with the GF of the Dirac equation. We also compare, both qualitatively and quantitatively, this Dirac QCA to the continuous-time-LGT spatial discretization of Dirac fermions regarding how well these two lattice models approximate their naive continuum limit$\\unicode{x2014}$which is nothing but the Dirac equation$\\unicode{x2014}$even when far away from that limit, a situation which must be considered because of experimental limitations in quantum simulation: the Dirac QCA is better for ultrarelativistic regimes, whereas continuous-time LGT is better for non-relativistic regimes. Then, we compute the GF of the FD-fixed model put forward in the last cited reference, called Flavored Dirac QCA (FDQCA)$\\unicode{x2014}$which staggers an extra, artificial flavor $only$, on a diamond spacetime lattice, and does not stagger chirality as staggered fermions in usual LGT. The structure of this FDQCA two-point correlation function is of extreme simplicity, and can be expressed in a very simple manner in terms of the four chiral components of the FD-suffering, original-model GF.",
+   "cats": "hep-lat,math-ph,quant-ph"
+  },
+  {
+   "id": "1207.3612v2",
+   "date": "2012-07-16",
+   "title": "Discreteness and Determinism in Superstrings",
+   "abs": "Ideas presented in two earlier papers are applied to string theory. It had been found that a deterministic cellular automaton in one space- and one time dimension can be mapped onto a bosonic quantum field theory on a 1+1 dimensional lattice. We now also show that a cellular automaton in 1+1 dimensions that processes only ones and zeros, can be mapped onto a fermionic quantum field theory in a similar way. The natural system to apply all of this to is superstring theory, and we find that all classical states of a classical, deterministic string propagating in a rectangular, D dimensional space-time lattice, with some boolean variables on it, can be mapped onto the elements of a specially chosen basis for a (quantized) D dimensional superstring. This string is moderated (\"regularized\") by a 1+1 dimensional lattice on its world sheet, which may subsequently be sent to the continuum limit. The space-time lattice in target space is not sent to the continuum, while this does not seem to reduce its physically desirable features, including Lorentz invariance. We claim that our observations add a new twist to discussions concerning the interpretation of quantum mechanics, which we call the cellular automaton (CA) interpretation. Detailed discussions of this interpretation, and in particular its relation to the Bell inequalities, are now included.",
+   "cats": "hep-th,gr-qc,quant-ph"
+  },
+  {
+   "id": "1912.09768v2",
+   "date": "2019-12-20",
+   "title": "Scattering and perturbation theory for discrete-time dynamics",
+   "abs": "We present a systematic treatment of scattering processes for quantum systems whose time evolution is discrete. We define and show some general properties of the scattering operator, in particular the conservation of quasi-energy which is defined only modulo $2 π$. Then we develop two perturbative techniques for the power series expansion of the scattering operator, the first one analogous to the iterative solution of the Lippmann-Schwinger equation, the second one to the Dyson series of perturbative Quantum Field Theory. We use this formalism to compare the scattering amplitudes of a continuous-time model and of the corresponding discretized one. We give a rigorous assessment of the comparison for the case of bounded free Hamiltonian, as in a lattice theory with a bounded number of particles. Our framework can be applied to a wide class of quantum simulators, like quantum walks and quantum cellular automata. As a case study, we analyse the scattering properties of a one-dimensional cellular automaton with locally interacting fermions.",
+   "cats": "quant-ph"
+  }
+ ],
+ "vacuum_friction": [
+  {
+   "id": "2204.10886v1",
+   "date": "2022-04-21",
+   "title": "Energetics of quantum vacuum friction. II: Dipole fluctuations and field fluctuations",
+   "abs": "As a second paper in series with arXiv:2108.01539, we discuss here quantum vacuum friction on an intrinsically dissipative particle. The friction arises not only from the field fluctuations but also from the dipole fluctuations intrinsic to the particle. As a result, the dissipative particle can be out of the nonequilibrium steady state (NESS), where it loses or gains internal energy. Only if the temperature of the particle equals a special NESS temperature will the particle be in NESS. We first derive the NESS conditions which give the NESS temperature of the particle as a function of the radiation temperature and the velocity of the particle. Imposing the NESS conditions, we then obtain an expression for the quantum vacuum friction in NESS. The NESS quantum vacuum friction is shown to be always negative definite, therefore a true drag. The NESS temperature and quantum vacuum friction are calculated numerically for various models. Out of NESS, even though the quantum vacuum frictional force no longer has a definite sign in the rest frame of the radiation, we find the external force needed to keep the particle moving must be in the same direction as the motion of the particle. This then excludes the possibility of making a perpetual motion machine, which could convert the vacuum energy into useful mechanical work. In addition, we find that the deviation of the temperature of the particle from its NESS temperature causes the particle to lose or gain internal energy in such a way that the particle would return to NESS after deviating from it. This enables experimental measurements of the NESS temperature of the particle to serve as a feasible signature for these quantum vacuum frictional effects.",
+   "cats": "hep-th,cond-mat.mes-hall,hep-ph,physics.atom-ph,quant-ph"
+  },
+  {
+   "id": "2108.01539v4",
+   "date": "2021-08-03",
+   "title": "The energetics of quantum vacuum friction: Field fluctuations",
+   "abs": "Quantum fluctuations can induce a friction on a neutral but polarizable particle and cause it to radiate energy even if the particle is moving in free space filled with blackbody radiation, and is not in contact with or close to any surface or other object. We explore the energetics of such a particle moving uniformly in vacuum, continuing our previous investigations of quantum friction. The intrinsic polarizability of the particle is considered to be purely real before it is dressed by radiation. The particle is then guaranteed to be in the nonequilibrium steady state (NESS), where it absorbs and emits energy at the same rate. We first calculate the quantum frictional power and force on the particle in the rest frame of the blackbody radiation from first principles, namely the Maxwell-Heaviside equations and the Lorentz force law. Then we provide a simpler method of obtaining the same quantities in the rest frame of the particle by using the principle of virtual work. The equivalence of the two approaches is illustrated. The formulas we derive for quantum vacuum frictional power and force are fully relativistic and applicable to finite temperature. In NESS, the quantum vacuum frictional force on the particle is shown to be a true drag, independent of the model for polarizability and the polarization state of the particle. Finally, we give an estimate of the quantum vacuum friction on a gold atom and comment on the feasibility of detecting such quantum vacuum frictional effects.",
+   "cats": "hep-th,physics.atom-ph,quant-ph"
+  },
+  {
+   "id": "1604.00430v1",
+   "date": "2016-04-01",
+   "title": "The influence of quantum vacuum friction on pulsars",
+   "abs": "We firstly revisit the energy loss mechanism known as quantum vacuum friction (QVF), clarifying some of its subtleties. Then we investigate the observables that could easily differentiate QVF from the classical magnetic dipole radiation for pulsars with braking indices (n) measured accurately. We show this is specially the case for the time evolution of a pulsar's magnetic dipole direction ($\\dotφ$) and surface magnetic field ($\\dot{B}_0$). As it is well known in the context of the classic magnetic dipole radiation, $n<3$ would only be possible for positive $(\\dot{B}_0/B_0 + \\dotφ/\\tanφ)$, which, for instance, leads to $\\dot{B}_0>0$ ($\\dotφ>0$) when $φ$ ($B_0$) is constant. On the other hand, we show that QVF can result in very contrasting predictions with respect to the above ones. Finally, even in the case $\\dot{B}_0$ in both aforesaid models for a pulsar has the same sign, for a given $φ$, we show that they give rise to different associated timescales, which could be another way to falsify QVF.",
+   "cats": "astro-ph.HE,astro-ph.SR,gr-qc,nucl-th"
+  },
+  {
+   "id": "0804.1841v2",
+   "date": "2008-04-11",
+   "title": "Quantum Vacuum Friction in Highly Magnetized Neutron Stars",
+   "abs": "In this letter we calculate the energy loss of highly magnetized neutron star due to friction with quantum vacuum, namely Quantum Vacuum Friction (QVF). Taking into account one-loop corrections in the effective Heisenberg-Euler Lagrangian of the light-light interaction, we derive an analytic expression for QVF allowing us to consider magnetic field at the surface of the star as high as $10^{11} $T. In the case of magnetars with high magnetic field above the QED critical field, we show that the energy loss by QVF dominates the energy loss process. This has important consequences, in particular on the inferred value of the magnetic field. This also indicates the need for independent measurements of magnetic field, energy loss rate, and of the braking index to fully characterize magnetars.",
+   "cats": "astro-ph"
+  },
+  {
+   "id": "1504.02204v4",
+   "date": "2015-04-09",
+   "title": "Spindown of magnetars: Quantum Vacuum Friction?",
+   "abs": "Magnetars are proposed to be peculiar neutron stars which could power their X-ray radiation by super-strong magnetic fields as high as $\\gtrsim 10^{14}$ G. However, no direct evidence for such strong fields is obtained till now, and the recent discovery of low magnetic field magnetars even indicates that some more efficient radiation mechanism than magnetic dipole radiation should be included. In this paper, quantum vacuum friction (QVF) is suggested to be a direct consequence of super-strong {\\em surface} fields, therefore the magnetar model could then be tested further through the QVF braking. Pulsars' high surface magnetic field interacting with the quantum vacuum result in a significantly high spindown rate ($\\dot{P}$). It is found that QVF dominates the energy loss of pulsars when pulsar's rotation period and its first derivative satisfy the relationship $P^3\\cdot \\dot{P}>0.63\\times10^{-16}ξ^{-4}$s$^2$, where $ξ$ is the ratio of the surface magnetic field over diploe magnetic field. In the \"QVF $+$ magnetodipole\" joint braking scenario, the spindown behavior of magnetars should be quite different from that in the pure magnetodipole model. We are expecting these results could be tested by magnetar candidates, especially the low magnetic field ones, in the future.",
+   "cats": "astro-ph.HE"
+  },
+  {
+   "id": "2303.00948v1",
+   "date": "2023-03-02",
+   "title": "Quantum friction in the presence of a perfectly conducting plate",
+   "abs": "A neutral but polarizable particle at rest near a perfectly conducting plate feels a force normal to the surface of the plate, which tends to pull the particle towards the plate. This is the well-known Casimir-Polder force, which has long been theoretically proposed and experimentally observed. In this paper, we explore the transverse frictional force on an atom moving uniformly parallel to a perfectly conducting plate. Although many theoretical predictions can be found for the quantum friction on a particle moving above an imperfect surface, the extreme situation with a perfectly conducting plate seems to have been largely ignored by the theoretical community. We investigate this ideal case as a natural extension of our previous works on quantum vacuum friction (blackbody friction), and conclude that there does exist a quantum frictional force on an atom moving above a perfectly conducting plate. Very interestingly, the distance dependence, the temperature dependence and even the sign of the frictional force can depend on the polarization state of the atom. For an isotropic atom with a static polarizability, the resultant frictional force is found to be negative definite and therefore remains a true drag. Just above the surface of the plate, the magnitude of the frictional force is twice that of the quantum vacuum friction in the absence of the plate.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1010.0597v1",
+   "date": "2010-10-04",
+   "title": "Quantum Vacuum influence on the evolution of Pulsars",
+   "abs": "In this letter we show that Quantum Vacuum Friction (QVF) should play an important role in neutron star evolution. Taking into account this effect we show that magnetars could be understood as a natural evolution of standard pulsars. For the Crab pulsar, of which the characteristic age is known, we present the first completely coherent time evolution for its period and braking index. For this pulsar we also give the predicted value of the current first derivative of the braking index, providing a very important test to confirm QVF.",
+   "cats": "astro-ph.SR,quant-ph"
+  },
+  {
+   "id": "2301.10868v1",
+   "date": "2023-01-25",
+   "title": "Near-field GHz rotation and sensing with an optically levitated nanodumbbell",
+   "abs": "A levitated non-spherical nanoparticle in a vacuum is ideal for studying quantum rotations and is an extremely sensitive torque and force detector. It has been proposed to probe fundamental particle-surface interactions such as the Casimir torque and the rotational quantum vacuum friction, which require it to be driven to rotate near a surface at sub-micrometer separations. Here, we optically levitate a silica nanodumbbell in a vacuum at about 430 nm away from a sapphire surface and drive it to rotate at GHz frequencies. The relative linear speed between the tip of the nanodumbbell and the surface reaches 1.4 km/s at a sub-micrometer separation. The rotating nanodumbbell near the surface demonstrates a torque sensitivity of $(5.0 \\pm 1.1) \\times 10^{-26} {\\rm NmHz}^{-1/2}$ at room temperature. Moreover, we levitate a nanodumbbell near a gold nanograting and use it to probe the near-field intensity distribution beyond the optical diffraction limit. Our numerical simulation shows it is promising to detect the Casimir torque between a nanodumbbell and a nanograting.",
+   "cats": "quant-ph,physics.optics"
+  }
+ ],
+ "anomalous_heating": [
+  {
+   "id": "1708.03147v1",
+   "date": "2017-08-10",
+   "title": "Measuring anomalous heating in a planar ion trap with variable ion-surface separation",
+   "abs": "Cold ions trapped in the vicinity of conductive surfaces experience heating of their oscillatory motion. Typically, the rate of this heating is orders of magnitude larger than expected from electric field fluctuations due to thermal motion of electrons in the conductors. This effect, known as anomalous heating, is not fully understood. One of the open questions is the heating rate's dependence on the ion-electrode separation. We present a direct measurement of this dependence in an ion trap of simple planar geometry. The heating rates are determined by taking images of a single $^{172}$Yb${^+}$ ion's resonance fluorescence after a variable heating time and deducing the trapped ion's temperature from measuring its average oscillation amplitude. Assuming a power law for the heating rate vs. ion-surface separation dependence, an exponent of -3.79 $\\pm$ 0.12 is measured.",
+   "cats": "physics.atom-ph"
+  },
+  {
+   "id": "1101.3207v2",
+   "date": "2011-01-17",
+   "title": "Microfabricated Ion Traps",
+   "abs": "Ion traps offer the opportunity to study fundamental quantum systems with high level of accuracy highly decoupled from the environment. Individual atomic ions can be controlled and manipulated with electric fields, cooled to the ground state of motion with laser cooling and coherently manipulated using optical and microwave radiation. Microfabricated ion traps hold the advantage of allowing for smaller trap dimensions and better scalability towards large ion trap arrays also making them a vital ingredient for next generation quantum technologies. Here we provide an introduction into the principles and operation of microfabricated ion traps. We show an overview of material and electrical considerations which are vital for the design of such trap structures. We provide guidance in how to choose the appropriate fabrication design, consider different methods for the fabrication of microfabricated ion traps and discuss previously realized structures. We also discuss the phenomenon of anomalous heating of ions within ion traps, which becomes an important factor in the miniaturization of ion traps.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1911.05317v2",
+   "date": "2019-11-13",
+   "title": "Convenient Real-Time Monitoring of the Contamination of Surface Ion Trap",
+   "abs": "Recent studies indicated that contamination by adatoms on the surface ion trap can generate contact potential, leading to fluctuations in patch potential. By investigating contamination induced by surface adatoms during a loading process, a direct physical image of the contamination process and the relationship between the capacitance change and the contamination from surface adatoms is examined theoretically and experimentally. From the relationship, the contamination by surface adatoms and the effect of in situ treatment process can be monitored by the capacitance between electrodes in real time. This study is foundational to further research on anomalous heating with practical applications in quantum information processing from surface ion traps.",
+   "cats": "physics.app-ph,physics.atom-ph,quant-ph"
+  },
+  {
+   "id": "1109.2995v1",
+   "date": "2011-09-14",
+   "title": "Finite geometry models of electric field noise from patch potentials in ion traps",
+   "abs": "We model electric field noise from fluctuating patch potentials on conducting surfaces by taking into account the finite geometry of the ion trap electrodes to gain insight into the origin of anomalous heating in ion traps. The scaling of anomalous heating rates with surface distance, $d$, is obtained for several generic geometries of relevance to current ion trap designs, ranging from planar to spheroidal electrodes. The influence of patch size is studied both by solving Laplace's equation in terms of the appropriate Green's function as well as through an eigenfunction expansion. Scaling with surface distance is found to be highly dependent on the choice of geometry and the relative scale between the spatial extent of the electrode, the ion-electrode distance, and the patch size. Our model generally supports the $d^{-4}$ dependence currently found by most experiments and models, but also predicts geometry-driven deviations from this trend.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1112.5419v1",
+   "date": "2011-12-22",
+   "title": "Reduction of anomalous heating in an in-situ-cleaned ion trap",
+   "abs": "Anomalous heating of trapped atomic ions is a major obstacle to their use as quantum bits in a scalable quantum computer. The physical origin of this heating is not fully understood, but experimental evidence suggests that it is caused by electric-field noise emanating from the surface of the trap electrodes. In this study, we have investigated the role that adsorbates on the electrodes play by identifying contaminant overlayers, developing an in situ argon-ion beam cleaning procedure, and measuring ion heating rates before and after cleaning the trap electrodes' surfaces. We find a reduction of two orders of magnitude in heating rate after cleaning.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1009.2834v1",
+   "date": "2010-09-15",
+   "title": "Fabrication and heating rate study of microscopic surface electrode ion traps",
+   "abs": "We report heating rate measurements in a microfabricated gold-on-sapphire surface electrode ion trap with trapping height of approximately 240 micron. Using the Doppler recooling method, we characterize the trap heating rates over an extended region of the trap. The noise spectral density of the trap falls in the range of noise spectra reported in ion traps at room temperature. We find that during the first months of operation the heating rates increase by approximately one order of magnitude. The increase in heating rates is largest in the ion loading region of the trap, providing a strong hint that surface contamination plays a major role for excessive heating rates. We discuss data found in the literature and possible relation of anomalous heating to sources of noise and dissipation in other systems, namely impurity atoms adsorbed on metal surfaces and amorphous dielectrics.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2107.01177v1",
+   "date": "2021-07-02",
+   "title": "How Correlated Adsorbate Dynamics on Realistic Substrates Can Give Rise to 1/ω Electric-Field Noise in Surface Ion Traps",
+   "abs": "Ion traps are promising architectures for implementing scalable quantum computing, but they suffer from excessive \"anomalous\" heating that prevents their full potential from being realized. This heating, which is orders of magnitude larger than that expected from Johnson-Nyquist noise, results in ion motion that leads to decoherence and reduced fidelity in quantum logic gates. The exact origin of anomalous heating is an open question, but experiments point to adsorbates on trap electrodes as a likely source. Many different models of anomalous heating have been proposed, but these models have yet to pinpoint the atomistic origin of the experimentally-observed $1/ω$ electric field noise scaling observed in ion traps at frequencies between 0.1-10 MHz. In this work, we perform the first computational study of the ion trap electric field noise produced by the motions of multiple monolayers of adsorbates described by first principles potentials. In so doing, we show that correlated adsorbate motions play a definitive role in producing $1/ω$ noise and identify candidate collective adsorbate motions, including translational and rotational motions of adsorbate patches and multilayer exchanges, that give rise to $1/ω$ scaling at the MHz frequencies typically employed in ion traps. These results demonstrate that multi-adsorbate systems, even simple ones, can give rise to a set of activated motions that can produce the $1/ω$ noise observed in ion traps and that collective, rather than individual, adsorbate motions are much more likely to give rise to low-frequency heating.",
+   "cats": "quant-ph,cond-mat.mtrl-sci"
+  },
+  {
+   "id": "1010.6108v2",
+   "date": "2010-10-28",
+   "title": "Superconducting microfabricated ion traps",
+   "abs": "We fabricate superconducting ion traps with niobium and niobium nitride and trap single 88Sr ions at cryogenic temperatures. The superconducting transition is verified and characterized by measuring the resistance and critical current using a 4-wire measurement on the trap structure, and observing change in the rf reflection. The lowest observed heating rate is 2.1(3) quanta/sec at 800 kHz at 6 K and shows no significant change across the superconducting transition, suggesting that anomalous heating is primarily caused by noise sources on the surface. This demonstration of superconducting ion traps opens up possibilities for integrating trapped ions and molecular ions with superconducting devices.",
+   "cats": "quant-ph"
+  }
+ ],
+ "dark_matter_direct": [
+  {
+   "id": "1112.1627v2",
+   "date": "2011-12-07",
+   "title": "On the annual modulation signal in dark matter direct detection",
+   "abs": "We derive constraints on the annual modulation signal in Dark Matter (DM) direct detection experiments in terms of the unmodulated event rate. A general bound independent of the details of DM distribution follows from the assumption that the motion of the earth around the sun is the only source of time variation. The bound is valid for a very general class of particle physics models and also holds in the presence of an unknown unmodulated background. More stringent bounds are obtained, if modest assumptions on symmetry properties of the DM halo are adopted. We illustrate the bounds by applying them to the annual modulation signals reported by the DAMA and CoGeNT experiments in the framework of spin-independent elastic scattering. While the DAMA signal satisfies our bounds, severe restrictions on the DM mass can be set for CoGeNT.",
+   "cats": "hep-ph,astro-ph.CO"
+  },
+  {
+   "id": "hep-ph/9812210v1",
+   "date": "1998-12-01",
+   "title": "SUPERSYMMETRIC DARK MATTER: MSSM and SUGRA schemes in the light of a possible annual modulation effect in WIMP direct search",
+   "abs": "Recently the DAMA/NaI Collaboration reported further indication of a possible modulation effect in WIMP direct detection. In this note we discuss the relevance of this result for supersymmetric theories where the neutralino is the dark matter candidate. We specifically consider the Minimal Supersymmetric extension of the Standard Model (MSSM) and Supergravity-inspired schemes, with possible deviations of the unification conditions at the GUT scale in the Higgs sector. The main results of our analysis show that the annual modulation data are widely compatible with an interpretation in terms of a relic neutralino as the major component of dark matter in the Universe. We also discuss the implications for searches of supersymmetry at accelerators and for indirect searches of neutralino dark matter.",
+   "cats": "hep-ph,astro-ph"
+  },
+  {
+   "id": "2103.16191v1",
+   "date": "2021-03-30",
+   "title": "The role of small scale experiments in the direct detection of dark matter",
+   "abs": "In the direct detection of the galactic dark matter, experiments using cryogenic solid-state detectors or noble liquids play for years a very relevant role, with increasing target mass and more and more complex detection systems. But smaller projects, based on very sensitive, advanced detectors following new technologies, could help in the exploration of the different proposed dark matter scenarios too. There are experiments focused on the observation of distinctive signatures of dark matter, like an annual modulation of the interaction rates or the directionality of the signal; other ones are intended to specifically investigate low mass dark matter candidates or particular interactions. For this kind of dark matter experiments at small scale, the physics case will be discussed and selected projects will be described, summarizing the basics of their detection methods and presenting their present status, recent results and prospects.",
+   "cats": "astro-ph.IM,hep-ex,hep-ph,physics.ins-det"
+  },
+  {
+   "id": "2003.04545v3",
+   "date": "2020-03-10",
+   "title": "Annual Modulation in Direct Dark Matter Searches",
+   "abs": "The measurement of an annual modulation in the event rate of direct dark matter detection experiments is a powerful tool for dark matter discovery. Indeed, several experiments have already claimed such a discovery in the past decade. While most of them have later revoked their conclusions, and others have found potentially contradictory results, one still stands today. This paper explains the potential as well as the challenges of annual modulation measurements, and gives an overview of past, present and future direct detection experiments.",
+   "cats": "astro-ph.CO,astro-ph.IM,hep-ex,physics.ins-det"
+  },
+  {
+   "id": "1209.3339v3",
+   "date": "2012-09-14",
+   "title": "Annual Modulation of Dark Matter: A Review",
+   "abs": "Direct detection experiments, which are designed to detect the scattering of dark matter off nuclei in detectors, are a critical component in the search for the Universe's missing matter. The count rate in these experiments should experience an annual modulation due to the relative motion of the Earth around the Sun. This modulation, not present for most known background sources, is critical for solidifying the origin of a potential signal as dark matter. In this article, we review the physics of annual modulation, discussing the practical formulae needed to interpret a modulating signal. We focus on how the modulation spectrum changes depending on the particle and astrophysics models for the dark matter. For standard assumptions, the count rate has a cosine dependence with time, with a maximum in June and a minimum in December. Well-motivated generalizations of these models, however, can affect both the phase and amplitude of the modulation. We show how a measurement of an annually modulating signal could teach us about the presence of substructure in the Galactic halo or about the interactions between dark and baryonic matter. Although primarily a theoretical review, we briefly discuss the current experimental situation for annual modulation and future experimental directions.",
+   "cats": "astro-ph.CO,hep-ph"
+  },
+  {
+   "id": "1308.1953v2",
+   "date": "2013-08-08",
+   "title": "Effect of Gravitational Focusing on Annual Modulation in Dark-Matter Direct-Detection Experiments",
+   "abs": "The scattering rate at dark-matter direct-detection experiments should modulate annually due to the Earth's orbit around the Sun. The rate is typically thought to be extremized around June 1, when the relative velocity of the Earth with respect to the dark-matter wind is maximal. We point out that gravitational focusing can alter this modulation phase. Unbound dark-matter particles are focused by the Sun's gravitational potential, affecting their phase-space density in the lab frame. Gravitational focusing can result in a significant overall shift in the annual-modulation phase, which is most relevant for dark matter with low scattering speeds. The induced phase shift for light O(10) GeV dark matter may also be significant, depending on the threshold energy of the experiment.",
+   "cats": "astro-ph.CO,hep-ph"
+  },
+  {
+   "id": "0907.0048v1",
+   "date": "2009-07-01",
+   "title": "Mirror dark matter interpretation of the DAMA/Libra annual modulation signal",
+   "abs": "The DAMA/Libra experiment has recently confirmed the annual modulation signal obtained in the earlier DAMA/NaI experiment, providing strong evidence that they have actually detected dark matter. We examine the implications of this experiment for the mirror dark matter candidate. We show that mirror dark matter successfully explains the latest DAMA/Libra data, whilst also being consistent with the null results of other direct detection experiments.",
+   "cats": "astro-ph.CO,hep-ph"
+  },
+  {
+   "id": "1506.03503v2",
+   "date": "2015-06-10",
+   "title": "Halo-independent tests of dark matter annual modulation signals",
+   "abs": "I derive new halo-independent lower bounds on the product of the dark matter-nucleon scattering cross section and the local dark matter density that are valid for annual modulations of dark matter direct detection signals. They are obtained by making use of halo-independent bounds based on an expansion of the rate on the Earth's velocity that were derived in previous works. In combination with astrophysical measurements of the local energy density, an observed annual modulation implies a lower bound on the cross section that is independent of the velocity distribution and that must be fulfilled by any particle physics model. In order to illustrate the power of the bounds we apply them to DAMA/LIBRA data and obtain quite strong results when compared to the standard halo model predictions. We also extend the bounds to the case of multi-target detectors.",
+   "cats": "hep-ph"
+  }
+ ],
+ "nano_mech_decoherence": [
+  {
+   "id": "2611.27634v1",
+   "date": "2026-11-20",
+   "title": "Quantum control of an electrically levitated nanoparticle with a trapped ion",
+   "abs": "Quantum control of levitated nanoparticles offers a route towards macroscopic quantum states. Here we propose a novel way to achieve it for a nanoparticle levitated electrically in a linear Paul trap together with a single ion, a system recently realized experimentally. By suitably engineering the trap's AC potential, one can parametrically modulate the ion-nanoparticle distance and thus the Coulomb coupling to enable a resonant interaction. For realistic parameters, we calculate that this enables sympathetic cooling of the nanoparticle to its motional ground state by a single, continuously laser-cooled ion. Additional AC drives enable the preparation of squeezed nanoparticle states and of ion-nanoparticle entanglement. Moreover, non-Gaussian states such as Fock and cat states, prepared in the ion with standard trapped-ion techniques, can be transferred to the nanoparticle with high fidelities. We provide complete protocols for each of these states, including all known decoherence sources. Our results establish electrically trapped ion-nanoparticle systems as a platform for quantum control of levitated matter.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2209.11642v2",
+   "date": "2022-09-23",
+   "title": "Interaction Between an Optically Levitated Nanoparticle and Its Thermal Image: Internal Thermometry via Displacement Sensing",
+   "abs": "We propose and theoretically analyze an experiment where displacement sensing of an optically levitated nanoparticle in front of a surface can be used to measure the induced dipole-dipole interaction between the nanoparticle and its thermal image. This is achieved by using a surface that is transparent to the trapping light but reflective to infrared radiation, with a reflectivity that can be time modulated. This dipole-dipole interaction relies on the thermal radiation emitted by a silica nanoparticle having sufficient temporal coherence to correlate the reflected radiation with the thermal fluctuations of the dipole. The resulting force is orders of magnitude stronger than the thermal gradient force and it strongly depends on the internal temperature of the nanoparticle for a particle-to-surface distance greater than two micrometers. We argue that it is experimentally feasible to use displacement sensing of a levitated nanoparticle in front of a surface as an internal thermometer. Experimental access to the internal physics of a levitated nanoparticle in vacuum is crucial to understand the limitations that decoherence poses to current efforts devoted to prepare a nanoparticle in a macroscopic quantum superposition state.",
+   "cats": "physics.optics,cond-mat.mes-hall,quant-ph"
+  },
+  {
+   "id": "1812.09875v1",
+   "date": "2018-12-24",
+   "title": "Cold Damping of an Optically Levitated Nanoparticle to micro-Kelvin Temperatures",
+   "abs": "We implement a cold damping scheme to cool one mode of the center-of-mass motion of an optically levitated nanoparticle in ultrahigh vacuum from room temperature to a record-low temperature of 100 micro-Kelvin. The measured temperature dependence on feedback gain and thermal decoherence rate is in excellent agreement with a parameter-free model. We determine the imprecision-backaction product for our system and provide a roadmap towards ground-state cooling of optically levitated nanoparticles.",
+   "cats": "physics.optics"
+  },
+  {
+   "id": "2012.09693v2",
+   "date": "2020-12-17",
+   "title": "6 GHz hyperfast rotation of an optically levitated nanoparticle in vacuum",
+   "abs": "We report an experimental observation of a record-breaking ultra-high rotation frequency about 6 GHz in an optically levitated nanoparticle system. We optically trap a nanoparticle in the gravity direction with a high numerical aperture (NA) objective lens, which shows significant advantages in compensating the influences of the scattering force and the photophoretic force on the trap, especially at intermediate pressure (about 100 Pa). This allows us to trap a nanoparticle from atmospheric to low pressure ($10^{-3}$ Pa) without using feedback cooling. We measure a highest rotation frequency about 4.3 GHz of the trapped nanoparticle without feedback cooling and a 6 GHz rotation with feedback cooling, which is the fastest mechanical rotation ever reported to date. Our work provides useful guides for efficiently observing hyperfast rotation in the optical levitation system, and may find various applications such as in ultrasensitive torque detection, probing vacuum friction, and testing unconventional decoherence theories.",
+   "cats": "physics.optics,cond-mat.mes-hall,quant-ph"
+  },
+  {
+   "id": "1902.01282v1",
+   "date": "2019-02-04",
+   "title": "Theory for Cavity Cooling of Levitated Nanoparticles via Coherent Scattering: Master Equation Approach",
+   "abs": "We develop a theory for cavity cooling of the center-of-mass motion of a levitated nanoparticle through coherent scattering into an optical cavity. We analytically determine the full coupled Hamiltonian for the nanoparticle, cavity, and free electromagnetic field. By tracing out the latter, we obtain a Master Equation for the cavity and the center of mass motion, where the decoherence rates ascribed to recoil heating, gas pressure, and trap displacement noise are calculated explicitly. Then, we benchmark our model by reproducing published experimental results for three-dimensional cooling. Finally, we use our model to demonstrate the possibility of ground-state cooling along each of the three motional axes. Our work illustrates the potential of cavity-assisted coherent scattering to reach the quantum regime of levitated nanomechanics.",
+   "cats": "quant-ph,physics.optics"
+  },
+  {
+   "id": "2409.08827v4",
+   "date": "2024-09-13",
+   "title": "Three-Dimensional and Selective Displacement Sensing of a Levitated Nanoparticle via Spatial Mode Decomposition",
+   "abs": "We propose and experimentally demonstrate a novel detection method that significantly improves the precision of real-time measurement of the three-dimensional displacement of a levitated dipolar scatterer. Our technique relies on spatial mode sorting of the light scattered by the levitated object, allowing us to selectively extract the position information of all translational degrees of freedom with minimal losses. To this end, we collect all the light back-scattered from a levitated nanoparticle using a parabolic mirror and couple it into a spatial mode sorter. We measure displacement sensitivities ($\\sqrt{S_{\\mathrm{imp}, x}}, \\sqrt{S_{\\mathrm{imp}, y}}, \\sqrt{S_{\\mathrm{imp}, z}}$) $=$ (1.7, 2.4, 1.0) $\\times$ $10^{-14}$ m/$\\sqrt{\\mathrm{Hz}}$ below the zero-point motion ($x_{\\mathrm{zpm}}, y_{\\mathrm{zpm}}, z_{\\mathrm{zpm}}$) $=$ (2.2, 2.4, 1.6) $\\times$ $10^{-12}$ m of the levitated particle considered here. In the regime where environmental decoherence is not limited by gas collision we estimate that our method can reach measurement efficiencies of $(η_{^{\\mathrm{tot}}}^{_{x}}, η_{^{\\mathrm{tot}}}^{_{y}}, η_{^{\\mathrm{tot}}}^{_{z}}) = (0.13, 0.18, 0.33) > 1/9$, which would enable the 3D motional quantum ground state of a levitated optomechanical system.",
+   "cats": "physics.optics,quant-ph"
+  },
+  {
+   "id": "2410.17253v2",
+   "date": "2024-09-03",
+   "title": "Stabilizing nanoparticles in the intensity minimum: feedback levitation on an inverted potential",
+   "abs": "We demonstrate the stable trapping of a levitated nanoparticle on top of an inverted potential using a combination of optical readout and electrostatic control. The feedback levitation on an inverted potential (FLIP) method stabilizes the particle at an intensity minimum. By using a Kalman-filter-based linear-quadratic-Gaussian (LQG) control method, we confine a particle to within $σ_x = (9.0 \\pm 0.5) nm$ of the potential maximum at an effective temperature of $(16 \\pm 1) K$ in a room-temperature environment. Despite drifts in the absolute position of the potential maximum, we can keep the nanoparticle at the apex by estimating the drift from the particle dynamics using the Kalman filter. Our approach may enable new levitation-based sensing schemes with enhanced bandwidth. It also paves the way for optical levitation at zero intensity of an optical potential, which alleviates decoherence effects due to material-dependent absorption and is hence relevant for macroscopic quantum experiments.",
+   "cats": "physics.optics,quant-ph"
+  },
+  {
+   "id": "2012.12260v2",
+   "date": "2020-12-22",
+   "title": "Large Quantum Delocalization of a Levitated Nanoparticle using Optimal Control: Applications for Force Sensing and Entangling via Weak Forces",
+   "abs": "We propose to optimally control the harmonic potential of a levitated nanoparticle to quantum delocalize its center-of-mass motional state to a length scale orders of magnitude larger than the quantum zero-point motion. Using a bang-bang control of the harmonic potential, including the possibility to invert it, the initial ground-state-cooled levitated nanoparticle coherently expands to large scales and then contracts to the initial state in a time-optimal way. We show that this fast loop protocol can be used to enhance force sensing as well as to dramatically boost the entangling rate of two weakly interacting nanoparticles. We parameterize the performance of the protocol, and therefore the macroscopic quantum regime that could be explored, as a function of displacement and frequency noise in the nanoparticle's center-of-mass motion. This noise analysis accounts for the sources of decoherence relevant to current experiments.",
+   "cats": "quant-ph"
+  }
+ ],
+ "gravitational_decoherence": [],
+ "arrow_of_time": [
+  {
+   "id": "0910.5836v1",
+   "date": "2009-10-30",
+   "title": "Can the Arrow of Time be understood from Quantum Cosmology?",
+   "abs": "I address the question whether the origin of the observed arrow of time can be derived from quantum cosmology. After a general discussion of entropy in cosmology and some numerical estimates, I give a brief introduction into quantum geometrodynamics and argue that this may provide a sufficient framework for studying this question. I then show that a natural boundary condition of low initial entropy can be imposed on the universal wave function. The arrow of time is then correlated with the size of the Universe and emerges from an increasing amount of decoherence due to entanglement with unobserved degrees of freedom. Remarks are also made concerning the arrow of time in multiverse pictures and scenarios motivated by dark energy.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "1203.5774v2",
+   "date": "2012-03-26",
+   "title": "Entanglement arrow of time in the multiverse",
+   "abs": "In this paper it is presented the model of a multiverse made up of entangled pairs of universes. The arrow of time obtained from the principles of thermodynamics and the arrow of time given by the thermodynamics of entanglement for single universes are analyzed. The latter requires that the single universes expand once they have crossed the quantum barrier at the Euclidean regime. The possible relationship with respect to the grow of local structures in a single universe is also discussed.",
+   "cats": "gr-qc,hep-th"
+  },
+  {
+   "id": "gr-qc/0609006v2",
+   "date": "2006-09-01",
+   "title": "The Arrow of Time Forbids a Positive Cosmological Constant $Λ$",
+   "abs": "Motivated by the mounting evidence for dark energy, here we explore the consequences of a fundamental cosmological constant $Λ$ for our universe. We show that when the gravitational entropy of a pure DeSitter state ultimately wins over matter, then the thermodynamic arrow of time in our universe must reverse in scales of order a Hubble time. We find that due to the dynamics of gravity and nonlocal entanglement, a finite size system such as a DeSitter patch with horizon size $H_0^{-1}$ has a finite lifetime $Δt$. This phenomenon arises from the dynamic gravitational instabilities that develop during a DeSitter epoch and turn catastrophic. A reversed arrow of time is clearly in disagreement with observations. Thus we are led to conclude: Nature forbids a fundamental $Λ$. Or else general relativity must be modified in the IR regime when $Λ$ dominates the expansion of the Universe.",
+   "cats": "gr-qc,astro-ph,hep-ph,hep-th"
+  },
+  {
+   "id": "2405.03418v1",
+   "date": "2024-05-06",
+   "title": "The Decoherent Arrow of Time and the Entanglement Past Hypothesis",
+   "abs": "If an asymmetry in time does not arise from the fundamental dynamical laws of physics, it may be found in special boundary conditions. The argument normally goes that since thermodynamic entropy in the past is lower than in the future according to the Second Law of Thermodynamics, then tracing this back to the time around the Big Bang means the universe must have started off in a state of very low thermodynamic entropy: the Thermodynamic Past Hypothesis. In this paper, we consider another boundary condition that plays a similar role, but for the decoherent arrow of time, i.e. the quantum state of the universe is more mixed in the future than in the past. According to what we call the Entanglement Past Hypothesis, the initial quantum state of the universe had very low entanglement entropy. We clarify the content of the Entanglement Past Hypothesis, compare it with the Thermodynamic Past Hypothesis, and identify some challenges and open questions for future research.",
+   "cats": "quant-ph,gr-qc,physics.hist-ph"
+  },
+  {
+   "id": "1911.03021v3",
+   "date": "2019-11-08",
+   "title": "Wormholes and the Thermodynamic Arrow of Time",
+   "abs": "In classical thermodynamics, heat cannot spontaneously pass from a colder system to a hotter system, which is called the thermodynamic arrow of time. However, if the initial states are entangled, the direction of the thermodynamic arrow of time may not be guaranteed. Here we take the thermofield double state at $0+1$ dimension as the initial state and assume its gravity duality to be the eternal black hole in AdS$_2$ space. We make the temperature difference between the two sides by changing the Hamiltonian. We turn on proper interaction between the two sides and calculate the changes in energy and entropy. The energy transfer, as well as the thermodynamic arrow of time, are mainly determined by the competition between two channels: thermal diffusion and anomalous heat flow. The former is not related to the wormhole and obeys the thermodynamic arrow of time; the latter is related to the wormhole and reverses the thermodynamic arrow of time, i.e. transferring energy from the colder side to the hotter side at the cost of entanglement consumption. Finally, we find that the thermal diffusion wins the competition, and the whole thermodynamic arrow of time has not been reversed.",
+   "cats": "hep-th,cond-mat.str-el,gr-qc,quant-ph"
+  },
+  {
+   "id": "1211.6366v1",
+   "date": "2012-11-27",
+   "title": "Inter-universal entanglement",
+   "abs": "Quantum information theory and the multiverse are two of the greatest outcomes of the XX century physics. The consideration of entanglement between the quantum states of two or more universes in a multiverse scenario provides us with a completely new paradigm that opens the door to novel approaches for traditionally unsolved problems in cosmology. More precisely, the problems of the cosmological constant, the arrow of time and the choice of boundary conditions, among others. It also encourages us to adopt new points of view about major philosophical ideas. In this chapter, we shall present the main features that may characterize inter-universal entanglement and it will be addressed the customary problems of cosmology from the new perspective that the quantum multiverse scenario supplies us with. In summary, the appropriate boundary condition that has to be imposed on the quantum state of the whole multiverse allows us to interpret it as made up of entangled pairs of universes. Then, a quantum thermodynamical description of single universes can be given and it can be shown that it may induce observable effects in the energy properties of the Universe. The effects that the boundary condition of the multiverse has on the vacuum energy and the arrow of time of single universes are also studied. As a consequence of inter-universal entanglement, the former might be discriminated from observational data and the latter would favor the growth of cosmic structures that increase the amount of local entropy mainly in the very early phase of the universe. All these characteristics of inter-universal entanglement would eventually impel us to develop the concept of the physical multiverse, one for which the theory could be not only fallible but also indirectly observed.",
+   "cats": "gr-qc,hep-th"
+  },
+  {
+   "id": "1512.08959v1",
+   "date": "2015-12-30",
+   "title": "Entanglement time in the primordial universe",
+   "abs": "We investigate the behavior of the entanglement entropy of space in the primordial phase of the universe before the beginning of cosmic inflation. We argue that in this phase the entanglement entropy of a region of space grows from a zero-law to an area-law. This behavior provides a quantum version of the classical BKL conjecture that spatially separated points decouple in the approach to a cosmological singularity. We show that the relational growth of the entanglement entropy with the scale factor provides a new statistical notion of arrow of time in quantum gravity. The growth of entanglement in the pre-inflationary phase provides a mechanism for the production of the quantum correlations present at the beginning of inflation and imprinted in the CMB sky.",
+   "cats": "gr-qc,astro-ph.CO,hep-th"
+  },
+  {
+   "id": "1002.4568v2",
+   "date": "2010-02-24",
+   "title": "Gravity as Quantum Entanglement Force",
+   "abs": "We conjecture that the total quantum entanglement of matter and vacuum in the universe tends to increase with time, like entropy, and that an effective force is associated with this tendency. We also suggest that gravity and dark energy are types of quantum entanglement forces, similar to Verlinde's entropic force, and give holographic dark energy with an equation of state comparable to current observational data. This connection between quantum entanglement and gravity could give some new insights into the origins of gravity, dark energy, and the arrow of time.",
+   "cats": "hep-th,astro-ph.CO,quant-ph"
+  }
+ ],
+ "fine_structure_vary": [
+  {
+   "id": "astro-ph/0210531v1",
+   "date": "2002-10-24",
+   "title": "Does the fine structure constant vary? A third quasar absorption sample consistent with varying alpha",
+   "abs": "We report preliminary results from a third sample of quasar absorption line spectra from the Keck telescope which has been studied to search for any possible variation of the fine structure constant, alpha. This third sample, which is larger than the sum of the two previously published samples, shows the same effect, and also gives, as do the previous two samples, a significant result. The combined sample yields a highly significant effect, da/a = (alpha_z - alpha_0)/alpha_0 = -0.57 +/- 0.10 x 10^{-5}, averaged over the redshift range 0.2 < z < 3.7. We include a brief discussion of small-scale kinematic structure in quasar absorbing clouds. However, kinematics are unlikely to impact significantly on the averaged non-zero da/a above, and we have so far been unable to identify any systematic effect which can explain it. New measurements of quasar spectra obtained using independent instrumentation and telescopes are required to properly check the Keck results.",
+   "cats": "astro-ph"
+  },
+  {
+   "id": "astro-ph/0611080v3",
+   "date": "2006-11-02",
+   "title": "Revisiting VLT/UVES constraints on a varying fine-structure constant",
+   "abs": "Current analyses of VLT/UVES quasar spectra disagree with the Keck/HIRES evidence for a varying fine-structure constant, alpha. To investigate this we introduce a simple method for calculating the minimum possible uncertainty on Delta(alpha)/alpha for a given quasar absorber. For many absorbers in Chand et al. (2004) and for the single-absorber constraint of Levshakov et al. (2006) the quoted uncertainties are smaller than the minimum allowed by the UVES data. Failure of this basic consistency test prevents reliable comparison of the UVES and HIRES results.",
+   "cats": "astro-ph"
+  },
+  {
+   "id": "0911.4512v1",
+   "date": "2009-11-23",
+   "title": "Keck constraints on a varying fine-structure constant: wavelength calibration errors",
+   "abs": "The Keck telescope's HIRES spectrograph has previously provided evidence for a smaller fine-structure constant, alpha, compared to the current laboratory value, in a sample of 143 quasar absorption systems: da/a=(-0.57+/-0.11)x10^{-5}. This was based on a variety of metal-ion transitions which, if alpha varies, experience different relative velocity shifts. This result is yet to be robustly contradicted, or confirmed, by measurements on other telescopes and spectrographs; it remains crucial to do so. It is also important to consider new possible instrumental systematic effects which may explain the Keck/HIRES results. Griest et al. (2009, arXiv:0904.4725v1) recently identified distortions in the echelle order wavelength scales of HIRES with typical amplitudes +/-250m/s. Here we investigate the effect such distortions may have had on the Keck/HIRES varying alpha results. We demonstrate that they cause a random effect on da/a from absorber to absorber because the systems are at different redshifts, placing the relevant absorption lines at different positions in different echelle orders. The typical magnitude of the effect on da/a is ~0.4x10^{-5} per absorber which, compared to the median error on da/a in the sample, ~1.9x10^{-5}, is relatively small. Consequently, the weighted mean value changes by less than 0.05x10^{-5} if the corrections we calculate are applied. Nevertheless, we urge caution, particularly for analyses aiming to achieve high precision da/a measurements on individual systems or small samples, that a much more detailed understanding of such intra-order distortions and their dependence on observational parameters is important if they are to be avoided or modelled reliably. [Abridged]",
+   "cats": "astro-ph.CO,astro-ph.IM"
+  },
+  {
+   "id": "2409.01554v3",
+   "date": "2024-09-03",
+   "title": "Measuring the Time Variation of the Fine-structure Constant with Quasars Detected by LAMOST",
+   "abs": "The [O III] $λλ 4960,5008$ emission lines in the optical spectra of galaxies and quasars have been widely used to investigate the possible variation of the fine-structure constant $α$ over cosmic time. In this work, we utilize the Large Sky Area Multi-object Fiber Spectroscopic Telescope (LAMOST) quasar survey, for the first time, to measure the relative $α$ variation $Δα/α$ in time through the [O III] doublet method. From the LAMOST Data Release 9 quasar catalog, we refine a sample of 209 quasar spectra with strong and narrow [O III] emission lines over a redshift range of $0<z<0.8$. Analysis on all of the 209 spectra obtains $Δα/α= (0.5 \\pm 3.7) \\times 10^{-4}$, which suggests that there is no evidence of varying $α$ on the explored cosmological timescales. Assuming a linear variation, the mean rate of change in $Δα/α$ is limited to be $(-3.4 \\pm 2.4)\\times 10^{-13}$ $\\mathrm{yr^{-1}}$ in the last 7.0 Gyr. While our LAMOST-based constraint on $Δα/α$ is not competitive with those of the Sloan Digital Sky Survey (SDSS) quasar observations, our analysis serves to corroborate the results of SDSS with another independent survey.",
+   "cats": "astro-ph.CO,gr-qc,hep-ph,hep-th"
+  },
+  {
+   "id": "1409.4467v2",
+   "date": "2014-09-15",
+   "title": "Impact of instrumental systematic errors on fine-structure constant measurements with quasar spectra",
+   "abs": "We present a new `supercalibration' technique for measuring systematic distortions in the wavelength scales of high resolution spectrographs. By comparing spectra of `solar twin' stars or asteroids with a reference laboratory solar spectrum, distortions in the standard thorium--argon calibration can be tracked with $\\sim$10 m s$^{-1}$ precision over the entire optical wavelength range on scales of both echelle orders ($\\sim$50--100 Å) and entire spectrographs arms ($\\sim$1000--3000 Å). Using archival spectra from the past 20 years we have probed the supercalibration history of the VLT--UVES and Keck--HIRES spectrographs. We find that systematic errors in their wavelength scales are ubiquitous and substantial, with long-range distortions varying between typically $\\pm$200 m s$^{-1}$ per 1000 Å. We apply a simple model of these distortions to simulated spectra that characterize the large UVES and HIRES quasar samples which previously indicated possible evidence for cosmological variations in the fine-structure constant, $α$. The spurious deviations in $α$ produced by the model closely match important aspects of the VLT--UVES quasar results at all redshifts and partially explain the HIRES results, though not self-consistently at all redshifts. That is, the apparent ubiquity, size and general characteristics of the distortions are capable of significantly weakening the evidence for variations in $α$ from quasar absorption lines.",
+   "cats": "astro-ph.IM,astro-ph.CO,gr-qc,hep-ph"
+  },
+  {
+   "id": "astro-ph/0309273v2",
+   "date": "2003-09-09",
+   "title": "Local and Global Variations of The Fine Structure Constant",
+   "abs": "Using the BSBM varying-alpha theory, with dark matter dominated by magnetic energy, and the spherical collapse model for cosmological structure formation, we have studied the effects of the dark-energy equation of state and the coupling of alpha to the matter fields on the space and time evolution of alpha. We have compared its evolution inside virialised overdensities with that in the cosmological background, using the standard ($% Λ=0$) $CDM$ model of structure formation and the dark-energy modification, $wCDM$. We find that, independently of the model of structure formation one considers, there is always a difference between the value of alpha in an overdensity and in the background. In a $SCDM$ model, this difference is the same, independent of the virialisation redshift of the overdense region. In the case of a $wCDM$ model, especially at low redshifts, the difference depends on the time when virialisation occurs and the equation of state of the dark energy. At high redshifts, when the $wCDM$ model becomes asymptotically equivalent to the $SCDM$ one, the difference is constant. At low redshifts, when dark energy starts to dominate the cosmological expansion, the difference between alpha in a cluster and in the background grows. The inclusion of the effects of inhomogeneity leads naturally to no observable local time variations of alpha on Earth and in our Galaxy even though time variations can be significant on quasar scales. The inclusion of the effects of inhomogeneous cosmological evolution are necessary if terrestrial and solar-system bounds on the time variation of the fine structure 'constant' are to be correctly compared with extragalactic data.",
+   "cats": "astro-ph,gr-qc,hep-ph,hep-th"
+  },
+  {
+   "id": "astro-ph/0301507v3",
+   "date": "2003-01-26",
+   "title": "Does the fine-structure constant vary with cosmological epoch?",
+   "abs": "We use the strong nebular lines of O III, 5007 A and 4959 A, to set a robust upper limit on the time dependence of the fine structure constant. We find |alpha^{-1} d alpha(t)/dt | < 2*10^{-13} yr, corresponding to Delta alpha/alpha(0) = (0.7 +- 1.4) * 10^{-4} for quasars with 0.16 < z < 0.80 obtained from the SDSS Early Data Release. Using a blind analysis, we show that the upper limit given here is invariant with respect to 17 different ways of selecting the sample and analyzing the data. As a by-product, we show that the ratio of transition probabilities for the 5007 A and the 4959 A lines is2.99 +- 0.02, in good agreement with (but more accurate than) theoretical estimates. We compare and contrast the O III emission line method used here with the Many-Multiplet method that has been used recently to suggest evidence for a time-dependent alpha. In an Appendix, we have analyzed the larger quasar sample from the SDSS Data Release One Sample and find Delta alpha/alpha(0) = (1.2 +- 0.7) * 10^{-4}.",
+   "cats": "astro-ph,gr-qc,hep-ex,hep-ph"
+  },
+  {
+   "id": "astro-ph/0501168v2",
+   "date": "2005-01-10",
+   "title": "On variations in the fine-structure constant and stellar pollution of quasar absorption systems",
+   "abs": "At redshifts z_abs < 2, quasar absorption-line constraints on space-time variations in the fine-structure constant, alpha, rely on the comparison of MgII and FeII transition wavelengths. One potentially important uncertainty is the relative abundance of Mg isotopes in the absorbers which, if different from solar, can cause spurious shifts in the measured wavelengths and, therefore, alpha. Here we explore chemical evolution models with enhanced populations of intermediate-mass (IM) stars which, in their asymptotic giant branch (AGB) phase, are thought to be the dominant factories for heavy Mg isotopes at the low metallicities typical of quasar absorption systems. By design, these models partially explain recent Keck/HIRES evidence for a smaller alpha in z_abs < 2 absorption clouds than on Earth. However, such models also over-produce N, violating observed abundance trends in high-z_abs damped Lyman-alpha systems (DLAs). Our results do not support the recent claim of Ashenfelter, Mathews & Olive (2004b) that similar models of IM-enhanced initial mass functions (IMFs) may simultaneously explain the HIRES varying-alpha data and DLA N abundances. We explore the effect of the IM-enhanced model on Si, Al and P abundances, finding it to be much-less pronounced than for N. We also show that the 13C/12C ratio, as measured in absorption systems, could constitute a future diagnostic of non-standard models of the high-redshift IMF.",
+   "cats": "astro-ph"
+  }
+ ],
+ "isotropy_quasar": [
+  {
+   "id": "2606.00551v1",
+   "date": "2026-05-30",
+   "title": "Testing the cosmological principle with quasars",
+   "abs": "The inferred velocity is consistent at the 1.56 σ level with the value of 370 km/s from a purely kinematic interpretation of the CMB dipole. Based on the motion direction component analysis, we have not found any significant deviation from cosmological principle in current released quasars data. The cosmological principle posits that the universe is homogeneous and isotropic on the large scales. In history, the cosmological principle was confirmed by various cosmological observations from CMB to large scale structure. However, several new challenges to the cosmological principle were reported in recent years, particularly in radio observations from overdispersed radio source counts to quasars. Here, we firstly present studies on the peculiar velocity of large-scale anisotropy by measuring the dipole signal from the DESI DR1 catalogue with a sample of 1,176,570 quasars (0.8 < z < 3.0). Our analysis reveals the peculiar velocity of $|v| = 443.8 \\pm 204.1$ km/s towards $(l, b) = (107.4^\\circ \\pm 86.8^\\circ, 28.4^\\circ \\pm 45.2^\\circ)$ in Galactic coordinates.The motion direction deviates from the CMB dipole (264.02$^\\circ$, 48.253$^\\circ$). The inferred velocity is consistent at the 1.56 $σ$ level with the value of 370 km/s from a purely kinematic interpretation of the CMB dipole. Based on the motion direction component analysis, we have not found any significant deviation from cosmological principle in current released quasars data.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2009.14826v2",
+   "date": "2020-09-30",
+   "title": "A Test of the Cosmological Principle with Quasars",
+   "abs": "We study the large-scale anisotropy of the Universe by measuring the dipole in the angular distribution of a flux-limited, all-sky sample of 1.36 million quasars observed by the Wide-field Infrared Survey Explorer (WISE). This sample is derived from the new CatWISE2020 catalog, which contains deep photometric measurements at 3.4 and 4.6 $μ$m from the cryogenic, post-cryogenic, and reactivation phases of the WISE mission. While the direction of the dipole in the quasar sky is similar to that of the cosmic microwave background (CMB), its amplitude is over twice as large as expected, rejecting the canonical, exclusively kinematic interpretation of the CMB dipole with a p-value of $5\\times10^{-7}$ ($4.9σ$ for a normal distribution, one-sided), the highest significance achieved to date in such studies. Our results are in conflict with the cosmological principle, a foundational assumption of the concordance $Λ$CDM model.",
+   "cats": "astro-ph.CO,gr-qc,hep-ph"
+  },
+  {
+   "id": "2508.20769v1",
+   "date": "2025-08-28",
+   "title": "Solar peculiar motion inferred from dipole anisotropy in redshift distribution of quasars appears to lie along the Galactic Centre direction",
+   "abs": "According to the Cosmological Principle an observer stationary with respect to the comoving coordinates of the expanding universe should find the redshift distribution of distant quasars to be isotropic. However, the observed redshift distribution in a large sample of 1.3 million quasars shows a significant dipole anisotropy. A peculiar motion of the observer could introduce such a dipole anisotropy in the observed redshift distribution. However, the motion inferred therefrom turns out to be not only many times the peculiar motion estimated from the anisotropy in the Cosmic Microwave Background (CMB), but also nearly in a direction at a right angle. The Solar peculiar motion, in fact, turns out to be, quite unexpectedly, in the direction of the Galactic Centre. Such a statistically significant discrepancy in peculiar motion, derived by different methodologies, could imply a violation of the cosmological principle, a cornerstone in the foundation of the standard model.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "1908.10301v1",
+   "date": "2019-08-27",
+   "title": "A search for cosmological anisotropy using the Lyman alpha forest from SDSS quasar spectra",
+   "abs": "The Cosmological Principle, the combined assumptions of cosmological isotropy and homogeneity, underpins the standard model of Big Bang cosmology with which we interpret astronomical observations. A new test of isotropy over the redshift range $2<z<4$ and across large angular scales on the sky is presented. We use the cosmological distribution of neutral hydrogen, as probed by the Ly$α$ forest seen towards distant quasars. The Sloan Digital Sky Survey provides the largest dataset of quasar spectra available to date. We use combined information from Data Releases 12 and 14 to select a sample of 142,661 quasars most suitable for this purpose. The scales covered by the data extend beyond post-inflation causality scales, thus probing initial conditions in the early universe. We identify significant spatially correlated systematic effects that can emulate cosmological anisotropy. Once these systematics have been accounted for, the data are found to be consistent with isotropy, providing an important independent check on the standard model, consistent with results from cosmic microwave background data.",
+   "cats": "astro-ph.CO,astro-ph.GA"
+  },
+  {
+   "id": "2507.02835v1",
+   "date": "2025-07-03",
+   "title": "Revealing a transitional epoch of large-scale cosmic anisotropy in the quasar distribution",
+   "abs": "The Cosmological Principle posits that the Universe is isotropic on the largest scales. While widely supported, this foundational assumption remains testable. We analyse the angular distribution of over one million quasars from the Gaia-unWISE catalogue using Renyi entropy, a multiscale statistical measure sensitive to higher-order clustering. Dividing the sample into three redshift bins, we find that both the low- and high-redshift distributions are statistically consistent with isotropy. However, at intermediate redshift ($1 \\leq z < 2.2$), we detect a statistically significant and scale-dependent anisotropy that persists under stringent masking, suggesting a physical origin. We interpret this as evidence for a transitional epoch in cosmic history, during which large-scale structures such as superclusters became prominent before their growth was gradually damped by the onset of accelerated expansion. These findings position Renyi entropy as a powerful probe of cosmic evolution and highlight the potential thermodynamic links between structure formation, entropy dissipation, and the emergence of large-scale isotropy.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2107.09390v2",
+   "date": "2021-07-20",
+   "title": "Solar system peculiar motion from the Hubble diagram of quasars and testing the Cosmological Principle",
+   "abs": "We determine here peculiar motion of the Solar system, first time from the $m-z$ Hubble diagram of quasars. Observer's peculiar motion causes a systematic shift in the $m-z$ plane between sources lying along the velocity vector and those in the opposite direction, providing a measure of the peculiar velocity. Accordingly, from a sample of $\\sim 1.2 \\times 10^5$ mid-infrared quasars with measured spectroscopic redshifts, we arrive at a peculiar velocity $\\sim 22$ times larger than that from the CMBR dipole, but direction matching within $\\sim 2σ$. Previous findings from number count, sky brightness or redshift dipoles observed in samples of distant AGNs or SNe Ia too had yielded values two to ten times larger than the CMBR value, %but this by far is the largest value arrived at for the peculiar motion, though the direction in all cases agreed with the CMBR dipole. Since a genuine solar peculiar velocity cannot vary from one dataset to the other, an order of magnitude, statistically significant, discordant dipoles, might imply that we may instead have to look for some other cause for the genesis of these dipole, including that of the CMBR. At the same time, a common direction for all these dipoles, determined from completely independent surveys by different groups employing different techniques, might indicate that these dipoles are not resulting from some systematics in the observations or in the data analysis, but could instead suggest a preferred direction in the Universe due to an inherent anisotropy, which, in turn, would be against the Cosmological Principle (CP), the most basic tenet of the modern cosmology.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "1405.4796v4",
+   "date": "2014-05-19",
+   "title": "Peculiar motion of the solar system derived from a dipole anisotropy in the redshift distribution of distant quasars",
+   "abs": "An observer stationary with respect to comoving coordinates of the expanding universe should find the redshift distribution to be isotropic. However, a peculiar motion of the observer would introduce a dipole anisotropy in the observed redshift distribution. Conversely, a dipole anisotropy in observed redshift distribution could be exploited to infer our peculiar motion, or rather of our solar system. We determine here our peculiar velocity by studying the dipole anisotropy in the redshift distribution of a large sample of quasars. The magnitude of the peculiar velocity thus determined turns out to be $2350\\pm280$ km s$^{-1}$, not only much larger than 370 km s$^{-1}$ determined from the dipole anisotropy in the Cosmic Microwave Background Radiation (CMBR), but also nearly in an opposite direction. Such large values for peculiar velocity have been found in a couple of radio surveys too, but with a direction along the CMBR dipole. Large genuine differences in the inferred motion, whether in magnitude or direction, are rather disconcerting since a solar peculiar velocity should not depend upon the method of its determination. Such discordant dipoles imply perhaps an anisotropic universe, violating the cosmological principle, a cornerstone of the modern cosmology.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "1305.4134v2",
+   "date": "2013-05-17",
+   "title": "A large anisotropy in the sky distribution of 3CRR quasars and other radio galaxies",
+   "abs": "We report the presence of large anisotropies in the sky distributions of powerful extended quasars as well as some other sub-classes of radio galaxies in the 3CRR survey, the most reliable and most intensively studied complete sample of strong steep-spectrum radio sources. The anisotropies lie about a plane passing through the equinoxes and the north celestial pole. Out of a total of 48 quasars in the sample, 33 of them lie in one half of the observed sky and the remaining 15 in the other half. The probability that in a random distribution of 3CRR quasars in the sky, statistical fluctuations could give rise to an asymmetry in observed numbers up to this level is only $\\sim 1\\%$. Also only about 1/4th of Fanaroff-Riley 1 (FR1) type of radio galaxies lie in the first half of the observed sky and the remainder in the second half. If we include all the observed asymmetries in the sky distributions of quasars and radio galaxies in the 3CRR sample, the probability of their occurrence by a chance combination reduces to $\\sim 2 \\times 10^{-5}$. Two pertinent but disturbing questions that could be raised here are -- firstly why should there be such large anisotropies present in the sky distribution of some of the strongest and most distant discrete sources, implying inhomogeneities in the universe at very large scales (covering a fraction of the universe)? Secondly why should such anisotropies lie about a great circle decided purely by the orientation of earth's rotation axis and/or the axis of its revolution around the sun? Are these alignments a mere coincidence or do they imply that these axes have a preferential placement in the larger scheme of things, implying an apparent breakdown of the Copernican principle or its more generalization, cosmological principle, upon which the standard cosmological model is based upon?",
+   "cats": "astro-ph.CO"
+  }
+ ],
+ "ai_theory_discovery": [
+  {
+   "id": "2512.15920v1",
+   "date": "2025-12-17",
+   "title": "Introduction to Symbolic Regression in the Physical Sciences",
+   "abs": "Symbolic regression (SR) has emerged as a powerful method for uncovering interpretable mathematical relationships from data, offering a novel route to both scientific discovery and efficient empirical modelling. This article introduces the Special Issue on Symbolic Regression for the Physical Sciences, motivated by the Royal Society discussion meeting held in April 2025. The contributions collected here span applications from automated equation discovery and emergent-phenomena modelling to the construction of compact emulators for computationally expensive simulations. The introductory review outlines the conceptual foundations of SR, contrasts it with conventional regression approaches, and surveys its main use cases in the physical sciences, including the derivation of effective theories, empirical functional forms and surrogate models. We summarise methodological considerations such as search-space design, operator selection, complexity control, feature selection, and integration with modern AI approaches. We also highlight ongoing challenges, including scalability, robustness to noise, overfitting and computational complexity. Finally we emphasise emerging directions, particularly the incorporation of symmetry constraints, asymptotic behaviour and other theoretical information. Taken together, the papers in this Special Issue illustrate the accelerating progress of SR and its growing relevance across the physical sciences.",
+   "cats": "cs.LG,astro-ph.IM,cs.NE,physics.comp-ph,physics.data-an"
+  },
+  {
+   "id": "2511.05849v2",
+   "date": "2025-11-08",
+   "title": "EGG-SR: Embedding Symbolic Equivalence into Symbolic Regression via Equality Graph",
+   "abs": "Symbolic regression seeks to uncover physical laws from experimental data by searching for closed-form expressions, which is an important task in AI-driven scientific discovery. Yet the exponential growth of the search space of expression renders the task computationally challenging. A promising yet underexplored direction for reducing the search space and accelerating training lies in *symbolic equivalence*: many expressions, although syntactically different, define the same function -- for example, $\\log(x_1^2x_2^3)$, $\\log(x_1^2)+\\log(x_2^3)$, and $2\\log(x_1)+3\\log(x_2)$. Existing algorithms treat such variants as distinct outputs, leading to redundant exploration and slow learning. We introduce EGG-SR, a unified framework that integrates symbolic equivalence into a class of modern symbolic regression methods, including Monte Carlo Tree Search (MCTS), Deep Reinforcement Learning (DRL), and Large Language Models (LLMs). EGG-SR compactly represents equivalent expressions through the proposed EGG module (via equality graphs), accelerating learning by: (1) pruning redundant subtree exploration in EGG-MCTS, (2) aggregating rewards across equivalent generated sequences in EGG-DRL, and (3) enriching feedback prompts in EGG-LLM. Theoretically, we show the benefit of embedding EGG into learning: it tightens the regret bound of MCTS and reduces the variance of the DRL gradient estimator. Empirically, EGG-SR consistently enhances a class of symbolic regression models across several benchmarks, discovering more accurate expressions within the same time limit. Project page is at: https://nan-jiang-group.github.io/egg-sr.",
+   "cats": "cs.SC,cs.AI,cs.LG"
+  },
+  {
+   "id": "2602.23561v2",
+   "date": "2026-02-27",
+   "title": "VaSST: Variational Inference for Symbolic Regression using Soft Symbolic Trees",
+   "abs": "Symbolic regression (SR) has gained recent traction in AI-driven scientific discovery for learning closed-form physical laws. Yet existing methods are dominated by heuristic search or data-intensive approaches that often assume low-noise regimes and lack principled uncertainty quantification, while fully probabilistic SR formulations remain scarce. We introduce a scalable probabilistic framework for SR, VaSST, based on variational inference. VaSST uses soft symbolic trees, a continuous relaxation of symbolic expression trees in which discrete operator and feature assignments are replaced by probability distributions over allowable components. This transforms combinatorial symbolic search through an astronomically large expression space into efficient gradient-based optimization while preserving a coherent probabilistic interpretation. The learned soft representations induce posterior distributions over symbolic structures, enabling uncertainty quantification across plausible symbolic forms through posterior-aware symbolic model selection. On simulated experiments and the Feynman Symbolic Regression Database, VaSST achieves strong structural recovery and predictive accuracy compared to state-of-the-art competing SR methods.",
+   "cats": "stat.ME,cs.LG,cs.SC,stat.CO,stat.ML"
+  },
+  {
+   "id": "2607.10127v1",
+   "date": "2026-07-11",
+   "title": "GAE: Graph-Augmented Evolution for Scientific Discovery via Reinforcement Optimization",
+   "abs": "Evolutionary program search guided by Large Language Models (LLMs) has emerged as a powerful paradigm for automated scientific discovery. However, current approaches are fundamentally constrained by three bottlenecks: structurally blind parent selection, sparse whole-program evaluation rewards, and static mutation operators that fail to adapt during search. We present GAE (Graph-Augmented Evolution), a framework that resolves these limitations through a tightly coupled, three-pillar architecture. First, a relational graph neural network (GNN) parses programs into typed computation graphs, producing structure-aware embeddings. Second, an RL-optimized meta-controller leverages these embeddings to replace blind evolutionary sampling with a directed policy, dynamically selecting optimal parents and mutation directions based on reward history. Third, an online GRPO fine-tuning loop continuously updates the LLM mutation operator at test-time using group-normalized evaluation rewards, directly aligning the model's generation distribution with high-fitness structural edits. We evaluate GAE on a challenging scientific discovery task: symbolic regression for complex nonlinear oscillator systems. By transforming stochastic search into a directed, self-improving trajectory, GAE efficiently discovers closed-form physical equations, consistently matching or outperforming static LLM-driven baselines and achieving state-of-the-art out-of-distribution performance.",
+   "cats": "cs.LG,cs.AI"
+  },
+  {
+   "id": "2601.14288v2",
+   "date": "2026-01-14",
+   "title": "DeepInflation: an AI agent for research and model discovery of inflation",
+   "abs": "We present DeepInflation, an AI agent designed for research and model discovery in inflationary cosmology. Built upon a multi-agent architecture, DeepInflation integrates Large Language Models (LLMs) with a symbolic regression (SR) engine and a retrieval-augmented generation (RAG) knowledge base. This framework enables the agent to automatically explore and verify the vast landscape of inflationary potentials while grounding its outputs in established theoretical literature. We demonstrate that DeepInflation can successfully discover simple and viable single-field slow-roll inflationary potentials consistent with the latest observations (with the ACT DR6 results taken as an example) or any given $n_s$ and $r$, and provide accurate theoretical context for obscure inflationary scenarios. DeepInflation serves as a prototype for a new generation of autonomous scientific discovery engines in cosmology, which enables researchers and non-experts alike to explore the inflationary landscape using natural language. This agent is available at https://github.com/pengzy-cosmo/DeepInflation.",
+   "cats": "astro-ph.CO,cs.AI,cs.CE,gr-qc,hep-th"
+  },
+  {
+   "id": "2508.17380v1",
+   "date": "2025-08-24",
+   "title": "Mimicking the Physicist's Eye:A VLM-centric Approach for Physics Formula Discovery",
+   "abs": "Automated discovery of physical laws from observational data in the real world is a grand challenge in AI. Current methods, relying on symbolic regression or LLMs, are limited to uni-modal data and overlook the rich, visual phenomenological representations of motion that are indispensable to physicists. This \"sensory deprivation\" severely weakens their ability to interpret the inherent spatio-temporal patterns within dynamic phenomena. To address this gap, we propose VIPER-R1, a multimodal model that performs Visual Induction for Physics-based Equation Reasoning to discover fundamental symbolic formulas. It integrates visual perception, trajectory data, and symbolic reasoning to emulate the scientific discovery process. The model is trained via a curriculum of Motion Structure Induction (MSI), using supervised fine-tuning to interpret kinematic phase portraits and to construct hypotheses guided by a Causal Chain of Thought (C-CoT), followed by Reward-Guided Symbolic Calibration (RGSC) to refine the formula structure with reinforcement learning. During inference, the trained VIPER-R1 acts as an agent: it first posits a high-confidence symbolic ansatz, then proactively invokes an external symbolic regression tool to perform Symbolic Residual Realignment (SR^2). This final step, analogous to a physicist's perturbation analysis, reconciles the theoretical model with empirical data. To support this research, we introduce PhysSymbol, a new 5,000-instance multimodal corpus. Experiments show that VIPER-R1 consistently outperforms state-of-the-art VLM baselines in accuracy and interpretability, enabling more precise discovery of physical laws. Project page: https://jiaaqiliu.github.io/VIPER-R1/",
+   "cats": "cs.AI"
+  }
+ ],
+ "stochastic_thermo_info": [
+  {
+   "id": "2607.28702v2",
+   "date": "2026-07-30",
+   "title": "Experimental Demonstration of a Measurement-Feedback Quantum Information Engine",
+   "abs": "Harnessing finite-time nonadiabatic transitions that are conventionally associated with quantum inner friction for useful work extraction remains an open experimental challenge. Here we address this issue by introducing and experimentally realizing an innovative measurement-feedback quantum information engine model in the trapped 40Ca+ ion system, in which the projective measurement replaces the hot reservoir as a nonthermal energy source and the feedback control conditionally steers the system through either unitary compression-expansion strokes or thermalization. We experimentally show that the repeated feedback cycle converges to a stable operating regime with a resolved energetic balance, and, by controlling the measurement angle and stroke duration, measurement-induced coherence and the finite-time nonadiabatic contribution can enhance work extraction and raise the efficiency above the corresponding Otto benchmark. The experimental results further show that, over finite ranges of stroke durations, the efficiency and intrinsic cycle power can increase simultaneously. Our experiment establishes a route toward information-to-work quantum engines that convert finite-time irreversibility into performance-enhancing resources.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2407.17414v3",
+   "date": "2024-07-24",
+   "title": "Information engine fueled by first-passage times",
+   "abs": "Using a mechanical cantilever submitted to electrostatic feedback control, we investigate the thermodynamic properties of an information engine that extracts work from thermal fluctuations. The cantilever position is rapidly sampled and the feedback is triggered by the first passage of the system across a fixed threshold. The information $ΔI$ associated with the feedback is based on the first-passage-time distribution. In this setting, we derive and experimentally verify two distinct fluctuation theorems that involve $ΔI$ and give a tight bound on the work produced by the engine. Our results extend beyond the specific application to our experiment: we develop a general framework for obtaining fluctuation theorems and work bounds, formulated in terms of probability distributions of protocols rather than underlying measurement outcomes.",
+   "cats": "cond-mat.stat-mech"
+  },
+  {
+   "id": "2407.06672v2",
+   "date": "2024-07-09",
+   "title": "Inertial effects in discrete sampling information engines",
+   "abs": "We describe an experiment on an underdamped mechanical oscillator used as an information engine. The system is equivalent to an inertial Brownian particle confined in a harmonic potential whose center is controlled by a feedback protocol which measures the particle position at a specific sampling frequency $1/τ$. Several feedback protocols are applied and the power generated by the engine is measured as a function of the oscillator parameters and the sampling frequency. The optimal parameters are then determined. The results are compared to the theoretical predictions and numerical simulations on overdamped systems. We highlight the specific effects of inertia, which can be used to increase the amount of power extracted by the engine. In the regime of large $τ$, we show that the produced work has a tight bound determined by information theories.",
+   "cats": "cond-mat.stat-mech"
+  },
+  {
+   "id": "1911.09835v3",
+   "date": "2019-11-22",
+   "title": "Reaching and violating thermodynamic uncertainty bounds in information engines",
+   "abs": "Thermodynamic uncertainty relations (TURs) set fundamental bounds on the fluctuation and dissipation of stochastic systems. Here, we examine these bounds, in experiment and theory, by exploring the entire phase space of a cyclic information engine operating in a non-equilibrium steady state. Close to its maximal efficiency, we find that the engine violates the original TUR. This first experimental demonstration of TUR violation agrees with recently proposed softer bounds: The engine satisfies two generalized TUR bounds derived from the detailed fluctuation theorem with feedback control and another bound linking fluctuation and dissipation to mutual information and Renyi divergence. We examine how the interplay of work fluctuation and dissipation shapes the information conversion efficiency of the engine, and find that dissipation is minimal at a finite noise level, where the original TUR is violated.",
+   "cats": "cond-mat.stat-mech,cond-mat.soft"
+  },
+  {
+   "id": "2501.13593v1",
+   "date": "2025-01-23",
+   "title": "Experimental Realizations of Information Engines: Beyond Proof of Concept",
+   "abs": "Gathering information about a system enables greater control over it. This principle lies at the core of information engines, which use measurement-based feedback to rectify thermal noise and convert information into work. Originating from Maxwell's and Szilárd's thought experiments, the thermodynamics of information engines has steadily advanced, with recent experimental realizations both confirming established results and pushing the field forward. Coupled with technological advances and developments in nonequilibrium thermodynamics, novel implementations of information engines continue to challenge theoretical understanding. In this perspective, we discuss recent progress and highlight new opportunities, such as applying information engines to active, many-body, and inertial systems, and leveraging tools like optimal control to design their driving protocols.",
+   "cats": "cond-mat.stat-mech,cond-mat.soft"
+  },
+  {
+   "id": "2011.05478v1",
+   "date": "2020-11-11",
+   "title": "Maximizing power and velocity of an information engine",
+   "abs": "Information-driven engines that rectify thermal fluctuations are a modern realization of the Maxwell-demon thought experiment. We introduce a simple design based on a heavy colloidal particle, held by an optical trap and immersed in water. Using a carefully designed feedback loop, our experimental realization of an \"information ratchet\" takes advantage of favorable \"up\" fluctuations to lift a weight against gravity, storing potential energy without doing external work. By optimizing the ratchet design for performance via a simple theory, we find that the rate of work storage and velocity of directed motion is limited only by the physical parameters of the engine: the size of the particle, stiffness of the ratchet spring, friction produced by the motion, and temperature of the surrounding medium. Notably, because performance saturates with increasing frequency of observations, the measurement process is not a limiting factor. The extracted power and velocity are at least an order of magnitude higher than in previously reported engines.",
+   "cats": "cond-mat.stat-mech"
+  },
+  {
+   "id": "2009.10413v4",
+   "date": "2020-09-22",
+   "title": "Quantum advantage in a molecular spintronic engine that harvests thermal fluctuation energy",
+   "abs": "Recent theory and experiments have showcased how to harness quantum mechanics to assemble heat/information engines with efficiencies that surpass the classical Carnot limit. So far, this has required atomic engines that are driven by cumbersome external electromagnetic sources. Here, using molecular spintronics, we propose an implementation that is both electronic and autonomous. Our spintronic quantum engine heuristically deploys several known quantum assets by having a chain of spin qubits formed by the paramagnetic Co centers of phthalocyanine (Pc) molecules electronically interact with electron-spin selecting Fe/C60 interfaces. Density functional calculations reveal that transport fluctuations across the interface can stabilize spin coherence on the Co paramagnetic centers, which host spin flip processes. Across vertical molecular nanodevices, we measure enduring dc current generation, output power above room temperature, two quantum thermodynamical signatures of the engine's processes, and a record 89% spin polarization of current across the Fe/C60 interface. It is crucially this electron spin selection that forces, through demonic feedback and control, charge current to flow against the built-in potential barrier. Further research into spintronic quantum engines, insight into the quantum information processes within spintronic technologies, and retooling the spintronic-based information technology chain, could help accelerate the transition to clean energy.",
+   "cats": "cond-mat.mes-hall"
+  }
+ ],
+ "maxwell_demon": [
+  {
+   "id": "1702.01917v2",
+   "date": "2017-02-07",
+   "title": "Extracting work from quantum measurement in Maxwell demon engines",
+   "abs": "The essence of both classical and quantum engines is to extract useful energy (work) from stochastic energy sources, e.g. thermal baths. In Maxwell's demon engines, work extraction is assisted by a feedback control based on measurements performed by a demon, whose memory is erased at some nonzero energy cost. Here we propose a new type of quantum Maxwell's demon engine where work is directly extracted from the measurement channel, such that no heat bath is required. We show that in the Zeno regime of frequent measurements, memory erasure costs eventually vanish. Our findings provide a new paradigm to analyze quantum heat engines and work extraction in the quantum world.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1710.06306v1",
+   "date": "2017-10-17",
+   "title": "Maxwell's demon in the quantum-Zeno regime and beyond",
+   "abs": "The long-standing paradigm of Maxwell's demon is till nowadays a frequently investigated issue, which still provides interesting insights into basic physical questions. Considering a single-electron transistor, where we implement a Maxwell demon by a piecewise-constant feedback protocol, we investigate quantum implications of the Maxwell demon. To this end, we harness a dynamical coarse-graining method, which provides a convenient and accurate description of the system dynamics even for high measurement rates. In doing so, we are able to investigate the Maxwell demon in a quantum-Zeno regime leading to transport blockade. We argue that there is a measurement rate providing an optimal performance. Moreover, we find that besides building up a chemical gradient, there can be also a regime where additionally the system under consideration provides energy to the demon due to the quantum measurement.",
+   "cats": "quant-ph,cond-mat.stat-mech"
+  },
+  {
+   "id": "physics/0311074v1",
+   "date": "2003-11-15",
+   "title": "The Maxwell Demon and Market Efficiency",
+   "abs": "This paper addresses two seemingly unrelated problems, (a) What is the entropy and energy accounting in the Maxwell Demon problem? and (b) How can the efficiency of markets be measured? Here we show, in a simple model for the Maxwell Demon, the entropy of the universe increases by an amount eta=0.839995520 in going from a random state to an ordered state and by an amount eta*=2.731382 in going from one sorted state to another sorted state. We calculate the efficiency of an engine driven by the Maxwell sorting process. The efficiency depends only on the temperatures of the particles and of the computer the Demon uses to sort the particles. We also show the approach is general and create a simple model of a stock market in which the Limit Trader plays the role of the Maxwell Demon. We use this model to define and measure market efficiency.",
+   "cats": "physics.class-ph,physics.gen-ph,q-fin.TR"
+  },
+  {
+   "id": "2504.11329v2",
+   "date": "2025-04-15",
+   "title": "Hunting for Maxwell's Demon in the Wild",
+   "abs": "The paradox of Maxwell's demon motivated the development of information thermodynamics and the creation of nanoscale information engines. We now understand that machines such as the molecular motors within cells can in principle harvest fluctuations and thereby operate as a Maxwell demon -- but do they? Answering this question would seemingly require simultaneous measurement of all system degrees of freedom, which is generally intractable in single-molecule experiments. Here, we derive a simple statistical estimator to infer both the direction and magnitude of subsystem heat flows, and thus determine whether -- and how strongly -- a motor operates as a Maxwell demon. The estimator uses only trajectory measurements for a single degree of freedom. Simulating both colloidal information engines and kinesin molecular motors, we show that our estimator can precisely and accurately detect Maxwell-demon behavior with experimentally accessible resolution and quantities of data. Moreover, we find that kinesin transitions to a Maxwell-demon mechanism in the presence of nonequilibrium noise, with a corresponding increase in velocity consistent with experiments. These findings suggest that molecular motors may have evolved to leverage active fluctuations within cells.",
+   "cats": "cond-mat.stat-mech,physics.bio-ph"
+  },
+  {
+   "id": "2307.14994v3",
+   "date": "2023-07-27",
+   "title": "A chemical reaction network implementation of a Maxwell demon",
+   "abs": "We study an autonomous model of a Maxwell demon that works by rectifying thermal fluctuations of chemical reactions. It constitutes the chemical analog of a recently studied electronic demon. We characterize its scaling behavior in the macroscopic limit, its performances, and the impact of potential internal delays. We obtain analytical expressions for all quantities of interest, namely, the generated reverse chemical current, the output power, the transduction efficiency, and the correlations between the numbers of molecules. Due to a bound on the nonequilibrium response of its chemical reaction network, we find that, contrary to the electronic case, there is no way for the Maxwell demon to generate a finite output in the macroscopic limit. Finally, we analyze the information thermodynamics of the Maxwell demon from a bipartite perspective. In the limit of a fast demon, the information flow is obtained, its pattern in the state space is discussed, and the behavior of the partial efficiencies related to the measurement and the feedback processes is examined.",
+   "cats": "cond-mat.stat-mech"
+  },
+  {
+   "id": "2005.11991v1",
+   "date": "2020-05-25",
+   "title": "Work extraction, information-content and the Landauer bound in the continuous Maxwell Demon",
+   "abs": "In a recent paper we have introduced a continuous version of the Maxwell demon (CMD) that is capable of extracting large amounts of work per cycle by repeated measurements of the state of the system. Here we underline its main features such as the role played by the Landauer limit in the average extracted work, the continuous character of the measurement process and the differences between our continuous Maxwell demon and an autonomous Maxwell demon. We demonstrate the reversal of Landauer's inequality depending on the thermodynamical and mechanical stability of the work extracting substance. We also emphasise the robustness of the Shannon definition of the information-content of the stored sequences in the limit where work extraction is maximal and fuelled by the large information-content of rare events.",
+   "cats": "cond-mat.stat-mech"
+  },
+  {
+   "id": "2305.05029v2",
+   "date": "2023-05-08",
+   "title": "N-States Continuous Maxwell Demon",
+   "abs": "Maxwell's demon is a famous thought experiment and a paradigm of the thermodynamics of information. It is related to Szilard's engine, a two-state information-to-work conversion device in which the demon performs single measurements and extracts work depending on the state measurement outcome. A variant of these models, the Continuous Maxwell Demon (CMD), was recently introduced by Ribezzi-Crivellari and Ritort where work was extracted every time $τ$ in a two state model. The CMD was able to extract unbounded amounts of work at the cost of an unbounded amount of information storage. In this work, we built a generalization of the CMD to the N-states case. We obtained generalized analytical expressions for the average work extracted and the information content. We show that the second law inequality for information-to-work conversion is fulfilled. We illustrate the results for N-states with uniform transition rates and for the N=3 case.",
+   "cats": "cond-mat.stat-mech"
+  },
+  {
+   "id": "2303.01005v1",
+   "date": "2023-03-02",
+   "title": "Nonlinear bosonic Maxwell's demon",
+   "abs": "Maxwell's demon principle of extracting valuable resources through measuring fluctuations in the system already stimulated modern quantum physics. In contrast to classical physics, a free coupling to a probe and its free measurement fundamentally shape the system state. This becomes a new dimension of the Maxwell demon effect, as in addition to the gained information, the back action on the system can be exploited and essential for further applications. We investigate quantum bosonic Maxwell's demon coupled to a two-level system to address this issue straightforwardly. The deterministic multiple subtractions of energy quanta by an energetically conservative Jaynes-Cummings interaction leads to an out-of-equilibrium state. Although still super-Poissonian, it can resonantly excite another two-level system better than any thermal state. To further reduce the super-Poissonian statistics close to a Poissonian by a Maxwell's demon operation and increase the excitation rate, we suggest subsequent use of still energetically conservative multiphonon subtractions performed by an available nonlinear Jaynes-Cummings interaction. The optimal combination of both deterministic subtractions leads to statistics that approaches a Poissonian distribution otherwise produced by shot-noise-limited sources as an ideal laser requiring extreme bosonic nonlinear saturations.",
+   "cats": "quant-ph"
+  }
+ ],
+ "quantum_darwinism": [
+  {
+   "id": "2610.09845v2",
+   "date": "2026-10-07",
+   "title": "Redundant Records of the Past: Unifying Quantum Darwinism and Decoherent Histories",
+   "abs": "There exist two different paradigms for records in isolated quantum systems: decoherent histories (which determines which past events leave formal records) and quantum Darwinism (which determines which current events get redundantly recorded). Neither one implies the other, and connections between the two are scarcely investigated. We unify quantum Darwinism and decoherent histories based on the insight that only redundant records about past events matter. The resulting framework of past redundancy encompasses quantum Darwinism when applied to events at the current time, and it implies the probability sum rule or decoherence of histories. The Bhattacharyya coefficient (or fidelity) plays an important role to establish this connection. Importantly, various examples show that past redundancy is a more widespread phenomenon than the fine-tuned models necessary for quantum Darwinism suggest. We thus arrive at a richer picture in which redundancy can be caused by mechanisms different from quantum Darwinism (such as macroevents or cascade structures), which emphasizes that redundancy is necessary but not sufficient for objectivity, and which, overall, allows to realistically investigate the question: how generic is redundancy in nature?",
+   "cats": "quant-ph,cond-mat.stat-mech,gr-qc"
+  },
+  {
+   "id": "2007.04276v2",
+   "date": "2020-07-08",
+   "title": "Roads to objectivity: Quantum Darwinism, Spectrum Broadcast Structures, and Strong quantum Darwinism -- a review",
+   "abs": "The problem of objectivity, i.e. how to explain on quantum grounds the objective character of the macroscopic world, is one of the aspects of the celebrated quantum-to-classical transition. Initiated by W. H. Zurek and collaborators, this problem gained some attention recently with several approaches being developed. The aim of this work is to compare three of them: quantum Darwinism, Spectrum Broadcast Structures, and strong quantum Darwinism. The paper is concentrated on foundations, providing a synthetic analysis of how the three approaches realize the idea of objectivity and how they are related to each other. As a byproduct of this analysis, a proof of a generalized Spectrum Broadcast Structure theorem is presented. Recent quantum Darwinism experiments are also briefly discussed.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2207.02470v3",
+   "date": "2022-07-06",
+   "title": "On the relation between quantum Darwinism and approximate quantum Markovianity",
+   "abs": "There are strong evidences in the literature that quantum non-Markovianity would hinder the presence of Quantum Darwinism. In this Letter, we study the relation between quantum Darwinism and approximate quantum Markovianity for open quantum systems by exploiting the properties of quantum conditional mutual information. We show that for approximately Markovian quantum processes the conditional mutual information still has the scaling property for Quantum Darwinism. Then two general bounds on the backflow of information are obtained, with which we can show that the presence of Quantum Darwinism restricts the information backflow and the quantum non-Markovianity must be small.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1901.03335v2",
+   "date": "2019-01-10",
+   "title": "Collisional unfolding of quantum Darwinism",
+   "abs": "We examine the emergence of objectivity via quantum Darwinism through the use of a collision model, i.e. where the dynamics is modeled through sequences of unitary interactions between the system and the individual constituents of the environment, termed \"ancillas\". By exploiting versatility of this framework, we show that one can transition from a \"Darwinistic\" to an \"encoding\" environment by simply tuning their interaction. Furthermore we establish that in order for a setting to exhibit quantum Darwinism we require a mutual decoherence to occur between the system and environmental ancillas, thus showing that system decoherence alone is not sufficient. Finally, we demonstrate that the observation of quantum Darwinism is sensitive to a non-uniform system-environment interaction.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2104.05734v2",
+   "date": "2021-04-12",
+   "title": "Emergence of noncontextuality under quantum Darwinism",
+   "abs": "Quantum Darwinism proposes that the proliferation of redundant information plays a major role in the emergence of objectivity out of the quantum world. Is this kind of objectivity necessarily classical? We show that if one takes Spekkens' notion of noncontextuality as the notion of classicality and the approach of Brandão, Piani and Horodecki to quantum Darwinism, the answer to the above question is `yes', if the environment encodes sufficiently well the proliferated information. Moreover, we propose a threshold on this encoding, above which one can unambiguously say that classical objectivity has emerged under quantum Darwinism.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2601.05350v1",
+   "date": "2026-01-08",
+   "title": "From compatibility of measurements to exploring Quantum Darwinism on NISQ",
+   "abs": "Quantum Darwinism explains how tenets of classical reality, such as objectivity and repeatability, emerge within a quantum universe. As a mathematical framework, Quantum Darwinism also provides guiding principles that determine what physical models support emergent classical behavior, what specific observables obey classical laws, and much more. For instance, in a recent work we elucidated that the limit under which Kirkwood-Dirac quasiprobability distributions become effectively classical coincides with the regime where the underlying physical model obeys the rules of Quantum Darwinism. In the present work, we study the breaking of Quantum Darwinism in a specific model and how that translates to non-classical measurement statistics. Interestingly, this provides effective tools for benchmarking the genuine quantum characteristics of NISQ hardware, which we demonstrate with IonQ's trapped-ion and IBM's superconducting quantum computing platforms.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1901.05826v1",
+   "date": "2019-01-17",
+   "title": "The role of information back-flow in the emergence of quantum Darwinism",
+   "abs": "Quantum Darwinism attempts to explain the emergence of objective reality of the state of a quantum system in terms of redundant information about the system acquired by independent non interacting fragments of the environment. The consideration of interacting environmental elements gives rise to a rich phenomenology, including the occurrence of non-Markovian features, whose effects on objectification {\\it a' la} quantum Darwinism needs to be fully understood. We study a model of local interaction between a simple quantum system and a multi-mode environment that allows for a clear investigation of the interplay between information trapping and propagation in the environment and the emergence of quantum Darwinism. We provide strong evidence of the correlation between non-Markovianity and quantum Darwinism in such a model, thus providing strong evidence of a potential link between such fundamental phenomena.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1008.0283v4",
+   "date": "2010-08-02",
+   "title": "Classical system boundaries cannot be determined within quantum Darwinism",
+   "abs": "Multiple observers who interact with environmental encodings of the states of a macroscopic quantum system S as required by quantum Darwinism cannot demonstrate that they are jointly observing S without a joint a priori assumption of a classical boundary separating S from its environment E. Quantum Darwinism cannot, therefore, be regarded as providing a purely quantum-mechanical explanation of the \"emergence\" of classicality.",
+   "cats": "quant-ph"
+  }
+ ]
+}

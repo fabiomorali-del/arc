@@ -1,0 +1,1099 @@
+{
+ "qi_star": [
+  {
+   "id": "1908.01589v1",
+   "date": "2019-08-01",
+   "title": "A sceptical analysis of Quantized Inertia",
+   "abs": "We perform an analysis of the derivation of Quantized Inertia (QI) theory, formerly known with the acronym MiHsC, as presented by McCulloch (2007, 2013). Two major flaws were found in the original derivation. We derive a discrete black-body radiation spectrum, deriving a different formulation for $F(a)$ than the one presented in the original theory. We present a numerical result of the new solution which is compared against the original prediction.",
+   "cats": "physics.gen-ph"
+  }
+ ],
+ "milgrom_inertia": [
+  {
+   "id": "2507.11524v3",
+   "date": "2025-07-15",
+   "title": "Quantum modified inertia: an application to galaxy rotation curves",
+   "abs": "This work explores modified inertia in the context of galactic dynamics by investigating the consequences of introducing bounds on acceleration. Building on earlier ideas related to maximal acceleration and quantum speed limits, an effective framework is developed in which both upper and lower acceleration bounds are incorporated into the formalism of special relativity, motivated by a conjectured correspondence between the proper time of an accelerated object and the quantum speed limit. A characteristic minimal acceleration of order $1.8 \\times 10^{-11}$ m s$^{-2}$ naturally emerges from the analysis. The resulting modified inertia model is applied to galaxy rotation curves, taking into account the baryonic contributions from stellar disks, gas, and bulges. An analytic expression for the radial acceleration relation is derived within this framework. The resulting radial acceleration relation is consistent with the Cassini quadrupole constraint in the Solar System, and remains compatible with recent observational results on dwarf spheroidals and ultra-wide binaries. When confronted with observations, the model provides a good description of the Milky Way and the dwarf galaxy DDO 52 rotation curves. It also successfully recovers the Tully-Fisher relation linking the baryonic mass and the terminal velocity, with $\\mathrm{log}(M) = 4 \\, \\mathrm{log}(v) + 2.62$. Within the proposed model, the presence of a lower acceleration bound significantly reduces the amount of dark matter required to account for galaxy rotation curves. Possible implications for the redshift evolution of this minimal acceleration are briefly discussed.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "2207.11069v4",
+   "date": "2022-07-22",
+   "title": "Distinguishing Dark Matter, Modified Gravity, and Modified Inertia with the Inner and Outer Parts of Galactic Rotation Curves",
+   "abs": "The missing gravity in galaxies requires dark matter, or alternatively a modification of gravity or inertia. These theoretical possibilities of fundamental importance may be distinguished by the statistical relation between the observed centripetal acceleration of particles in orbital motion and the expected Newtonian acceleration from the observed distribution of baryons in galaxies. Here predictions of cold dark matter halos, modified gravity, and modified inertia are compared and tested by a statistical sample of galaxy rotation curves from the Spitzer Photometry and Accurate Rotation Curves (SPARC) database. Modified gravity under an estimated mean external field correctly predicts the observed statistical relation of accelerations from both the inner and outer parts of rotation curves. Taken at face value there is a $6.9σ$ difference between the inner and outer parts on an acceleration plane which would be inconsistent with current proposals of modified inertia. Removing galaxies with possible systematic concerns such as central bulges or special inclinations does not change this trend. Cold dark matter halos predict a systematically deviating relation from the observed one. All aspects of rotation curves are most naturally explained by modified gravity.",
+   "cats": "astro-ph.GA,astro-ph.CO,gr-qc"
+  },
+  {
+   "id": "2001.03348v1",
+   "date": "2020-01-10",
+   "title": "A first attempt to differentiate between modified gravity and modified inertia with galaxy rotation curves",
+   "abs": "The phenomenology of modified Newtonian dynamics (MOND) on galaxy scales may point to more fundamental theories of either modified gravity (MG) or modified inertia (MI). In this paper, we test the applicability of the global deep-MOND parameter $Q$ which is predicted to vary at the $10\\%$ level between MG and MI theories. Using mock-observed analytical models of disk galaxies, we investigate several observational uncertainties, establish a set of quality requirements for actual galaxies, and derive systematic corrections in the determination of $Q$. Implementing our quality requirements to the SPARC database yields $15$ galaxies, which are close enough to the deep-MOND regime as well as having rotation curves that are sufficiently extended and sampled. For these galaxies, the average and median values of $Q$ seem to favor MG theories, albeit both MG and MI predictions are in agreement with the data within $1.5σ$. Improved precision in the determination of $Q$ can be obtained by measuring extended and finely-sampled rotation curves for a significant sample of extremely low-surface-brightness galaxies.",
+   "cats": "astro-ph.GA,astro-ph.CO,gr-qc"
+  },
+  {
+   "id": "1710.03096v3",
+   "date": "2017-10-09",
+   "title": "A Method for Discriminating Between Dark Matter Models and MOND Modified Inertia via Galactic Rotation Curves",
+   "abs": "Dark Matter (DM) and Modified Newtonian Dynamics (MOND) models of rotationally supported galaxies lead to curves with different geometries in $(g_{N},g_{tot})$-space ($g2$-space). Here $g_{tot}$ is the total acceleration and $g_{N}$ is the acceleration as obtained from the baryonic matter via Newtonian dynamics. In MOND modified inertia (MI) models the curves in $g2$-space are closed with zero area and so curve segments at radii $r\\geq r_{N}$ (large radii) and $r< r_{N}$ (small radii) coincide, where $r_{N}$ is the radius where $g_N$ is greatest. In DM models with cored density profiles where $g_{tot}$ is also zero at the galactic centre, the curves are again closed, but the area of the closed curves are in general non-zero because the curve segments at radii $r\\geq r_{N}$ and $r<r_{N}$ do not coincide. Finally in DM models with cuspy density profiles such as the NFW profile where $g_{tot}$ is formally non-zero at the galactic origin the curves are open, and again the curve segments at radii $r\\geq r_{N}$ and $r< r_{N}$ do not coincide. We develop a test of whether data at small and large radii coincide and investigate rotation curves from the SPARC database in order to discriminate between the above geometries. Due to loosely quantified systematic uncertainties we do not underline the result of the test, but instead conclude that the test illustrates the relevance of this type of analysis and demonstrate the ability to discriminate between the considered DM and MI models in this way.",
+   "cats": "astro-ph.GA,hep-ph"
+  },
+  {
+   "id": "2111.04768v1",
+   "date": "2021-11-08",
+   "title": "Modified Inertia as Nonconservative Newtonian Dynamics",
+   "abs": "Modified Newtonian dynamics by Milgrom is a paradigm for explaining the rotation curves of spiral galaxies and various other large scale structures. This paradigm includes several different theories. Here we present Milgrom's modified inertia (MI) theory in terms of a simple and tractable non-conservative Newtonian dynamics, which is useful in obtaining observable predictions of MI. It is found that: 1) Modified inertia theory is equivalent to a Newtonian theory, with a non-conservative gravitational field, and dark matter density; 2) The tidal force in the equivalent Newtonian dynamics is non-conservative, and its effect on a binary system in free fall in the gravitational field of a spheroid is addressed. We also discuss attempts to restore conservation in MI.",
+   "cats": "gr-qc,astro-ph.CO,astro-ph.GA,hep-th"
+  },
+  {
+   "id": "1111.1611v1",
+   "date": "2011-11-07",
+   "title": "MOND--particularly as modified inertia",
+   "abs": "After a succinct review of the MOND paradigm--with its phenomenology, and its various underlying theories--I concentrate on so called modified inertia (MI) formulations of MOND, which have so far received only little attention. These share with all MOND theories the salient MOND predictions, such as asymptotically flat rotation curves, and the universal mass-asymptotic-speed relation. My emphasis here is, however, on the fact that MI theories can differ substantially from their \"modified-gravity\" (MG) kin in predicting other phenomena. Because MI theories are non local in time, MOND effects depend on the full trajectory of a system, not only on its instantaneous state, as in MG theories. This may lead to rather different predictions for, e.g., the external-field effect (EFE): A subsystem, such as a globular cluster or a dwarf galaxy, moving in the field of a mother galaxy, or a galaxy in a cluster, may be subject to an EFE that depends on the accelerations all along its orbit, not only on the instantaneous value. And, it is even possible to construct MI theories with practically no EFE. Other predictions that may differ are also discussed. Since we do not yet have a full fledged, modified-inertia formulation, simple, heuristic models have been used to demonstrate these points.",
+   "cats": "astro-ph.CO,gr-qc,hep-ph"
+  },
+  {
+   "id": "1805.10706v1",
+   "date": "2018-05-27",
+   "title": "Investigating Dark Matter and MOND Models with Galactic Rotation Curve Data",
+   "abs": "We study geometries of galactic rotation curves from Dark Matter (DM) and Modified Newtonian Dynamics (MOND) models in $(g_{\\rm bar},g_{\\rm tot})$-space ($g2$-space) where $g_{\\rm tot}$ is the total centripetal acceleration of matter in the galaxies and $g_{\\rm bar}$ is that due to the baryonic (visible) matter assuming Newtonian gravity. The $g2$-space geometries of the models and data from the SPARC database are classified and compared in a rescaled $\\hat{g}2$-space that reduces systematic uncertainties on galaxy distance, inclination angle and variations in mass to light ratios. We find that MOND modified inertia models, frequently used to fit rotation curve data, are disfavoured at more than 5$σ$ independent of model details. The Bekenstein-Milgrom formulation of MOND modified gravity compares better with data in the analytic approximation we use. However a quantitative comparison with data is beyond the scope of the paper due to this approximation. NFW DM profiles only agree with a minority of galactic rotation curves. Improved measurements of rotation curves, in particular at radii below the maximum of the total and the baryonic accelerations of the curves are very important in discriminating models aiming to explain the missing mass problem on galactic scales.",
+   "cats": "astro-ph.GA,hep-ph"
+  },
+  {
+   "id": "2610.21699v1",
+   "date": "2026-10-15",
+   "title": "Mixed modified-gravity--modified-inertia MOND theories",
+   "abs": "It is plausible that in a more fundamental theory of MOND both gravity and inertia will differ from their Newtonian versions. Such theories, if they embody the basic tenets of MOND, will share its primary predictions with existing theories, which modify either gravity or inertia. But they are expected to differ in their structure and in their secondary predictions. Here, I discuss families of nonrelativistic MOND theories that modify both the kinetic and the gravitational actions of Newtonian dynamics. Each family is spanned by one parameter $0\\leη\\le 1$, which is the scaling dimension of the deep-MOND limit of all terms in the action. Pure modified gravity ($η=0$) and pure modified inertia ($η=1$) are the end cases in each family. I speak of families, since the modified action terms themselves are not strictly specified, but are treated in rather general terms. These theories are artificial in that they are not based on a single unifying idea that dictates the modification of the two components. But they are still useful in pinpointing some idiosyncracies of such theories. For example, neither of the two modified terms, by itself, leads to MOND phenomenology; only their combined effect does. I show how the two combine to make some of the primary MOND predictions, such as asymptotic flatness of rotation curves, the mass-asymptotic-speed relation, and the deep-MOND, virial, mass-velocity-dispersion ($M-σ$) relation. Another idiosyncracy of such theories is the emergence of different interpolating functions in the kinetic equations of motion and in the gravitational field equations, each relevant under different circumstances, and neither of which have the standard deep-MOND limit. Such examples alert us to the wide range of theories that can lead to MOND phenomenology.",
+   "cats": "astro-ph.GA,astro-ph.CO,gr-qc"
+  }
+ ],
+ "bh_cosmological": [
+  {
+   "id": "2306.08199v2",
+   "date": "2023-06-14",
+   "title": "Observational implications of cosmologically coupled black holes",
+   "abs": "It was recently suggested that \"cosmologically coupled\" black holes with masses that increase in proportion to the volume of the Universe might constitute the physical basis of dark energy. We take this claim at face value and discuss its potential astrophysical implications. We show that the gravitational wave emission in binary systems would be significantly enhanced so that the number of black hole mergers would exceed the observed rate by orders of magnitude, with typical masses much larger than those seen by the LIGO-Virgo-KAGRA network. Separately, if the mass growth happens at fixed angular momentum, the supermassive black holes in matter-deficient elliptical galaxies should be slowly rotating. Finally, cosmological coupling would stabilize small black holes against Hawking radiation-induced evaporation.",
+   "cats": "astro-ph.CO,astro-ph.GA,astro-ph.HE,gr-qc"
+  },
+  {
+   "id": "2302.12386v2",
+   "date": "2023-02-24",
+   "title": "Constraints on the Cosmological Coupling of Black Holes from the Globular Cluster NGC 3201",
+   "abs": "Globular clusters are among the oldest stellar populations in the Milky Way; consequently, they also host some of the oldest known stellar-mass black holes, providing insight into black hole formation and evolution in the early ($z\\gtrsim 2$) Universe. Recent observations of supermassive black holes in elliptical galaxies have been invoked to suggest the possibility of a cosmological coupling between astrophysical black holes and the surrounding expanding Universe, offering a mechanism for black holes to grow over cosmic time, and potentially explaining the origin of dark energy. In this paper, I show that the mass functions of the two radial velocity black hole candidates in NGC 3201 place strong constraints on the cosmologically-coupled growth of black holes. In particular, the amount of coupling required to explain the origin of dark energy would either require both NGC 3201 black holes to be nearly face on (a configuration with probability of at most $10^{-4}$) or one of the BHs would need to have formed with a mass below that of the most massive neutron stars ($2.2M_{\\odot}$). This emphasizes that these and other detached black hole-star binaries can serve not only as laboratories for compact object and binary astrophysics, but as constraints on the long-term evolution of astrophysical black holes.",
+   "cats": "astro-ph.CO,gr-qc"
+  },
+  {
+   "id": "2603.24609v2",
+   "date": "2026-03-23",
+   "title": "Cosmological coupled black holes immersed in dark sector",
+   "abs": "Motivated by theoretical and observational developments of cosmological coupled black holes, we construct an exact analytical solution for a black hole immersed in an anisotropic dark sector background, adopting the framework established by [Cadoni et al., JCAP 03 (2024) 026]. By generalizing a static seed metric to a dynamical FLRW background, we derive a solution where the black hole mass co-evolves with the cosmic expansion. We then obtain the explicit form of the radius-dependent coupling exponent, revealing that the interaction is governed by the dark halo profile. Considering the ubiquity of the dark halos surrounding supermassive black holes, our model provides a potential realization of cosmological coupling, interpreting the mass growth as the dynamical response of the surrounding dark sector fluid to the Hubble flow, distinct from the method of modifying the black hole's internal equation of state.",
+   "cats": "gr-qc,astro-ph.CO,hep-th"
+  },
+  {
+   "id": "astro-ph/0410526v1",
+   "date": "2004-10-22",
+   "title": "From the Earliest Seeds to Today's Supermassive Black Holes",
+   "abs": "I review scenarios for the assembly of supermassive black holes (MBHs) at the center of galaxies that trace their hierarchical build-up far up in the dark matter halo \"merger tree\". Monte Carlo realizations of the merger hierarchy in a LCDM cosmology, coupled to semi-analytical recipes, are a powerful tool to follow the merger history of halos and the dynamics and growth of the MBHs they host. X-ray photons from miniquasars powered by intermediate-mass \"seed\" holes may permeate the universe more uniformly than EUV radiation, make the low-density diffuse intergalactic medium warm and weakly ionized prior to the epoch of reionization breakthrough, and set an entropy floor. The spin distribution of MBHs is determined by gas accretion, and is predicted to be heavily skewed towards fast-rotating Kerr holes, to be already in place at early epochs, and not to change significantly below redshift 5. Decaying MBH binaries may shape the innermost central regions of galaxies and should be detected in significant numbers by LISA.",
+   "cats": "astro-ph"
+  },
+  {
+   "id": "2607.13857v2",
+   "date": "2026-07-15",
+   "title": "Evaporating cosmologically coupled black holes",
+   "abs": "Cosmologically coupled black holes (CCBHs), whose masses evolve in response to the cosmological expansion, have recently attracted significant theoretical and observational interest. Existing studies have treated CCBHs as purely classical objects, neglecting the effect of Hawking radiation (HR), which competes with the cosmological coupling (CC) mechanism. We take a first step towards studying evaporating CCBHs, adopting a quasi-adiabatic approximation in which the HR rate is evaluated at the instantaneous CCBH mass, and modeling the CC mechanism through the phenomenological scaling of the mass with the scale factor, $M \\propto a^k$. We show that, depending on the coupling strength $k$, even late-time CC activation can significantly delay Hawking evaporation, or lead to asymptotic CC-dominated mass growth, with important implications. We set limits on the abundance of primordial CCBHs from $γ$-ray observations, finding limits which are weaker than their uncoupled counterparts, as CCBHs are kept farther from the endpoint of evaporation for a longer time. Unlike standard primordial black holes, the CCBH formation and present-day masses no longer approximately coincide, even for formation masses $M_{\\text{form}} \\gtrsim 10^{15}\\,{\\text{g}}$. Therefore, the same population of primordial CCBHs may be subject to evaporation limits through its past emission history, as well as to other limits (such as microlensing) through its present-day mass.",
+   "cats": "astro-ph.CO,gr-qc,hep-ph,hep-th"
+  },
+  {
+   "id": "2612.02287v2",
+   "date": "2026-12-01",
+   "title": "A corpuscular description of cosmologically coupled black holes",
+   "abs": "We investigate the cosmological coupling of black holes within the quantum $N$-portrait of Dvali and Gomez, in which a black hole is described as a condensate of gravitons at the threshold of marginal binding. We show that an increase in the physical wavelength of the constituents leads to an increase in the total energy of the condensate and drives it away from criticality. The recovery of criticality requires the production of additional bound gravitons, a process that we investigate through number-changing gravitational interactions. Our large-$N$ estimate indicates that these interactions can supply the required increase in occupation number on timescales shorter than those of cosmological evolution. The resulting cosmological mass evolution is $\\dot M/M\\simeq(1-c)H$, where $c$ characterizes the response of the comoving wave number of the constituent gravitons to cosmological expansion. For constant $c$, this gives $M\\propto a^{1-c}$. In particular, a constant comoving wave number yields $M\\propto a$, providing a possible corpuscular interpretation of the comoving evolution of black-hole horizons. We further include quantum depletion and determine when cosmological growth can dominate Hawking evaporation even for black holes well within the Hubble radius.",
+   "cats": "gr-qc,astro-ph.CO,hep-th"
+  },
+  {
+   "id": "2309.16444v3",
+   "date": "2023-09-28",
+   "title": "Quasi-local masses and cosmological coupling of black holes and mimickers",
+   "abs": "Motivated by the recent heated debate on whether the masses of local objects, such as compact stars or black holes (BHs), may be affected by the large-scale, cosmological dynamics, we analyze the conditions under which, in a general relativity framework, such a coupling small/large scales is allowed. We shed light on some controversial arguments, which have been used to rule out the latter possibility. We find that the cosmological coupling occurs whenever the energy of the central objects is quantified by the quasi-local Misner-Sharp mass (MS). Conversely, the decoupling occurs whenever the MS mass is fully equivalent to the (nonlocal) Arnowitt-Deser-Misner (ADM) mass. Consequently, for singular BHs embedded in cosmological backgrounds, like the Schwarzschild-de Sitter or McVittie solutions, we show that there is no cosmological coupling, confirming previous results in the literature. Furthermore, we show that nonsingular compact objects couple to the cosmological background, as quantified by their MS mass. We conclude that observational evidence of cosmological coupling of astrophysical BHs would be the smoking gun of their nonsingular nature.",
+   "cats": "gr-qc,astro-ph.CO,hep-th"
+  },
+  {
+   "id": "2302.07878v1",
+   "date": "2023-02-15",
+   "title": "Observational evidence for cosmological coupling of black holes and its implications for an astrophysical source of dark energy",
+   "abs": "Observations have found black holes spanning ten orders of magnitude in mass across most of cosmic history. The Kerr black hole solution is however provisional as its behavior at infinity is incompatible with an expanding universe. Black hole models with realistic behavior at infinity predict that the gravitating mass of a black hole can increase with the expansion of the universe independently of accretion or mergers, in a manner that depends on the black hole's interior solution. We test this prediction by considering the growth of supermassive black holes in elliptical galaxies over $0<z\\lesssim2.5$. We find evidence for cosmologically coupled mass growth among these black holes, with zero cosmological coupling excluded at 99.98% confidence. The redshift dependence of the mass growth implies that, at $z\\lesssim7$, black holes contribute an effectively constant cosmological energy density to Friedmann's equations. The continuity equation then requires that black holes contribute cosmologically as vacuum energy. We further show that black hole production from the cosmic star formation history gives the value of $Ω_Λ$ measured by Planck while being consistent with constraints from massive compact halo objects. We thus propose that stellar remnant black holes are the astrophysical origin of dark energy, explaining the onset of accelerating expansion at $z \\sim 0.7$.",
+   "cats": "astro-ph.CO,astro-ph.GA,astro-ph.HE,gr-qc"
+  }
+ ],
+ "ico": [
+  {
+   "id": "2307.13477v1",
+   "date": "2023-07-25",
+   "title": "Sequential device-independent certification of indefinite causal order",
+   "abs": "Indefinite causal order has found numerous applications in quantum computation, quantum communication, and quantum metrology. Before its usage, the quality of the indefinite causal order needs to be first certified, and the certification should ideally be device-independent (DI) to avoid the impact of device imperfections. In this work, we initiate the study of the sequential DI certification of an indefinite causal order. This can be useful in experimental platforms where the generation of an indefinite causal order is difficult. We show that an arbitrary number of sequential DI certifications of an indefinite causal order can be achieved with a quantum switch and also analyze practical requirements for experimental implementations of the certifications. Our work opens the possibility of reusing the resource of an indefinite causal order multiple times in device-independent quantum information processing.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2506.04607v1",
+   "date": "2025-06-05",
+   "title": "A map of indefinite causal order",
+   "abs": "In this \"map\" we are going to present the concept of indefinite causal order and make a quick journey through its different flavours. We will start with a broad conceptual motivation for studying indefinite causal order, based on the approach of Lucien Hardy to quantum gravity. Then, we will introduce the quantum switch, which is a particular instance of indefinite causal order, followed by the process matrices framework and the superposition of causal structures. Finally, we will comment on some ongoing debates within the field. This document started as an excerpt of the author's PhD Thesis and is intended as a map of indefinite causal order, which can be used to guide the trip of any explorer in the field.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2211.15685v3",
+   "date": "2022-11-28",
+   "title": "Indefinite causal order and quantum coordinates",
+   "abs": "Classically the causal order of two timelike separated events A and B is fixed -- either A before B or B before A. This is no longer true in quantum theory, where it is possible to encounter superpositions of causal orders. The quantum switch is one of the most prominent processes with indefinite causal order. Optical realizations of the quantum switch have been successfully implemented in experiments, but, some argue this merely simulates a process with indefinite causal order and that a superposition of spacetime metrics is required for a true realization. Here, we provide a relativistic definition of causal order between operationally defined events that defines a meaningful observable in both the general relativistic and quantum mechanical sense. Importantly, this observable does not distinguish between the indefinite causal order implemented on an optical bench and the gravitational quantum switch, a gedankenexperiment where the indefinite causal order is achieved by a quantum superposition of gravitational fields. Therefore, our results support the thesis that the optical quantum switch is just as much a realization of indefinite causal order as its gravitational counterpart, which makes use of the quantum mechanical behavior of spacetime.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "2208.03205v2",
+   "date": "2022-08-05",
+   "title": "Reassessing thermodynamic advantage from indefinite causal order",
+   "abs": "Indefinite causal order is a key feature involved in the study of quantum higher order transformations. Recently, intense research has been focused on possible advantages related to the lack of definite causal order of quantum processes. Quite often the quantum switch is claimed to provide advantages in information-theoretic and thermodynamic tasks. We address here the question whether indefinite causal order is a resource for quantum thermodynamics. Inspired by previous results in the literature, we show that indefinite causal order is not necessary for the reported increase in free energy and ergotropy. More specifically, we show that a simple causally ordered process, which replaces the system's state with a new one before the final measurement, outperforms the quantum switch in all thermodynamic tasks considered so far. We further show that a similar advantage can be also achieved without completely discarding system, if we allow for non-Markovian interactions between the system and an environment. We extend the analysis to more extreme examples of indefinite causal order, showing that they do not provide an advantage either. Finally, we discuss a possible way to study the advantages that may arise from indefinite causal order in a general scenario.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2403.03533v1",
+   "date": "2024-03-06",
+   "title": "Quantum machine learning with indefinite causal order",
+   "abs": "In a conventional circuit for quantum machine learning, the quantum gates used to encode the input parameters and the variational parameters are constructed with a fixed order. The resulting output function, which can be expressed in the form of a restricted Fourier series, has limited flexibility in the distributions of its Fourier coefficients. This indicates that a fixed order of quantum gates can limit the performance of quantum machine learning. Building on this key insight (also elaborated with examples), we introduce indefinite causal order to quantum machine learning. Because the indefinite causal order of quantum gates allows for the superposition of different orders, the performance of quantum machine learning can be significantly enhanced. Considering that the current accessible quantum platforms only allow to simulate a learning structure with a fixed order of quantum gates, we reform the existing simulation protocol to implement indefinite causal order and further demonstrate the positive impact of indefinite causal order on specific learning tasks. Our results offer useful insights into possible quantum effects in quantum machine learning.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2003.00794v4",
+   "date": "2020-03-02",
+   "title": "Quantum Refrigeration with Indefinite Causal Order",
+   "abs": "We propose a thermodynamic refrigeration cycle which uses Indefinite Causal Orders to achieve non-classical cooling. The cycle cools a cold reservoir while consuming purity in a control qubit. We first show that the application to an input state of two identical thermalizing channels of temperature $T$ in an indefinite causal order can result in an output state with a temperature not equal to $T$. We investigate the properties of the refrigeration cycle and show that thermodynamically, the result is compatible with unitary quantum mechanics in the circuit model but could not be achieved classically. We believe that this cycle could be implemented experimentally using tabletop photonics. Our result suggests the development of a new class of thermodynamic resource theories in which operations are allowed to be performed in an Indefinite Causal Order.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2105.12466v1",
+   "date": "2021-05-26",
+   "title": "Indefinite Causal Order in Quantum Batteries",
+   "abs": "Operations performing on quantum batteries are extended to scenarios where we no longer force the existence of definite causal order of occurrence between distinct processes. In contrast to standard theories, the so called indefinite causal order is found to have the capability of accomplishing tasks that are not possible without it. Specifically, we show how this novel class of resource comes into play in quantum batteries by first, combining two static unitary chargers into a coherently superposed one to fully charge an empty battery even if in the presence of battery's local Hamiltonian. Then we demonstrate for a non-unitary charging protocol, the indefinite causal order version charger yields a charged battery with higher energy over its classical counterpart under any conditions. We also have a finding that runs counter to our intuition which, roughly speaking, has the implication that a relatively less powerful charger guarantees a charged battery with higher energy. Finally, to reduce the cost imposed by a measurement-based protection scheme, indefinite causal order shows its potential to fulfill this goal.",
+   "cats": "quant-ph,cond-mat.stat-mech"
+  },
+  {
+   "id": "2506.16949v4",
+   "date": "2025-06-20",
+   "title": "Toward an Experimental Device-Independent Verification of Indefinite Causal Order",
+   "abs": "In classical physics, events follow a definite causal order: the past influences the future, but not the reverse. Quantum theory, however, permits superpositions of causal orders -- so-called indefinite causal orders -- which can provide operational advantages over classical scenarios. Verifying such phenomena has sparked significant interest, much like earlier efforts devoted to refuting local realism and confirming quantum entanglement. To date, demonstrations of indefinite causal order have all been based a process called the quantum switch and have relied on device-dependent or semi-device-independent protocols. Achieving a device-independent verification of indefinite causal order would imply that nature allows for correlations that do not respect causality, independent of any experimental assumptions or underlying theoretical description of the experiment. To this end, a recent theoretical development introduced a Bell-like inequality that allows for fully device-independent verification of indefinite causal order in a quantum switch. Here we implement this verification by experimentally violating this inequality. In particular, we measure a value of $1.8328 \\pm 0.0045$, which is 18 standard deviations above the Definite Causal Order Bound of $1.75$. Our work presents the first implementation of a device-independent protocol to verify indefinite causal order, albeit in the presence of experimental loopholes. This represents an important step towards the device-independent verification of an indefinite causal order, and provides a context in which to identify loopholes specifically related to the verification of indefinite causal order.",
+   "cats": "quant-ph,physics.optics"
+  }
+ ],
+ "causalset_liv": [
+  {
+   "id": "gr-qc/0311055v3",
+   "date": "2003-11-17",
+   "title": "Quantum Gravity Phenomenology, Lorentz Invariance and Discreteness",
+   "abs": "Contrary to what is often stated, a fundamental spacetime discreteness need not contradict Lorentz invariance. A causal set's discreteness is in fact locally Lorentz invariant, and we recall the reasons why. For illustration, we introduce a phenomenological model of massive particles propagating in a Minkowski spacetime which arises from an underlying causal set. The particles undergo a Lorentz invariant diffusion in phase space, and we speculate on whether this could have any bearing on the origin of high energy cosmic rays.",
+   "cats": "gr-qc,astro-ph,hep-th"
+  },
+  {
+   "id": "1309.3403v2",
+   "date": "2013-09-13",
+   "title": "Towards a Definition of Locality in a Manifoldlike Causal Set",
+   "abs": "It is a common misconception that spacetime discreteness necessarily implies a violation of local Lorentz invariance. In fact, in the causal set approach to quantum gravity, Lorentz invariance follows from the specific implementation of the discreteness hypothesis. However, this comes at the cost of locality. In particular, it is difficult to define a \"local\" region in a manifoldlike causal set, i.e., one that corresponds to an approximately flat spacetime region. Following up on suggestions from previous work, we bridge this lacuna by proposing a definition of locality based on the abundance of m-element order-intervals as a function of m in a causal set. We obtain analytic expressions for the expectation value of this function for an ensemble of causal set that faithfully embeds into an Alexandrov interval in d-dimensional Minkowski spacetime and use it to define local regions in a manifoldlike causal set. We use this to argue that evidence of local regions is a necessary condition for manifoldlikeness in a causal set. This in addition provides a new continuum dimension estimator. We perform extensive simulations which support our claims.",
+   "cats": "gr-qc,hep-th"
+  },
+  {
+   "id": "1903.11544v2",
+   "date": "2019-03-27",
+   "title": "The causal set approach to quantum gravity",
+   "abs": "The causal set theory (CST) approach to quantum gravity postulates that at the most fundamental level, spacetime is discrete, with the spacetime continuum replaced by locally finite posets or \"causal sets\". The partial order on a causal set represents a proto-causality relation while local finiteness encodes an intrinsic discreteness. In the continuum approximation the former corresponds to the spacetime causality relation and the latter to a fundamental spacetime atomicity, so that finite volume regions in the continuum contain only a finite number of causal set elements. CST is deeply rooted in the Lorentzian character of spacetime, where a primary role is played by the causal structure poset. Importantly, the assumption of a fundamental discreteness in CST does not violate local Lorentz invariance in the continuum approximation. On the other hand, the combination of discreteness and Lorentz invariance gives rise to a characteristic non-locality which distinguishes CST from most other approaches to quantum gravity. In this review we give a broad, semi-pedagogical introduction to CST, highlighting key results as well as some of the key open questions. This review is intended both for the beginner student in quantum gravity as well as more seasoned researchers in the field.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "1009.1593v1",
+   "date": "2010-09-08",
+   "title": "Causal Set Phenomenology",
+   "abs": "Central to the development of any new theory is the investigation of the observable consequences of the theory. In the search for quantum gravity, research in phenomenology has been dominated by models violating Lorentz invariance (LI) -- despite there being, at present, no evidence that LI is violated. Causal set theory is a LI candidate theory of QG that seeks not to quantise gravity as such, but rather to develop a new understanding of the universe from which both GR and QM could arise separately. The key hypothesis is that spacetime is a discrete partial order: a set of events where the partial ordering is the physical causal ordering between the events. This thesis investigates Lorentz invariant QG phenomenology motivated by the causal set approach. Massive particles propagating in a discrete spacetime will experience diffusion in both position and momentum in proper time. This thesis considers this idea in more depth, providing a rigorous derivation of the diffusion equation in terms of observable cosmic time. The diffusion behaviour does not depend on any particular underlying particle model. Simulations of three different models are conducted, revealing behaviour that matches the diffusion equation despite limitations on the size of causal set simulated. The effect of spacetime discreteness on the behaviour of massless particles is also investigated. Diffusion equations in both affine time and cosmic time are derived, and it is found that massless particles undergo diffusion and drift in energy. Constraints are placed on the magnitudes of the drift and diffusion parameters by considering the blackbody nature of the CMB. Spacetime discreteness also has a potentially observable effect on photon polarisation. For linearly polarised photons, underlying discreteness is found to cause a rotation in polarisation angle and a suppression in overall polarisation.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "2506.18745v1",
+   "date": "2025-06-23",
+   "title": "Local d'Alembertian for causal sets",
+   "abs": "Causal set theory is an intrinsically nonlocal approach to quantum gravity, inheriting its nonlocality from Lorentzian nonlocality. This nonlocality causes problems in defining differential operators -- such as the d'Alembert operator, a cornerstone of any relativistic field theory -- within the causal set framework. It has been proposed that d'Alembertians in causal sets must themselves be nonlocal to respect causal set nonlocality. However, we show that such nonlocal d'Alembertians do not converge to the standard continuum d'Alembertian for some basic fields. To address this problem, we introduce a local d'Alembert operator for causal sets and demonstrate its convergence to its continuum counterpart for arbitrary fields in Minkowski spacetimes. Our construction leverages recent developments in measuring both timelike and spacelike distances in causal sets using only their intrinsic structure. This approach thus reconciles locality with Lorentz invariance, and paves a way toward defining converging discrete approximations to locality-based differential operators even in theories that are inherently nonlocal.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "2505.22217v2",
+   "date": "2025-05-28",
+   "title": "Benincasa-Dowker-Glaser causal set actions by quantum counting",
+   "abs": "Causal set theory is an approach to quantum gravity in which spacetime is fundamentally discrete while retaining local Lorentz invariance. The Benincasa-Dowker-Glaser action is the causal set equivalent to the Einstein-Hilbert action underpinning Einstein's general theory of relativity. We present a $\\tilde{O}(n^{2})$ running-time quantum algorithm to compute the Benincasa-Dowker-Glaser action in arbitrary spacetime dimensions for causal sets with $n$ elements which is asymptotically optimal and offers a polynomial speedup compared to all known classical or quantum algorithms. To do this, we prepare a uniform superposition over an $O(n^{2})$-size arbitrary subset of computational basis states encoding the classical description of a causal set of interest. We then construct depth $\\tilde{O}(n)$ oracle circuits testing for different discrete volumes between pairs of causal set elements. Repeatedly performing a two-stage variant of quantum counting using these oracles yields the desired algorithm.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "gr-qc/0601121v2",
+   "date": "2006-01-27",
+   "title": "The causal set approach to quantum gravity",
+   "abs": "The ideas of spacetime discreteness and causality are important in several of the popular approaches to quantum gravity. But if discreteness is accepted as an initial assumption, conflict with Lorentz invariance can be a consequence. The causal set is a discrete structure which avoids this problem and provides a possible history space on which to build a ``path integral'' type quantum gravity theory. Motivation, results and open problems are discussed and some comparisons to other approaches are made. Some recent progress on recovering locality in causal sets is recounted.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "0905.0017v1",
+   "date": "2009-04-30",
+   "title": "Emergence of spatial structure from causal sets",
+   "abs": "There are numerous indications that a discrete substratum underlies continuum spacetime. Any fundamentally discrete approach to quantum gravity must provide some prescription for how continuum properties emerge from the underlying discreteness. The causal set approach, in which the fundamental relation is based upon causality, finds it easy to reproduce timelike distances, but has a more difficult time with spatial distance, due to the unique combination of Lorentz invariance and discreteness within that approach. We describe a method to deduce spatial distances from a causal set. In addition, we sketch how one might use an important ingredient in deducing spatial distance, the `$n$-link', to deduce whether a given causal set is likely to faithfully embed into a continuum spacetime.",
+   "cats": "gr-qc"
+  }
+ ],
+ "entropic_grav": [
+  {
+   "id": "1211.5722v1",
+   "date": "2012-11-25",
+   "title": "Modified entropic gravity revisited",
+   "abs": "Inspired by Verlinde's idea, some modified versions of entropic gravity have appeared in the literature. Extending them in a unified formalism, we derive the generalized gravitational equations accordingly. From gravitational equations, the energy-momentum conservation law and cosmological equations are investigated. The covariant conservation law of energy-momentum tensor severely constrains viable modifications of entropic gravity. A discrepancy arises when two independent methods are applied to the homogeneous isotropic universe, posing a serious challenge to modified models of entropic gravity.",
+   "cats": "hep-th,gr-qc"
+  },
+  {
+   "id": "1003.4464v4",
+   "date": "2010-03-23",
+   "title": "On the Origin of Entropic Gravity and Inertia",
+   "abs": "It was recently suggested that quantum field theory is not fundamental but emerges from the loss of phase space information about matter crossing causal horizons. Possible connections between this formalism and Verlinde's entropic gravity and Jacobson's thermodynamic gravity are proposed. The holographic screen in Verlinde's formalism can be identified as local Rindler horizons and its entropy as that of the bulk fields beyond the horizons. This naturally resolves some issues on entropic gravity. The quantum fluctuation of the fields is the origin of the thermodynamic nature of entropic gravity. It is also suggested that inertia is related to dragging Rindler horizons.",
+   "cats": "hep-th,gr-qc,quant-ph"
+  },
+  {
+   "id": "2307.00170v2",
+   "date": "2023-06-30",
+   "title": "Decoherence-Free Entropic Gravity for Dirac Fermion",
+   "abs": "The theory of entropic gravity conjectures that gravity emerges thermodynamically rather than being a fundamental force. One of the main criticisms of entropic gravity is that it would lead to quantum massive particles losing coherence in free fall, which is not observed experimentally. This criticism was refuted in [Phys. Rev. Res. 3, 033065 (2021)], where a nonrelativistic master equation modeling gravity as an open quantum system interaction demonstrated that in the strong coupling limit, coherence could be maintained and reproduce conventional free-fall dynamics. Moreover, the nonrelativistic master equation was shown to be fully compatible with the qBounce experiment for ultracold neutrons. Motivated by this, we extend these results to gravitationally accelerating Dirac fermions. We achieve this by using the Dirac equation in Rindler space and modeling entropic gravity as a thermal bath thus adopting the open quantum systems approach as well. We demonstrate that in the strong coupling limit, our entropic gravity model maintains quantum coherence for Dirac fermions. In addition, we demonstrate that spin is not affected by entropic gravity. We use the Foldy-Wouthysen transformation to demonstrate that it reduces to the nonrelativistic master equation, supporting the entropic gravity hypothesis for Dirac fermions. Also, we demonstrate how antigravity seemingly arises from the Dirac equation for free-falling antiparticles but use numerical simulations to show that this phenomenon originates from zitterbewegung thus not violating the equivalence principle.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2510.06375v1",
+   "date": "2025-10-07",
+   "title": "On planetary orbits, ungravity and entropic gravity",
+   "abs": "In previous works, entropic gravity and ungravity have been considered as possible solutions to the dark energy and dark matter problems. To test the viability of these models, modifications to planetary orbits are calculated for ungravity and different models of entropic gravity. Using the gravitational sector of unparticles, an equation for the contribution to the effect of orbital precession is obtained. We conclude that the estimated values for the ungravity parameters from planetary orbits are inconsistent with the values needed for the cosmological constant. The same ideas are explored for entropic gravity arising from a modified entropy--area relationship.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "1105.5925v2",
+   "date": "2011-05-30",
+   "title": "(1+1)-Dimensional Entropic Gravity",
+   "abs": "We consider the formulation of entropic gravity in two spacetime dimensions. The usual gravitational force law is derived even in the absence of area, as normally required by the holographic principle. A special feature of this perspective concerns the nature of temperature and entropy defined at a point. We argue that the constancy of the gravitational force in one spatial dimension implies the information contained at each point in space is an internal degree of freedom on the manifold, and furthermore is a universal constant, contrary to previous assertions that entropic gravity in one spatial dimension is ill-defined. We give some heuristic arguments for gravitation and information transfer constraints within this framework, thus adding weight to the contention that spacetime and gravitation might be emergent phenomena.",
+   "cats": "hep-th,gr-qc"
+  },
+  {
+   "id": "2209.04025v2",
+   "date": "2022-09-08",
+   "title": "Gravity from Transactions: Fulfilling the Entropic Gravity Program",
+   "abs": "This is a review of new developments in entropic gravity in light of the Relativistic Transactional Interpretation (RTI). A transactional approach to spacetime events can give rise in a natural way to entropic gravity (in the way originally proposed by Erik Verlinde) while also overcoming extant objections to that research program. The theory also naturally gives rise to a Cosmological Constant and to Modified Newtonian Dynamics (MOND) and thus provides a physical explanation for the phenomena historically attributed to \"dark energy\" and \"dark matter\".",
+   "cats": "gr-qc,physics.hist-ph,quant-ph"
+  },
+  {
+   "id": "2502.01779v1",
+   "date": "2025-02-03",
+   "title": "Anisotropic cosmology in $q$-deformed entropic gravity",
+   "abs": "In this work, we examine the implications of $q$-deformed theory on anisotropic Bianchi type-I cosmological model within the framework of Verlinde's entropic gravity. The $q$-deformed theory, rooted in quantum group structures, provides a natural generalization of classical particle dynamics and offers a useful framework for exploring deviations in standard cosmological models. By incorporating the principles of entropic gravity, which conceptualize gravity as an emergent entropic force, we derive the dynamical equations governing the Bianchi type-I anisotropic model influenced by $q$-deformation. Finally, we analyze the axisymmetric solution of Bianchi type-I model and these findings highlight the potential impact of $q$-deformation on the dynamics of the early universe and its subsequent evolution.",
+   "cats": "gr-qc,hep-th"
+  },
+  {
+   "id": "2012.10626v2",
+   "date": "2020-12-19",
+   "title": "Decoherence-Free Entropic Gravity: Model and Experimental Tests",
+   "abs": "Erik Verlinde's theory of entropic gravity [arXiv:1001.0785], postulating that gravity is not a fundamental force but rather emerges thermodynamically, has garnered much attention as a possible resolution to the quantum gravity problem. Some have ruled this theory out on grounds that entropic forces are by nature noisy and entropic gravity would therefore display far more decoherence than is observed in ultra-cold neutron experiments. We address this criticism by modeling linear gravity acting on small objects as an open quantum system. In the strong coupling limit, when the model's unitless free parameter $σ$ goes to infinity, the entropic master equation recovers conservative gravity. We show that the proposed master equation is fully compatible with the \\textit{q}\\textsc{Bounce} experiment for ultra-cold neutrons as long as $σ\\gtrsim 250$ at $90\\%$ confidence. Furthermore, the entropic master equation predicts energy increase and decoherence on long time scales and for large masses, phenomena which tabletop experiments could test. In addition, comparing entropic gravity's energy increase to that of the Diósi-Penrose model for gravity induced decoherence indicates that the two theories are incompatible. These findings support the theory of entropic gravity, motivating future experimental and theoretical research.",
+   "cats": "quant-ph,gr-qc,hep-th"
+  }
+ ],
+ "superdeterminism": [
+  {
+   "id": "2205.10616v1",
+   "date": "2022-05-21",
+   "title": "Aspects of Superdeterminism Made Intuitive",
+   "abs": "We attempt to make superdeterminism more intuitive, notably by simulating a deterministic model system, a billiard game. In this system an initial 'bang' correlates all events, just as in the superdeterministic universe. We introduce the notions of 'strong' and 'soft' superdeterminism, in order to clarify debates in the literature. Based on the analogy with billiards, we show that superdeterministic correlations may exist as a matter of principle, but be undetectable for all practical purposes. This allows us to counter classical objections to superdeterminism such as the claim that it would be at odds with the scientific method, and with the construction of new theories. Finally, we show that probability theory, as a physical theory, indicates that superdeterminism has a greater explanatory power than its competitors: it can coherently answer questions for which other positions remain powerless.",
+   "cats": "quant-ph,physics.hist-ph"
+  },
+  {
+   "id": "2006.08609v3",
+   "date": "2020-06-14",
+   "title": "Bell's Theorem, Quantum Probabilities, and Superdeterminism",
+   "abs": "In this short survey article, I discuss Bell's theorem and some strategies that attempt to avoid the conclusion of non-locality. I focus on two that intersect with the philosophy of probability: (1) quantum probabilities and (2) superdeterminism. The issues they raised not only apply to a wide class of no-go theorems about quantum mechanics but are also of general philosophical interest.",
+   "cats": "quant-ph,gr-qc,physics.hist-ph"
+  },
+  {
+   "id": "2604.00311v2",
+   "date": "2026-03-31",
+   "title": "On measurement, superdeterminism, free will, and contextuality",
+   "abs": "Superdeterminism has received recent attention as a possible path toward a locally causal explanation of the entanglement correlations that appear in experimental tests of Bell's theorem. While the term `superdeterminism' was coined by Bell to refer to restrictions on the free will of experimenters, it was not rigorously defined until recently. It has now been defined as a property of any physical theory that produces systematic violations of statistical independence. Here we focus on formalizing the requirements that being nonsuperdeterministic places on a physical theory, and setting a standard that must be met before we can conclude that a given theory is not superdeterministic. We begin by carefully examining how a physical theory determines what outcomes we observe when performing measurements in terms of ontic states and response functions, and how this differs between superdeterministic and nonsuperdeterministic theories, in terms of the behavior of the types of vetted random sampling procedures that we use in experiments. The core result is that individual samples and measurement outcomes must be representative of the observed distributions, which is explained in detail. This also has a bearing on how measurement settings are chosen by agents, whether freely or randomly, and we argue that this standard ultimately defines what freedom/independence actually mean. We then discuss contextuality, and show that in most cases, superdeterminism is contextual. Finally, we discuss how different physical theories, with different notions of ontic states and response functions, can give rise to the same empirical data, and how the same operational contextuality may appear in different forms.",
+   "cats": "quant-ph,physics.hist-ph"
+  },
+  {
+   "id": "1912.06462v2",
+   "date": "2019-12-13",
+   "title": "Rethinking Superdeterminism",
+   "abs": "Quantum mechanics has irked physicists ever since its conception more than 100 years ago. While some of the misgivings, such as it being unintuitive, are merely aesthetic, quantum mechanics has one serious shortcoming: it lacks a physical description of the measurement process. This \"measurement problem\" indicates that quantum mechanics is at least an incomplete theory -- good as far as it goes, but missing a piece -- or, more radically, is in need of complete overhaul. Here we describe an approach which may provide this sought-for completion or replacement: Superdeterminism. A superdeterministic theory is one which violates the assumption of Statistical Independence (that distributions of hidden variables are independent of measurement settings). Intuition suggests that Statistical Independence is an essential ingredient of any theory of science (never mind physics), and for this reason Superdeterminism is typically discarded swiftly in any discussion of quantum foundations. The purpose of this paper is to explain why the existing objections to Superdeterminism are based on experience with classical physics and linear systems, but that this experience misleads us. Superdeterminism is a promising approach not only to solve the measurement problem, but also to understand the apparent nonlocality of quantum physics. Most importantly, we will discuss how it may be possible to test this hypothesis in an (almost) model independent way.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "2010.01324v2",
+   "date": "2020-10-03",
+   "title": "Superdeterminism: A Guide for the Perplexed",
+   "abs": "Superdeterminism is presently the only known consistent description of nature that is local, deterministic, and can give rise to the observed correlations of quantum mechanics. I here want to explain what makes this approach promising and offer the reader some advice for how to avoid common pitfalls. In particular, I explain why superdeterminism is not a threat to science, is not necessarily finetuned, what the relevance of future input is, and what the open problems are.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1811.10992v5",
+   "date": "2018-11-27",
+   "title": "Probability theory as a physical theory points to superdeterminism",
+   "abs": "Probability theory as a physical theory is, in a sense, the most general physics theory available, more encompassing than relativity theory and quantum mechanics, which comply with probability theory. Taking this simple fact seriously, I argue that probability theory points towards superdeterminism, a principle that underlies, notably, 't Hooft's Cellular Automaton Interpretation of quantum mechanics. Specifically, I argue that superdeterminism offers a solution for 1) Kolmogorov's problem of probabilistic dependence; 2) the interpretation of the Central Limit Theorem; and 3) Bell's theorem. Superdeterminism's competitor, indeterminism ('no hidden variables'), remains entirely silent regarding 1) and 2), and leaves 3) as an obstacle rather than a solution for the unification of quantum mechanics and general relativity. This suggests that, if one wishes to stick to the standard position in physics and adopt the principles with the highest explanatory power, one should adopt superdeterminism and reject indeterminism. Throughout the article precise questions to mathematicians are formulated to advance this research.",
+   "cats": "physics.pop-ph,math.HO,quant-ph"
+  },
+  {
+   "id": "2311.15470v1",
+   "date": "2023-11-27",
+   "title": "An axiomatic limitation on the deterministic scope required for superdeterminism and its consequentially greater likelihood",
+   "abs": "By positing a universe where all events are determined by initial conditions, superdeterminism as conceded by Bell frames correlations observed in quantum measurements as the consequence of an inherently predetermined cosmic order that shapes even our experimental choices. I use an axiomatic formulation of superdeterminism to demonstrate that Bell overstated the scope of determinism required. Assuming only the existence of a universe containing observers, I show that determinism in just the observer scope is sufficient. I then discuss how this sufficiency increases the theory's plausibility and suggest a path to its integration with results from other disciplines.",
+   "cats": "quant-ph,gr-qc,physics.hist-ph"
+  },
+  {
+   "id": "2009.13908v1",
+   "date": "2020-09-29",
+   "title": "What does the world look like according to superdeterminism?",
+   "abs": "The violation of Bell inequalities seems to establish an important fact about the world: that it is non-local. However, this result relies on the assumption of the statistical independence of the measurement settings with respect to potential past events that might have determined them. Superdeterminism refers to the view that a local, and determinist, account of Bell inequalities violations is possible, by rejecting this assumption of statistical independence. We examine and clarify various problems with superdeterminism, looking in particular at its consequences on the nature of scientific laws and scientific reasoning. We argue that the view requires a neo-Humean account of at least some laws, and creates a significant problem for the use of statistical independence in other parts of physics and science more generally.",
+   "cats": "physics.hist-ph,quant-ph"
+  }
+ ],
+ "retrocausal": [
+  {
+   "id": "1603.02246v6",
+   "date": "2016-03-07",
+   "title": "Completing the physical representation of quantum algorithms provides a retrocausal explanation of their speedup",
+   "abs": "In previous works, we showed that an optimal quantum algorithm can always be seen as a sum over classical histories in each of which the problem solver knows in advance one of the possible halves of the solution she will read in the future and performs the computation steps (oracle queries) still needed to reach it. Given an oracle problem, this retrocausal explanation of the speedup yields the order of magnitude of the number of oracle queries needed to solve it in an optimal quantum way. Presently, we provide a fundamental justification for the explanation in question and show that it comes out by just completing the physical representation of quantum algorithms. Since the use of retrocausality in quantum mechanics is controversial, showing that it answers the well accepted requirement of the completeness of the physical description should be an important pass.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1510.03706v1",
+   "date": "2015-10-09",
+   "title": "Are Retrocausal Accounts of Entanglement Unnaturally Fine-Tuned?",
+   "abs": "An explicit retrocausal model is used to analyze the general Wood-Spekkens argument [1] that any causal explanation of Bell-inequality violations must be unnaturally fine-tuned to avoid signaling. The no-signaling aspects of the model turn out to be robust under variation of the only free parameter, even as the probabilities deviate from standard quantum theory. The ultimate reason for this robustness is then traced to a symmetry assumed by the original model. A broader conclusion is that symmetry-based restrictions seem a natural and acceptable form of fine-tuning, not an unnatural model-rigging. And if the Wood-Spekkens argument is indicating the presence of hidden symmetries, this might even be interpreted as supporting time-symmetric retrocausal models.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1907.09688v3",
+   "date": "2019-07-21",
+   "title": "Explaining Retrocausality Phenomena in Quantum Mechanics using a Modified Variational Principle",
+   "abs": "A modified lagrangian with causal and retrocausal momenta was used to derive a first causal wave equation and a second retrocausal wave equation using the principle of least action. The retrocausal wave function obtained through this method was found to be equivalent to the complex conjugate of the causal wave function, thus leading to the conclusion that a retrocausal effect is already implicit in quantum mechanics through the means of complex conjugation of the wave function when computing the probability density for a particle. Lastly, the same variational principle was employed with a fractionary langriangian, (that is, containing fractional Riemann derivatives) to obtain a pair of modified wave equations, one causal and other retrocausal, both of which correspond to the differential equation of a damped oscillator in the free particle (potential energy V=0) case. The solutions of this damped wave equations remain to be explored.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2201.12934v1",
+   "date": "2022-01-30",
+   "title": "Two Roads to Retrocausality",
+   "abs": "In recent years the quantum foundations community has seen increasing interest in the possibility of using retrocausality as a route to rejecting the conclusions of Bell's theorem and restoring locality to quantum physics. On the other hand, it has also been argued that accepting nonlocality leads to a form of retrocausality. In this article we seek to elucidate the relationship between retrocausality and locality. We begin by providing a brief schema of the various ways in which violations of Bell's inequalities might lead us to consider some form of retrocausality. We then consider some possible motivations for using retrocausality to rescue locality, arguing that none of these motivations is adequate and that therefore there is no clear reason why we should prefer local retrocausal models to nonlocal retrocausal models. Next, we examine several different conceptions of retrocausality, concluding that `all-at-once' retrocausality is more coherent than the alternative dynamical picture. We then argue that since the `all-at-once' approach requires probabilities to be assigned to entire histories or mosaics, locality is somewhat redundant within this picture. Thus we conclude that using retrocausality as a way to rescue locality may not be the right route to retrocausality. Finally, we demonstrate that accepting the existence of nonlocality and insisting on the nonexistence of preferred reference frames leads naturally to the acceptance of a form of retrocausality, albeit one which is not mediated by physical systems travelling backwards in time. We argue that this is the more natural way to motivate retrocausal models of quantum mechanics.",
+   "cats": "physics.hist-ph,quant-ph"
+  },
+  {
+   "id": "2505.08346v4",
+   "date": "2025-05-13",
+   "title": "Quantum computational speedup and retrocausality",
+   "abs": "Involving only the measurements of commuting observables - the problem-setting and the corresponding solution - quantum algorithms should be subject to classical logic. This would allow flanking their customary quantum description with a classical logic description, with surprising consequences. In the classical logic description of the quantum algorithm, very simply, it is as if the problem-solver knew in advance, before beginning her problem-solving action, one of the possible halves of the information that specifies the solution of the problem she will produce and measure in the future and could use this knowledge to produce the solution with fewer computation steps. This is a causal loop whose retrocausal character turns out to be implicit in the very notion of quantum state superposition, both an essential ingredient of the quantum computational speedup and one of the pillars of quantum mechanics. Indeed, the key point of the work is that the classical logic description of a quantum state superposition must resort to a logical form of retrocausality that in turn must be physically implicit in the superposition itself. The existence of retrocausality in ordinary quantum physics implies e different way of viewing physical reality. It explains in a unified way all quantum speedups and quantum nonlocality. It highlights the teleological character of quantum algorithms, that is, their being evolutions toward a goal (the solution of the problem) with an attractor in the solution they will produce in the future (the solution again). Under the quantum cosmological assumption, it provides a plausible physical basis to the teleological character of natural evolutions.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2509.08965v3",
+   "date": "2025-09-10",
+   "title": "Retrocausal capacity of a quantum channel: Communicating through noisy closed timelike curves",
+   "abs": "We study the capacity of a quantum channel for retrocausal communication, where messages are transmitted backward in time, from a sender in the future to a receiver in the past, through a noisy postselected closed timelike curve mathematically represented by the channel. We completely characterize the one-shot retrocausal quantum and classical capacities, and we show that the corresponding asymptotic capacities are equal to the average and sum, respectively, of the channel's max-information and its regularized Doeblin information. This endows these information measures with a novel operational interpretation. Furthermore, our characterization can be generalized beyond quantum channels to all completely positive maps. This imposes information-theoretic limits on transmitting messages via postselected-teleportation-like mechanisms with arbitrary initial- and final-state boundary conditions, including those considered in various black-hole final-state models.",
+   "cats": "quant-ph,cs.IT,hep-th,math-ph"
+  },
+  {
+   "id": "1506.08925v1",
+   "date": "2015-06-30",
+   "title": "Quantum causal models, faithfulness and retrocausality",
+   "abs": "Wood and Spekkens (2015) argue that any causal model explaining the EPRB correlations and satisfying no-signalling must also violate the assumption that the model faithfully reproduces the statistical dependences and independences---a so-called \"fine-tuning\" of the causal parameters; this includes, in particular, retrocausal explanations of the EPRB correlations. I consider this analysis with a view to enumerating the possible responses an advocate of retrocausal explanations might propose. I focus on the response of Näger (2015), who argues that the central ideas of causal explanations can be saved if one accepts the possibility of a stable fine-tuning of the causal parameters. I argue that, in light of this view, a violation of faithfulness does not necessarily rule out retrocausal explanations of the EPRB correlations, although it certainly constrains such explanations. I conclude by considering some possible consequences of this type of response for retrocausal explanations.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1607.07871v2",
+   "date": "2016-07-26",
+   "title": "Is a time symmetric interpretation of quantum theory possible without retrocausality?",
+   "abs": "Huw Price has proposed an argument that suggests a time-symmetric ontology for quantum theory must necessarily be retrocausal, i.e. it must involve influences that travel backwards in time. One of Price's assumptions is that the quantum state is a state of reality. However, one of the reasons for exploring retrocausality is that it offers the potential for evading the consequences of no-go theorems, including recent proofs of the reality of the quantum state. Here, we show that this assumption can be replaced by a different assumption, called $λ$-mediation, that plausibly holds independently of the status of the quantum state. We also reformulate the other assumptions behind the argument to place them in a more general framework and pin down the notion of time symmetry involved more precisely. We show that our assumptions imply a timelike analogue of Bell's local causality criterion and, in doing so, give a new interpretation of timelike violations of Bell inequalities. Namely, they show the impossibility of a (non-retrocausal) time-symmetric ontology.",
+   "cats": "quant-ph,physics.hist-ph"
+  }
+ ],
+ "walking_droplet": [
+  {
+   "id": "2304.06001v2",
+   "date": "2023-04-12",
+   "title": "Multi-bounce resonances in the interaction of walking droplets",
+   "abs": "Discrete dynamical models of walking droplets (\"walkers\") have allowed swift numerical experiments revealing heretofore unobserved quantum statistics and related behaviors in a classical hydrodynamic system. We present evidence that one such model of walking droplets exhibits the empirically elusive $n$-bounce resonances that are traditionally seen in the scattering of solitary waves governed by covariant nonlinear field theories with polynomial self-interaction. A numerical investigation of the chosen model of interacting walking droplets reveals a fractal structure of resonances in the velocity in--velocity out diagram, much like the usual maps constructed for collisions of solitary waves. We suggest avenues for further theoretical analysis of walker collisions, which may connect this discrete model to the field-theoretic setting, as well as directions towards new experimental realizations $n$-bounce resonances.",
+   "cats": "nlin.CD,math.DS,physics.flu-dyn"
+  },
+  {
+   "id": "2510.25073v3",
+   "date": "2025-10-29",
+   "title": "Exploratory Study of Chaotic Behavior in Walking Droplets",
+   "abs": "The interaction of 'walking droplets' and capillary waves in a weakly subcritical Faraday wave experiment has been studied as a hydrodynamic analog to Bohmian quantum mechanics (see \"Hydrodynamic Quantum Analogs\", J. Bush and A. Oza, Rep. Prog. Physics (2021)). We report here experimental results of walking droplets interacting with supercritical Faraday waves with dimensionless acceleration of approximately 7.7, where the onset of Faraday instability occurs at dimensionless acceleration 6.3, in flat bath topography. Our working fluid is silicone oil with a kinematic viscosity of 20 cst that is placed as a 4.2 mm horizontal liquid layer in an intermediate-aspect-ratio circular bath with a radius to Faraday wavelength ratio of 5.8. We also use different 3D-printed subsurfaces that act as slit structures with local oil depth of 0.7 mm. We confirm expected behavior for walking droplets in the supercritical Faraday regime, such as erratic trajectories, droplets clustering together due to capillary effects, and spontaneous drop creation. We note a special case of walking-droplet behavior when the bath only partially displays Faraday waves. We discuss the influence of the lateral boundaries and slits on droplet trajectory in this chaotic regime and compare the measured trajectories found here to those single and double slit experiments previously studied in the subcritical Faraday regime.",
+   "cats": "physics.flu-dyn"
+  },
+  {
+   "id": "1706.05640v2",
+   "date": "2017-06-18",
+   "title": "Effective gravity and effective quantum equations in a system inspired by walking droplets experiments",
+   "abs": "In this paper we suggest a macroscopic toy system in which a potential-like energy is generated by a non-uniform pulsation of the medium (i.e. pulsation of transverse standing oscillations that the elastic medium of the system tends to support at each point). This system is inspired by walking droplets experiments with submerged barriers. We first show that a Poincaré-Lorentz covariant formalization of the system causes inconsistency and contradiction. The contradiction is solved by using a general covariant formulation and by assuming a relation between the metric associated with the elastic medium and the pulsation of the medium. (Calculations are performed in a Newtonian-like metric, constant in time). We find ($i$) an effective Schrödinger equation with external potential, ($ii$) an effective de Broglie-Bohm guidance formula and ($iii$) an energy of the `particle' which has a direct counterpart in general relativity as well as in quantum mechanics. We analyze the wave and the `particle' in an effective free fall and with a harmonic potential. This potential-like energy is an effective gravitational potential, rooted in the pulsation of the medium at each point. The latter, also conceivable as a natural clock, makes easy to understand why proper time varies from place to place.",
+   "cats": "physics.class-ph,quant-ph"
+  },
+  {
+   "id": "2011.08796v1",
+   "date": "2020-11-14",
+   "title": "Walking Droplets Through the Lens of Dynamical Systems",
+   "abs": "Over the past decade the study of fluidic droplets bouncing and skipping (or ``walking'') on a vibrating fluid bath has gone from an interesting experiment to a vibrant research field. The field exhibits challenging fluids problems, potential connections with quantum mechanics, and complex nonlinear dynamics. We detail advancements in the field of walking droplets through the lens of Dynamical Systems Theory, and outline questions that can be answered using dynamical systems analysis. The article begins by discussing the history of the fluidic experiments and their resemblance to quantum experiments. With this physics backdrop, we paint a portrait of the complex nonlinear dynamics present in physical models of various walking droplet systems. Naturally, these investigations lead to even more questions, and some unsolved problems that are bound to benefit from rigorous Dynamical Systems Analysis are outlined.",
+   "cats": "physics.flu-dyn,math.DS,nlin.CD"
+  },
+  {
+   "id": "2409.11934v1",
+   "date": "2024-09-18",
+   "title": "Tunneling Time for Walking Droplets on an Oscillating Liquid Surface",
+   "abs": "In recent years, Couder and collaborators have initiated a series of studies on walking droplets. Experimentally, they found that at frequencies and amplitudes close to the onset of Faraday waves, droplets on the surface of silicone oil can survive and walk at a roughly constant speed due to resonance. Droplets excite local ripples from the Faraday instability when they bounce from the liquid surface. This tightly coupled particle-wave entity, although a complex yet entirely classical system, exhibits many phenomena that are strikingly similar to those of quantum systems, such as slit interference and diffraction, tunneling probability, and Anderson localization. In this Letter, we focus on the tunneling time of droplets. Specifically, we explore (1) how it changes with the width of an acrylic barrier, which gives rise to the potential barrier when the depth of the silicone oil is reduced to prevent the generation of ripples that can feed energy back to the droplet, and (2) the distribution of tunneling times at the same barrier width. Both results turn out to be similar to the numerical outcome of the Bohmian mechanics, which strengthens the analogy to a quantum system. Furthermore, we successfully derive analytic expressions for these properties by revising the multiple scattering theory and constructing a ``skipping stone\" model. Provided that the resemblance in tunneling behavior of walking droplets to Bohmian particles is not coincidental, we discuss the lessons for the Copenhagen interpretation of quantum mechanics that so far fails to explain both characteristics adequately.",
+   "cats": "nlin.CD"
+  },
+  {
+   "id": "1605.02370v2",
+   "date": "2016-05-08",
+   "title": "Scattering theory of walking droplets in the presence of obstacles",
+   "abs": "We aim to describe a droplet bouncing on a vibrating bath using a simple and highly versatile model inspired from quantum mechanics. Close to the Faraday instability, a long-lived surface wave is created at each bounce, which serves as a pilot wave for the droplet. This leads to so called walking droplets or walkers. Since the seminal experiment by {\\it Couder et al} [Phys. Rev. Lett. {\\bf 97}, 154101 (2006)] there have been many attempts to accurately reproduce the experimental results. We propose to describe the trajectories of a walker using a Green function approach. The Green function is related to the Helmholtz equation with Neumann boundary conditions on the obstacle(s) and outgoing boundary conditions at infinity. For a single-slit geometry our model is exactly solvable and reproduces some general features observed experimentally. It stands for a promising candidate to account for the presence of arbitrary boundaries in the walker's dynamics.",
+   "cats": "physics.flu-dyn"
+  },
+  {
+   "id": "2602.05913v1",
+   "date": "2026-02-05",
+   "title": "Active Soft-Impact Oscillator: Dynamics of a Walking Droplet in a Non-Smooth Potential",
+   "abs": "Walking droplets are millimetric fluid drops that propel themselves across a vibrated liquid bath through interaction with their self-generated waves. They constitute classical active wave-particle entities and exhibit a range of hydrodynamic quantum analogs. We investigate an \\emph{active soft-impact oscillator} as a minimal model for a walking droplet moving within a piecewise-smooth external potential, analogous to classical mass-spring soft-impact oscillators and recently explored quantum soft-impact oscillators. Our active soft-impact oscillator model couples a non-smooth soft-impact force to the Lorenz-like dynamics arising from the wave-particle entity. Theoretical and numerical exploration of the full parameter space reveals a wide variety of nonlinear behaviors and bifurcations driven by impact and grazing events. These include grazing-induced and impact-induced transitions between periodic and chaotic motion, as well as grazing-mediated attractor switching and impact-free (invisible) attractor switching. The active soft-impact oscillator thus provides a versatile platform for probing nonlinear impact dynamics in active systems and exploring hydrodynamic quantum analogs in non-smooth potentials.",
+   "cats": "nlin.CD,physics.flu-dyn"
+  },
+  {
+   "id": "2609.02419v2",
+   "date": "2026-09-02",
+   "title": "An active Lorentz gas: walking droplets in periodic media",
+   "abs": "The Lorentz gas is a paradigmatic model in dynamical systems theory for understanding the origin of nonequilibrium transport in terms of microscopic deterministic chaos. In the periodic setting, a point particle scatters elastically off disks arranged on a two-dimensional lattice. Here we replace the disks by smooth potentials and the particle by the widely studied walking droplet, which propels itself on a vertically vibrating fluid. In the low-memory limit, this droplet reduces to a particle with nonlinear active friction. We call this system an active Lorentz gas. Using extensive numerical simulations, we analyze how dissipation generated by the active deterministic dynamics alters the phase-space structure of the corresponding conservative Lorentz gas. We find that islands of stability collapse into attracting and repelling sets. To characterize these structures, we introduce an energy-variance filtering method that distinguishes localized periodic, quasi-ballistic periodic, and chaotic trajectories, enabling the construction of bifurcation diagrams in a non-conservative setting. We identify parameter regimes exhibiting strong bifurcation cascades, anomalous diffusion, and significant phase-space contraction. Our results establish the active Lorentz gas as a rich framework for studying transport in dissipative dynamical systems and provide a bridge between active matter and classical models of chaotic transport, with potential implications for hydrodynamic quantum analogs in periodic media.",
+   "cats": "nlin.CD"
+  }
+ ],
+ "digital_phys": [
+  {
+   "id": "gr-qc/0405085v1",
+   "date": "2004-05-17",
+   "title": "About Lorentz invariance in a discrete quantum setting",
+   "abs": "A common misconception is that Lorentz invariance is inconsistent with a discrete spacetime structure and a minimal length: under Lorentz contraction, a Planck length ruler would be seen as smaller by a boosted observer. We argue that in the context of quantum gravity, the distance between two points becomes an operator and show through a toy model, inspired by Loop Quantum Gravity, that the notion of a quantum of geometry and of discrete spectra of geometric operators, is not inconsistent with Lorentz invariance. The main feature of the model is that a state of definite length for a given observer turns into a superposition of eigenstates of the length operator when seen by a boosted observer. More generally, we discuss the issue of actually measuring distances taking into account the limitations imposed by quantum gravity considerations and we analyze the notion of distance and the phenomenon of Lorentz contraction in the framework of ``deformed (or doubly) special relativity'' (DSR), which tentatively provides an effective description of quantum gravity around a flat background. In order to do this we study the Hilbert space structure of DSR, and study various quantum geometric operators acting on it and analyze their spectral properties. We also discuss the notion of spacetime point in DSR in terms of coherent states. We show how the way Lorentz invariance is preserved in this context is analogous to that in the toy model.",
+   "cats": "gr-qc,hep-th"
+  },
+  {
+   "id": "0909.0944v2",
+   "date": "2009-09-04",
+   "title": "Feynman Propagator for a Free Scalar Field on a Causal Set",
+   "abs": "The Feynman propagator for a free bosonic scalar field on the discrete spacetime of a causal set is presented. The formalism includes scalar field operators and a vacuum state which define a scalar quantum field theory on a causal set. This work can be viewed as a novel regularisation of quantum field theory based on a Lorentz invariant discretisation of spacetime.",
+   "cats": "hep-th,gr-qc"
+  },
+  {
+   "id": "2506.20136v1",
+   "date": "2025-06-25",
+   "title": "Bounds on QCA Lattice Spacing from Data on Lorentz Violation",
+   "abs": "Recent work has demonstrated that discrete quantum walks, when extended to quantum cellular automata (QCA), can, in the continuum limit, reproduce relativistic wave equations and quantum field theories (QFTs), including free quantum electrodynamics (QED). This QCA/QFT correspondence bridges quantum information processing and high-energy physics, raising fundamental questions about the nature of spacetime: whether it is the continuum QFT or the discrete QCA that is fundamental. For while Lorentz invariance appears robust experimentally, it may only approximate a deeper discrete structure, particularly at Planck-scale energies. This high-energy Lorentz violation is potentially observable either through cumulative effects over cosmic distances or via small deviations at accessible energies. In this paper, we analyze the QCA corresponding to QED and show that it implies both a deviation from the speed of light and spatial anisotropies. Using current experimental and astrophysical constraints, we place upper bounds on the QCA lattice spacing, providing insight into the plausibility of a fundamentally discrete spacetime.",
+   "cats": "quant-ph,gr-qc,hep-th"
+  },
+  {
+   "id": "2605.24967v1",
+   "date": "2026-05-24",
+   "title": "Spacetime discreteness via consistent microscopic measurement",
+   "abs": "The physical origin of spacetime discreteness remains a central open problem in quantum gravity, with most existing approaches relying on specific microscopic structures or model-dependent assumptions. In this letter, spacetime discreteness can arise instead as a consequence of consistent microscopic measurement. By treating infinitesimal spacetime intervals as scale-dependent measurement outcomes rather than predefined geometric entities, we formulate a Micro-Measurement Principle in which spacetime quantum fluctuations are encoded directly in the scaling structure. An equivalent dual representation of microscopic lengths leads to discrete, equidistant measurement outcomes, with the corresponding scaling-deformed uncertainty relation thereby reducing to the standard Heisenberg form. The microscopic lengths are further governed by a geometric renormalization-group flow admitting finite-length fixed points. This construction preserves Lorentz invariance and general covariance without ad hoc cutoffs or symmetry breaking. Our results show that the classical continuous-spacetime description corresponds to an unstable limiting regime, whereas a finite microscopic length and a discrete spacetime structure arise naturally from the fundamental requirements of micro-measurement consistency.",
+   "cats": "gr-qc,hep-ph"
+  },
+  {
+   "id": "1802.03910v1",
+   "date": "2018-02-12",
+   "title": "Discrete spacetime, quantum walks and relativistic wave equations",
+   "abs": "It has been observed that quantum walks on regular lattices can give rise to wave equations for relativistic particles in the continuum limit. In this paper we define the 3D walk as a product of three coined one-dimensional walks. The factor corresponding to each one-dimensional walk involves two projection operators that act on an internal coin space, each projector is associated with either the \"forward\" or \"backward\" direction in that physical dimension. We show that the simple requirement that there is no preferred axis or direction along an axis---that is, that the walk be symmetric under parity transformations and rotations that swap the axes of the cubic lattice---leads to the requirement that the continuum limit of the walk is fully Lorentz invariant. We show further that, in the case of a massive particle, this simple symmetry requirement necessitates that inclusion of antimatter---the use of a four-dimensional internal space---and that the \"coin flip\" operation is generated by the parity transformation on the internal coin space, while the differences of the projection operators associated to each dimension must all anticommute. Finally, we discuss the leading correction to the continuum limit, and the possibility of distinguishing through experiment between the discrete random walk and the continuum-based Dirac equation as a description of fermion dynamics.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1210.3004v2",
+   "date": "2012-10-10",
+   "title": "Phenomenology of Quantum Gravity and its Possible Role in Neutrino Anomalies",
+   "abs": "New phenomenological models of Quantum Gravity have suggested that a Lorentz-Invariant discrete spacetime structure may become manifest through a nonstandard coupling of matter fields and spacetime curvature. On the other hand, there is strong experimental evidence suggesting that neutrino oscillations cannot be described by simply considering neutrinos as massive particles. In this manuscript we motivate and construct one particular phenomenological model of Quantum Gravity that could account for the so-called neutrino anomalies.",
+   "cats": "gr-qc,hep-ph,hep-th"
+  },
+  {
+   "id": "1603.03046v2",
+   "date": "2016-03-09",
+   "title": "Lorentz violations in multifractal spacetimes",
+   "abs": "Using the recent observation of gravitational waves (GW) produced by a black-hole merger, we place a lower bound on the energy above which a multifractal spacetime would display an anomalous geometry and, in particular, violations of Lorentz invariance. In the so-called multifractional theory with $q$-derivatives, we show that the deformation of dispersion relations is much stronger than in generic quantum-gravity approaches (including loop quantum gravity) and, contrary to the latter, present observations on GWs can place very strong bounds on the characteristic scales at which spacetime deviates from standard Minkowski. The energy at which multifractal effects should become apparent is $E_*>10^{14}\\,{\\rm GeV}$ (thus improving previous bounds by 12 orders of magnitude) when the exponents in the measure are fixed to their central value $1/2$. We also estimate, for the first time, the effect of logarithmic oscillations in the measure (corresponding to a discrete spacetime structure) and find that they do not change much the bounds obtained in their absence, unless the amplitude of the oscillations is fine tuned. This feature, unavailable in known quantum-gravity scenarios, may help the theory to avoid being ruled out by gamma-ray burst (GRB) observations, for which $E_*> 10^{17}\\,{\\rm GeV}$ or greater.",
+   "cats": "gr-qc,astro-ph.CO,hep-th"
+  },
+  {
+   "id": "1009.1593v1",
+   "date": "2010-09-08",
+   "title": "Causal Set Phenomenology",
+   "abs": "Central to the development of any new theory is the investigation of the observable consequences of the theory. In the search for quantum gravity, research in phenomenology has been dominated by models violating Lorentz invariance (LI) -- despite there being, at present, no evidence that LI is violated. Causal set theory is a LI candidate theory of QG that seeks not to quantise gravity as such, but rather to develop a new understanding of the universe from which both GR and QM could arise separately. The key hypothesis is that spacetime is a discrete partial order: a set of events where the partial ordering is the physical causal ordering between the events. This thesis investigates Lorentz invariant QG phenomenology motivated by the causal set approach. Massive particles propagating in a discrete spacetime will experience diffusion in both position and momentum in proper time. This thesis considers this idea in more depth, providing a rigorous derivation of the diffusion equation in terms of observable cosmic time. The diffusion behaviour does not depend on any particular underlying particle model. Simulations of three different models are conducted, revealing behaviour that matches the diffusion equation despite limitations on the size of causal set simulated. The effect of spacetime discreteness on the behaviour of massless particles is also investigated. Diffusion equations in both affine time and cosmic time are derived, and it is found that massless particles undergo diffusion and drift in energy. Constraints are placed on the magnitudes of the drift and diffusion parameters by considering the blackbody nature of the CMB. Spacetime discreteness also has a potentially observable effect on photon polarisation. For linearly polarised photons, underlying discreteness is found to cause a rotation in polarisation angle and a suppression in overall polarisation.",
+   "cats": "gr-qc"
+  }
+ ],
+ "analog_grav": [
+  {
+   "id": "gr-qc/0011026v1",
+   "date": "2000-11-07",
+   "title": "Analog gravity from Bose-Einstein condensates",
+   "abs": "We analyze prospects for the use of Bose-Einstein condensates as condensed-matter systems suitable for generating a generic ``effective metric'', and for mimicking kinematic aspects of general relativity. We extend the analysis due to Garay et al, [gr-qc/0002015, gr-qc/0005131]. Taking a long term view, we ask what the ultimate limits of such a system might be. To this end, we consider a very general version of the nonlinear Schrodinger equation (with a 3-tensor position-dependent mass and arbitrary nonlinearity). Such equations can be used for example in discussing Bose-Einstein condensates in heterogeneous and highly nonlinear systems. We demonstrate that at low momenta linearized excitations of the phase of the condensate wavefunction obey a (3+1)-dimensional d'Alembertian equation coupling to a (3+1)-dimensional Lorentzian-signature ``effective metric'' that is generic, and depends algebraically on the background field. Thus at low momenta this system serves as an analog for the curved spacetime of general relativity. In contrast at high momenta we demonstrate how to use the eikonal approximation to extract a well-controlled Bogoliubov-like dispersion relation, and (perhaps unexpectedly) recover non-relativistic Newtonian physics at high momenta. Bose-Einstein condensates appear to be an extremely promising analog system for probing kinematic aspects of general relativity.",
+   "cats": "gr-qc,cond-mat"
+  },
+  {
+   "id": "hep-th/0206217v2",
+   "date": "2002-06-24",
+   "title": "Braneworld physics from the analog-gravity perspective: finiteness effects",
+   "abs": "We study Randall-Sundrum brane models from the viewpoint of condensed matter/quantum optics. Following the idea of analog gravity we obtain effective metrics in fluid and Bose-Einstein-condensate systems mimicking those in the brane framework. We find that the effect of warp factors in the bulk geometry translates into finiteness of the analog systems. As an illustration of this identification we give a new interpretation of the peculiar behaviour of the critical temperature for the splitting of thick branes in warped spacetimes.",
+   "cats": "hep-th,cond-mat,gr-qc"
+  },
+  {
+   "id": "2209.11317v1",
+   "date": "2022-09-22",
+   "title": "Symplectic circuits, entanglement, and stimulated Hawking radiation in analog gravity",
+   "abs": "We introduce a convenient set of analytical tools (the Gaussian formalism) and diagrams (symplectic circuits) to analyze multi-mode scattering events in analog gravity, such as pair-creation a lá Hawking by black hole and white hole analog event horizons. The diagrams prove to be valuable ansatzes for the scattering dynamics, especially in settings where direct analytic results are not straightforward and one must instead rely on numerical simulations. We use these tools to investigate entanglement generation in single- and multi-horizon scenarios, in particular when the Hawking process is stimulated with classical (e.g., thermal noise) and non-classical (e.g., single-mode squeezed vacuum) input states -- demonstrating, for instance, that initial squeezing can enhance the production of entanglement and overcome the deleterious effects that initial thermal fluctuations have on the output entanglement. To make further contact with practical matters, we examine how attenuation degrades quantum correlations between Hawking pairs. The techniques that we employ are generally applicable to analog gravity setups of (Gaussian) bosonic quantum systems, such as analog horizons produced in optical analogs and in Bose-Einstein condensates, and should be of great utility in these domains. We show the applicability of these techniques by putting them in action for an optical system containing a pair white-black hole analog, extending our previous analysis of [Phys. Rev. Lett. 128, 091301 (2022)].",
+   "cats": "gr-qc,cond-mat.stat-mech,quant-ph"
+  },
+  {
+   "id": "1809.05386v2",
+   "date": "2018-09-14",
+   "title": "Analog Kerr Black hole and Penrose effect in a Bose-Einstein Condensate",
+   "abs": "Analog physics allows simulating inaccessible objects, such as black holes, in the lab. We propose to implement an acoustic Kerr black hole with quantized angular momentum in a polariton Bose-Einstein condensate. We show that the metric of the condensate is equivalent to the Kerr's one, exhibiting a horizon and an ergosphere. Using topological defects as test particles, we demonstrate an analog Penrose effect, extracting the rotation energy of the black hole. The particle trajectories are well described by the time-like geodesics of the Kerr metric, confirming the potential of analog gravity.",
+   "cats": "cond-mat.quant-gas,gr-qc"
+  },
+  {
+   "id": "2105.03964v1",
+   "date": "2021-05-09",
+   "title": "Spontaneous quantum superradiant emission in atomic Bose-Einstein condensates subject to a synthetic vector potential",
+   "abs": "We theoretically investigate the spontaneous quantum emission of phonon pairs by superradiant processes in an atomic Bose-Einstein condensate subject to a synthetic vector potential. Within the analog gravity perspective, this effect corresponds to the spontaneous emission of radiation from the ergosurface of rotating black holes. A general input-output formalism is built and used to characterize the spectral and correlation properties of the emission. Experimentally accessible signatures of the emission are pointed out in the correlation functions of the atomic gas.",
+   "cats": "cond-mat.quant-gas,gr-qc"
+  },
+  {
+   "id": "2508.03683v1",
+   "date": "2025-08-05",
+   "title": "Phonon Dynamics in Spherically-Curved Analog-Gravity Bose-Einstein Condensates",
+   "abs": "We study the low energy phonon dynamics of a Bose-Einstein condensate (BEC) with a density profile that is equivalent, via a coordinate transformation, to phonons traveling in a \\lq\\lq spherical\\rq\\rq\\ curved spacetime that realizes the Friedman-Lemaître-Robertson-Walker (FLRW) metric. The metric of this BEC is characterized by its curvature $κ$ and a time-depdendent scale factor $a(t)$, with an increase in the latter corresponding to an expansion of the analog FLRW universe. We study the propagation of classical phonons in such BECs, finding that a sudden change in the scale factor induces ripples in the wave motion. In addition, we study quantum phonon creation (or vacuum amplification) due to the scale-factor modification and quantify their entanglement.",
+   "cats": "cond-mat.quant-gas"
+  },
+  {
+   "id": "2610.20382v1",
+   "date": "2026-10-14",
+   "title": "Analog Cosmology in a Quenched Bose-Einstein Condensate Bubble",
+   "abs": "Recent interest and realization of ultracold bosons confined in shell-shaped, or bubble, traps have opened up several directions in the study of Bose-Einstein condensates (BECs) in intrinsically curved geometries. Here, we explore the prospect of using thin spherical shell-shaped BECs as analog gravity simulators of an expanding or contracting curved universe. We study an interacting BEC bubble subject to a temporal quench of the interaction strength. Our theoretical approach, which uses a Bogoliubov treatment following a dimensional reduction of a spherical BEC to the low-energy excitations of a shell-shaped structure, demonstrates how this system serves as a laboratory analog for a positively curved universe having a time-varying scale factor. We investigate spontaneous pair production triggered by quenches associated with exponentially decaying or growing interaction strengths, focusing on the emergence of oscillations in the structure factor---analogous to Sakharov oscillations in the Cosmic Microwave Background angular power spectrum. We quantify the entanglement of the produced pairs via logarithmic negativity, and show how this measure may be extracted from the power spectrum. These findings establish a bridge between quantum information science and early-universe cosmology in a laboratory setting.",
+   "cats": "cond-mat.quant-gas,gr-qc"
+  },
+  {
+   "id": "2509.08706v2",
+   "date": "2025-09-10",
+   "title": "Quantum backreaction in an analog black hole",
+   "abs": "We extend the Gross-Pitaevskii equation to incorporate the effect of quantum fluctuations onto the flow of a weakly interacting Bose-Einstein condensate. Applying this framework to an analog black hole in a quasi-one-dimensional, transonic flow, we investigate how acoustic Hawking radiation back-reacts on the background condensate. Our results point to the emergence of stationary density and velocity undulations in the supersonic region (analogous to the black hole interior) and enable to evaluate the change in upstream and downstream Mach numbers caused by Hawking radiation. These findings provide new insight into the interplay between quantum fluctuations and analog gravity in Bose-Einstein condensates.",
+   "cats": "cond-mat.quant-gas"
+  }
+ ],
+ "time_crystal": [
+  {
+   "id": "2312.17070v2",
+   "date": "2023-12-28",
+   "title": "Swapping Floquet time crystal",
+   "abs": "We propose a Floquet period-doubling time-crystal model based on a disordered interacting long-range spin chain where the periodic swapping of nearby spin couples is applied. This protocol can be applied to systems with any local spin magnitude $s$ {and in principle also to systems with nonspin (fermionic or bosonic) local Hilbert space}. We explicitly consider the cases $s = 1/2$ and $s = 1$, using analytical and numerical methods to show that the time-crystal behavior appears in a range of parameters. In particular, we study the persistence of period-doubling oscillations in time, the time-crystal properties of the Floquet spectrum (quasienergy $π$-spectral pairing and long-range correlations of the Floquet states), and introduce a quantity (the local imbalance) to assess what initial states give rise to a period-doubling dynamics. We also consider the average level spacing ratio and find that the interval of parameters where the system does not thermalize and persistent period-doubling is possible corresponds to the one where the Floquet spectrum shows time-crystal properties.",
+   "cats": "quant-ph,cond-mat.quant-gas"
+  },
+  {
+   "id": "2012.08217v2",
+   "date": "2020-12-15",
+   "title": "Photonic Floquet time crystals",
+   "abs": "The public and scientists constantly have different perspectives. While on a time crystal, they stand in line and ask: What is a time crystal? Show me a material that is spontaneously crystalline in time? This study synthesizes a photonic material of Floquet time crystals and experimentally observes its indicative period-2T beating. We explicitly reconstruct a discrete time-crystalline ground state and reveal using an appropriately-designed photonic Floquet simulator the rigid period-doubling as a signature of the spontaneous breakage of the discrete time-translational symmetry. Unlike the result of the exquisite many-body interaction, the photonic time crystal is derived from a single-particle topological phase that can be extensively accessed by many pertinent nonequilibrium and periodically-driven platforms. Our observation will drive theoretical and technological interests toward condensed matter physics and topological photonics, and demystify time crystals for the non-scientific public.",
+   "cats": "quant-ph,cond-mat.mes-hall,cond-mat.other,physics.optics"
+  },
+  {
+   "id": "1704.01591v2",
+   "date": "2017-04-05",
+   "title": "Floquet time crystal in the Lipkin-Meshkov-Glick model",
+   "abs": "In this work we discuss the existence of time-translation symmetry breaking in a kicked infinite-range-interacting clean spin system described by the Lipkin-Meshkov-Glick model. This Floquet time crystal is robust under perturbations of the kicking protocol, its existence being intimately linked to the underlying $\\mathbb{Z}_2$ symmetry breaking of the time-independent model. We show that the model being infinite-range and having an extensive amount of symmetry breaking eigenstates is essential for having the time-crystal behaviour. In particular we discuss the properties of the Floquet spectrum, and show the existence of doublets of Floquet states which are respectively even and odd superposition of symmetry broken states and have quasi-energies differing of half the driving frequencies, a key essence of Floquet time crystals. Remarkably, the stability of the time-crystal phase can be directly analysed in the limit of infinite size, discussing the properties of the corresponding classical phase space. Through a detailed analysis of the robustness of the time crystal to various perturbations we are able to map the corresponding phase diagram. We finally discuss the possibility of an experimental implementation by means of trapped ions.",
+   "cats": "cond-mat.stat-mech,cond-mat.quant-gas,quant-ph"
+  },
+  {
+   "id": "2107.00674v3",
+   "date": "2021-07-01",
+   "title": "Continuous time crystal from a spontaneous many-body Floquet state",
+   "abs": "Floquet driven systems represent an extremely interesting arena to study out-of-equilibrium phenomena. For instance, they provide realizations of discrete time crystals, where the discrete time translation symmetry of the periodic Hamiltonian is spontaneously broken by a subharmonic response of the system. However, the continuous presence of an external periodic driving is required within the current Floquet paradigm. We propose here the concept of spontaneous many-body Floquet state. This is a state that, in the absence of external periodic driving, self-oscillates like in the presence of a periodic Hamiltonian, this behavior being spontaneously induced by many-body interactions. In addition, its quantum fluctuations are described by regular Floquet theory. Furthermore, it is also a time crystal, presenting long-range time-periodic order. However, this crystalline behavior is very different to that of conventional Floquet discrete time crystals: here, there is no external periodic driving, energy is conserved, and the nature of the spontaneous symmetry breaking is continuous instead of discrete. We demonstrate that spontaneous many-body Floquet states can emerge in a variety of canonical many-body problems, ranging from interacting fermions to Bose-Hubbard models. We specifically show that a spontaneous many-body Floquet state is a universal intrinsic state of a one-dimensional flowing atom condensate, both subsonic and supersonic, resulting from a dynamical phase transition and robust against external perturbations and quantum fluctuations, proposing also realistic experimental scenarios for its observation. A spontaneous many-body Floquet state not only represents a realization of a continuous time crystal, but also a novel paradigm in Floquet physics.",
+   "cats": "quant-ph,cond-mat.quant-gas,nlin.PS"
+  },
+  {
+   "id": "2007.14982v2",
+   "date": "2020-07-29",
+   "title": "Homogeneous Floquet time crystal from weak ergodicity breaking",
+   "abs": "Recent works on observation of discrete time-crystalline signatures throw up major puzzles on the necessity of localization for stabilizing such out-of-equilibrium phases. Motivated by these studies, we delve into a clean interacting Floquet system, whose quasi-spectrum conforms to the ergodic Wigner-Dyson distribution, yet with an unexpectedly robust, long-lived time-crystalline dynamics in the absence of disorder or fine-tuning. We relate such behavior to a measure zero set of nonthermal Floquet eigenstates with long-range spatial correlations, which coexist with otherwise thermal states at near-infinite temperature and develop a high overlap with a family of translationally invariant, symmetry-broken initial conditions. This resembles the notion of \"dynamical scars\" that remain robustly localized throughout a thermalizing Floquet spectrum with fractured structure. We dub such a long-lived discrete time crystal formed in partially nonergodic systems, \"scarred discrete time crystal\" which is distinct by nature from those stabilized by either many-body localization or prethermalization mechanism.",
+   "cats": "cond-mat.str-el"
+  },
+  {
+   "id": "2008.10560v2",
+   "date": "2020-08-24",
+   "title": "Critical properties of the Floquet time crystal within the Gaussian approximation",
+   "abs": "The periodically driven O(N) model is studied near the critical line separating a disordered paramagnetic phase from a period doubled phase, the latter being an example of a Floquet time crystal. The time evolution of one-point and two-point correlation functions are obtained within the Gaussian approximation and perturbatively in the drive amplitude. The correlations are found to show not only period doubling, but also power-law decays at large spatial distances. These features are compared with the undriven O(N) model, in the vicinity of the paramagnetic-ferromagnetic critical point. The algebraic decays in space are found to be qualitatively different in the driven and the undriven cases. In particular, the spatio-temporal order of the Floquet time crystal leads to position-momentum and momentum-momentum correlation functions which are more long-ranged in the driven than in the undriven model. The light-cone dynamics associated with the correlation functions is also qualitatively different as the critical line of the Floquet time crystal shows a light-cone with two distinct velocities, with the ratio of these two velocities scaling as the square-root of the dimensionless drive amplitude. The Floquet unitary, which describes the time evolution due to a complete cycle of the drive, is constructed for modes with small momenta compared to the drive frequency, but having a generic relationship with the square-root of the drive amplitude. At intermediate momenta, which are large compared to the square-root of the drive amplitude, the Floquet unitary is found to simply rotate the modes. On the other hand, at momenta which are small compared to the square-root of the drive amplitude, the Floquet unitary is found to primarily squeeze the modes, to an extent which increases upon increasing the wavelength of the modes, with a power-law dependence on it.",
+   "cats": "cond-mat.stat-mech"
+  },
+  {
+   "id": "2501.18760v1",
+   "date": "2025-01-30",
+   "title": "Subharmonic spin correlations and spectral pairing in Floquet time crystals",
+   "abs": "Floquet time crystals are characterized by subharmonic behavior of temporal correlation functions. Studying the paradigmatic time crystal based on the disordered Floquet quantum Ising model, we show that its temporal spin correlations are directly related to spectral characteristics and that this relation provides analytical expressions for the correlation function of finite chains, which compare favorably with numerical simulations. Specifically, we show that the disorder-averaged temporal spin correlations are proportional to the Fourier transform of the splitting distribution of the pairs of eigenvalues of the Floquet operator, which differ by $π$ to exponential accuracy in the chain length. We find that the splittings are well described by a log-normal distribution, implying that the temporal spin correlations are characterized by two parameters. We discuss possible implications for the phase diagram of the Floquet time crystals.",
+   "cats": "cond-mat.stat-mech,cond-mat.dis-nn,quant-ph"
+  },
+  {
+   "id": "2003.13315v2",
+   "date": "2020-03-30",
+   "title": "Time Crystals Protected by Floquet Dynamical Symmetry in Hubbard Models",
+   "abs": "We investigate an unconventional symmetry in time-periodically driven systems, the Floquet dynamical symmetry (FDS). Unlike the usual symmetries, the FDS gives symmetry sectors that are equidistant in the Floquet spectrum and protects quantum coherence between them from dissipation and dephasing, leading to two kinds of time crystals: the discrete time crystal and discrete time quasicrystal that have different periodicity in time. We show that these time crystals appear in the Bose- and Fermi-Hubbard models under ac fields and their periodicity can be tuned only by adjusting the strength of the field. These time crystals arise only from the FDS and thus appear in both dissipative and isolated systems and in the presence of disorder as long as the FDS is respected. We discuss their experimental realizations in cold atom experiments and generalization to the SU($N$)-symmetric Hubbard models.",
+   "cats": "cond-mat.stat-mech,cond-mat.quant-gas,cond-mat.str-el"
+  }
+ ],
+ "vac_birefringe": [
+  {
+   "id": "hep-ph/0607188v1",
+   "date": "2006-07-17",
+   "title": "Vacuum Birefringence as a Probe of Planck Scale Noncommutativity",
+   "abs": "Because of ultraviolet/infrared (UV/IR) mixing, the low energy physics of noncommutative gauge theories in the Moyal-Weyl approach seems to depend crucially on the details of the ultraviolet completion. However, motivated by recent string theory analyses, we argue that their phenomenology with a very general class of UV completions can be accurately modelled by a cutoff close to the Planck scale. In the infrared the theory tends continuously to the commutative gauge theory. If the photon contains contributions from a trace-U(1), we would observe vacuum birefringence, i.e. a polarisation dependent propagation speed, as a residual effect of the noncommutativity. Constraints on this effect require the noncommutativity scale to be close to the Planck scale.",
+   "cats": "hep-ph,astro-ph,hep-th"
+  },
+  {
+   "id": "1104.4438v2",
+   "date": "2011-04-22",
+   "title": "Lorentz violation induced vacuum birefringence and its astrophysical consequences",
+   "abs": "In the electromagnetism of loop quantum gravity, two helicities of a photon have different phase velocities and group velocities, termed as \"vacuum birefringence\". Two novel phenomenons, \"peak doubling\" and \"de-polarization\", are expected to appear for a linearly polarized light from astrophysical sources. We show that the criteria to observe these two phenomenons are the same. Further, from recently observed $γ$-ray polarization from Cygnus X-1, we obtain an upper limit $\\sim 8.7\\times10^{-12}$ for Lorentz-violating parameter $χ$, which is the most firm constraint from well-known systems. We also suggest to analyze possible existence of \"peak doubling\" through Fermi LAT GRBs.",
+   "cats": "astro-ph.HE,hep-ph,hep-th"
+  },
+  {
+   "id": "2512.18727v2",
+   "date": "2025-12-21",
+   "title": "Finite Distance Corrections to Vacuum Birefringence in Strong Gravitational and Electromagnetic Fields",
+   "abs": "We study polarization dependent photon propagation in static, spherically symmetric spacetimes permeated by strong magnetic fields, with the aim of quantifying how finite emission and detection radii modify vacuum birefringence signals. Working in the geometric optics limit of NLED, we formulate the two polarization modes as null geodesics of distinct effective (optical) metrics. We then develop a controlled weak-coupling expansion that cleanly separates the standard gravitational deflection from the birefringent contribution induced by the electromagnetic nonlinearity. Using a finite distance Gauss-Bonnet construction on the associated optical manifolds, we derive a general expression for the differential bending angle in which the source and observer are kept at arbitrary radii, thereby extending the usual scattering-at-infinity treatment. As benchmark applications, we specialize our results to the Euler-Heisenberg effective action of quantum electrodynamics (QED) and to Born-Infeld electrodynamics. We find that the observable birefringence is generically reduced by finite-distance truncation of the curvature flux, and we provide explicit correction series suitable for data analysis. For magnetar-motivated dipole-like falloff, the same geometric truncation can reduce the predicted polarization-dependent deflection at the order-tens-of-percent level for surface/near-surface emission; in a simple one-sided (outward-only) benchmark the suppression can approach 1/2 for near-limb rays. Since realistic dipole magnetospheres are axisymmetric rather than spherically symmetric, we present this as an illustrative scaling estimate and leave a fully axisymmetric treatment to future work. Our results furnish a necessary finite-distance calibration for interpreting current and future X-ray polarimetry measurements and for placing unbiased constraints on strong-field QED and broader NLED parameters.",
+   "cats": "gr-qc,hep-th"
+  },
+  {
+   "id": "1106.1068v1",
+   "date": "2011-06-06",
+   "title": "Constraints on Lorentz Invariance Violation using INTEGRAL/IBIS observations of GRB041219A",
+   "abs": "One of the experimental tests of Lorentz invariance violation is to measure the helicity dependence of the propagation velocity of photons originating in distant cosmological obejcts. Using a recent determination of the distance of the Gamma-Ray Burst GRB 041219A, for which a high degree of polarization is observed in the prompt emission, we are able to improve by 4 orders of magnitude the existing constraint on Lorentz invariance violation, arising from the phenomenon of vacuum birefringence.",
+   "cats": "astro-ph.HE,gr-qc"
+  },
+  {
+   "id": "2106.05733v1",
+   "date": "2021-06-10",
+   "title": "Constraints on Lorentz invariance violation with multiwavelength polarized astrophysical sources",
+   "abs": "Possible violations of Lorentz invariance (LIV) can produce vacuum birefringence, which results in a frequency-dependent rotation of the polarization plane of linearly polarized light from distant sources. In this paper, we try to search for a frequency-dependent change of the linear polarization angle arising from vacuum birefringence in the spectropolarimetric data of astrophysical sources. We collect five blazars with multiwavelength polarization measurements in different optical bands $(UBVRI)$. Taking into account the observed polarization angle contributions from both the intrinsic polarization angle and the rotation angle induced by LIV, and assuming that the intrinsic polarization angle is an unknown constant, we obtain new constraints on LIV by directly fitting the multiwavelength polarimetric data of the five blazars. Here we show that the birefringence parameter $η$ quantifying the broken degree of Lorentz invariance is limited to be in the range of $-8.91\\times 10^{-7}$ < $η$ < $2.93\\times10^{-5}$ at the $2σ$ confidence level, which is as good as or represents one order of magnitude improvement over the results previously obtained from ultraviolet/optical polarization observations. Much stronger limits can be obtained by future multiwavelength observations in the gamma-ray energy band.",
+   "cats": "astro-ph.HE"
+  },
+  {
+   "id": "0809.0220v1",
+   "date": "2008-09-01",
+   "title": "Gamma-ray polarization constraints on Planck scale violations of special relativity",
+   "abs": "Using recent polarimetric observations of the Crab Nebula in the hard X-ray band by INTEGRAL, we show that the absence of vacuum birefringence effects constrains O(E/M) Lorentz violation in QED to the level |ξ| < 9x10^{-10} at three sigma CL, tightening by more than three orders of magnitude previous constraints. We show that planned X-ray polarimeters have the potential the potential to probe |ξ|~ 10^{-16} by detecting polarization in active galaxies at red-shift ~1.",
+   "cats": "astro-ph,gr-qc"
+  },
+  {
+   "id": "1906.07301v3",
+   "date": "2019-06-17",
+   "title": "Standard-Model Extension Constraints on Lorentz and CPT Violation From Optical Polarimetry of Active Galactic Nuclei",
+   "abs": "Vacuum birefringence from Lorentz and CPT violation in the Standard-Model Extension can be constrained using ground-based optical polarimetry of extragalactic sources. We describe results from a pilot program with an automated system that can perform simultaneous optical polarimetry in multiple passbands on different telescopes with an effective 0.45 m aperture. Despite the limited collecting area, our polarization measurements of AGN using a wider effective optical passband than previous studies yielded individual line-of-sight constraints for Standard-Model Extension mass dimension $d = 5$ operators within a factor of about one to ten of comparable broadband polarimetric bounds obtained using data from a 3.6 m telescope with roughly 64 times the collecting area. Constraining more general anisotropic Standard-Model Extension coefficients at higher $d$ would require more AGN along different lines of sight. This motivates a future dedicated ground-based, multi-band, optical polarimetry AGN survey with $\\gtrsim 1$ m-class telescopes, to obtain state-of-the-art anisotropic Standard-Model Extension $d = 4, 5, 6$ constraints, while also using complementary archival polarimetry. This could happen more quickly and cost-effectively than via spectropolarimetry and long before more competitive constraints from space- or balloon-based x-ray/$γ$-ray polarization measurements.",
+   "cats": "astro-ph.HE,hep-ex,hep-th"
+  },
+  {
+   "id": "1905.03413v1",
+   "date": "2019-05-09",
+   "title": "New constraints on Lorentz invariance violation with polarized gamma-ray bursts",
+   "abs": "Lorentz invariance violations (LIV) can yield vacuum birefringence, which results in an energy-dependent rotation of the polarization vector of linearly polarized emission from astrophysical sources. It is believed that if the relative rotation angle ($ΔΘ$) of the polarization vector of high energy photons with respect to that of low energy photons is larger than $π/2$, then the net polarization of the signal would be significantly depleted and could not be as high as the observed level. Hence, the measurement of high polarization implies that $ΔΘ$ should not be too large. In this work, we assemble recent detections of prompt emission polarization in gamma-ray bursts (GRBs), all of whom have high detection significance. Following the method shown in Lin et al. (2016), we give a detailed calculation on the polarization evolution arising from the LIV effect for each GRB, and confirm that, even if $ΔΘ$ is approaching to $π/2$, the net polarization is not severely suppressed, and more than 60\\% of the initial polarization can be conserved. Applying this method to our GRB polarimetric data, we improve existing sensitivities to LIV involving photons by factors ranging from two to ten. In addition, we prove that our constraints are not greatly affected by uncertainties in the spectral parameters of GRBs.",
+   "cats": "astro-ph.HE,gr-qc,hep-ph"
+  }
+ ],
+ "born_rule": [
+  {
+   "id": "2408.06375v4",
+   "date": "2024-08-08",
+   "title": "Deriving the Born Rule from a model of the quantum measurement process",
+   "abs": "The quantum mechanics postulate called the Born Rule attributes a probabilistic meaning to a wave function. This paper derives the Born Rule from other quantum principles along with a model of the measurement process. The nondeterministic nature of quantum measurements is hypothesized to arise from an ignorance of the quantum states of a measuring device's microscopic components. Their interactions with a system to be measured are modeled heuristically with any member of a particular class of stochastic processes, each of which generate the Born Rule. One member of the class appears particularly compatible with properties expected of quantum interactions.",
+   "cats": "quant-ph,physics.hist-ph"
+  },
+  {
+   "id": "2604.07418v2",
+   "date": "2026-04-08",
+   "title": "Borns Rule from Reversible Evolution and Irreversible Outcomes",
+   "abs": "We show that the quadratic measure associated with the Born rule need not be introduced as an independent probabilistic postulate, but follows, under the stated structural and regularity assumptions, from the compatibility between reversible linear evolution and the formation of stable records. Physical processes alternate between reversible dynamics and episodes of record formation. Quantities that remain well defined throughout such processes must therefore admit a representation that remains consistent across both regimes. Prior to record formation, alternatives combine additively at the level of complex amplitudes, whereas successive record-forming distinctions admit a multiplicative representation through refinement. Requiring compatibility between these compositional structures constrains the admissible weight assignment to the family of weights proportional to the pth power of the amplitude magnitude. The finite-dimensional specialization of Lamperti's isometry theorem then singles out p = 2 as the unique value compatible with continuous reversible linear mixing while preserving total weight. The Born rule therefore emerges as the unique weight assignment compatible with reversible linear composition, multiplicative record refinement, phase invariance, and continuous reversible invariance, without invoking probabilistic assumptions or a specific interpretation of quantum measurement.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "quant-ph/0312058v3",
+   "date": "2003-12-06",
+   "title": "On Zurek's derivation of the Born rule",
+   "abs": "Recently, W. H. Zurek presented a novel derivation of the Born rule based on a mechanism termed environment-assisted invariance, or \"envariance\" [W. H. Zurek, Phys. Rev. Lett. 90(2), 120404 (2003)]. We review this approach and identify fundamental assumptions that have implicitly entered into it, emphasizing issues that any such derivation is likely to face.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1107.3736v1",
+   "date": "2011-07-19",
+   "title": "A Comment on a Recent Derivation of the Born Rule by Zurek",
+   "abs": "The derivation of the Born rule by Zurek uses a \"splitting procedure\" where a physical state is subdivided into a number of states. It is argued that in quantum field theory, which encompasses quantum mechanics, such a procedure would in general modify the physics.",
+   "cats": "quant-ph,hep-ph"
+  },
+  {
+   "id": "quant-ph/0211138v2",
+   "date": "2002-11-21",
+   "title": "Derivation of the Born Rule from Operational Assumptions",
+   "abs": "The Born rule is derived from operational assumptions, independent of the normalization of the state. Unlike Gleason's theorem, the argument applies even if probabilities are defined for only a single resolution of the identity, so it applies to all the major foundational approaches to quantum mechanics. There are important points of contact with Deutsch's program for deducing the probabilistic interpretation of quantum mechanics from decision thoery, as recently completed by Wallace. Decision theory can be used to supplement the present derivation, in application to the Everett interpretation, but it is otherwise unnecessary.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2603.06211v1",
+   "date": "2026-03-06",
+   "title": "Summing to Uncertainty: On the Necessity of Additivity in Deriving the Born Rule",
+   "abs": "The emergence of intrinsic probability has long been one of the most important and puzzling problems in quantum mechanics, and the law most directly related to this problem is the Born rule. For a century, there have been many attempts to derive the Born rule as a theorem rather than postulating it. However, existing derivations of the Born rule are each based on different frameworks and have attracted different criticisms. The assumptions from which they start are also highly divergent, and the connections between them have not been sufficiently studied. These possible connections are very likely to be the key to answering questions about the origin of probability in quantum mechanics. This paper focuses on proving the necessity and indispensability of the additivity assumption in the derivation of the Born rule. This supports the view that the Born rule cannot be derived solely from other non-probabilistic quantum or additional postulates. We first prove that additivity cannot be derived from two other commonly used non-probabilistic additional assumptions, non-contextuality and normalization. Then we analyze the crucial role of the additivity assumption in five important existing derivations of the Born rule. These include Gleason's Theorem, Busch's extension of Gleason's Theorem, the Deutsch-Wallace Theorem, Zurek's envariance proof, and the Finkelstein-Hartle Theorem. We show that these derivations either depend heavily on the additivity assumption or lead to obvious loopholes due to the lack of additivity. We also point out some problems arised from the lack of a non-contextuality assumption. Our results provide a novel insight into the important role of additivity assumption in quantum measurement, as well as into the origin of probability in quantum mechanics.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1411.6992v2",
+   "date": "2014-11-25",
+   "title": "Derivation of the Born rule from the unitarity of quantum evolution",
+   "abs": "In order to make the quantum mechanics a closed theory one has to derive the Born rule from the first principles, like the Schroedinger equation, rather than postulate it. The Born rule was in certain sense derived in several articles, e.g. in [D. Deutsch, Proc. R. Soc. Lond. A455, 3129 (1999)] and [W. H. Zurek, Phys. Rev. Lett. 90, 120404 (2003)]. In this work some arguments of previous authors are simplified and made more \"physical\". It is shown how to derive the Born rule using the conservation of quantum state norm $\\langleΨ|Ψ\\rangle$ that is the unitary evolution property determined by the Schroedinger equation. It is this property that makes the probability equal to the square of the amplitude modulus. We also present arguments in the spirit of the Many-World Interpretation to explain the origin of probabilistic behavior. Simply speaking, the randomness appears as a result of representing the wave function by using a detector of discrete nature that is found only in one state at a time, out of two or more possible states.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2310.04188v4",
+   "date": "2023-10-06",
+   "title": "Where does the Born Rule come from? Superposition",
+   "abs": "The Born Rule plays a critical role in quantum mechanics (QM) since it supplies the link between the mathematical formalism and experimental results in terms of probabilities. The Born Rule does not occur in ordinary probability theory. Where then does it come from? This has been a topic of considerable controversy in the literature. We take the approach of asking what is the simplest extension of ordinary probability theory where the Born rule appears. This is answered by showing that the Born Rule appears by adding the notion of superposition events (in addition to the ordinary discrete events) to finite probability theory. Hence the rule does not need any physics-based derivation. It is simply a feature of the mathematics of superposition when only superposition events are added to ordinary probability theory.",
+   "cats": "quant-ph"
+  }
+ ],
+ "collapse_models": [
+  {
+   "id": "2603.15628v1",
+   "date": "2026-02-24",
+   "title": "A state chaining-based objective collapse model",
+   "abs": "The quantum-to-classical transition hinges on the nature of wavefunction collapse, which remains a central controversy in foundational physics. Objective collapse theories aim to modify quantum mechanics by introducing a physical, non-subjective mechanism for irreversible events, but existing models face significant conceptual and empirical challenges. Here, we propose a novel collapse mechanism based on a specific form of quantum correlation termed \"chaining\", formalized within a new diagrammatic framework (quantum illustrations, or qils). This approach does not rely on system size or environmental complexity, but on the probabilistic occurrence of a collapse event with a fixed, universal probability $1/Σ$ per chaining step. We demonstrate that this model naturally explains the emergence of classicality in paradigmatic scenarios (measurement devices, Schrodinger's cat, spontaneous decay) and makes testable predictions for interference experiments. The theory is shown to be consistent with existing data from delayed-choice quantum eraser and matter-wave interference experiments, yielding an estimate for the fundamental constant $Σ\\geq 1.5$. By providing a unified, parameter-sparse mechanism for objective collapse, this work bridges quantum and classical descriptions and has implications for the interpretation of quantum experiments, the design of quantum computers/sensors, and the understanding of decoherence in complex systems.",
+   "cats": "physics.gen-ph"
+  },
+  {
+   "id": "2106.10136v1",
+   "date": "2021-06-18",
+   "title": "The inconsistency of linear dynamics and Born's rule",
+   "abs": "Modern experiments using nanoscale devices come ever closer to bridging the divide between the quantum and classical realms, bringing experimental tests of objective collapse theories that propose alterations to Schrödinger's equation within reach. Such objective collapse theories aim to explain the emergence of classical dynamics in the thermodynamic limit and hence resolve the inconsistency that exists within the axioms of quantum mechanics. Here, we show that requiring the emergence of Born's rule for relative frequencies of measurement outcomes without imposing them as part of any axiom, implies that such objective collapse theories cannot be linear. Previous suggestions for a proof of the emergence of Born's rule in classes of problems that include linear objective collapse theories are analysed and shown to include hidden assumptions.",
+   "cats": "quant-ph,cond-mat.str-el"
+  },
+  {
+   "id": "1103.4081v2",
+   "date": "2011-03-21",
+   "title": "Large Quantum Superpositions and Interference of Massive Nanometer-Sized Objects",
+   "abs": "We propose a method to prepare and verify spatial quantum superpositions of a nanometer-sized object separated by distances of the order of its size. This method provides unprecedented bounds for objective collapse models of the wave function by merging techniques and insights from cavity quantum optomechanics and matter wave interferometry. An analysis and simulation of the experiment is performed taking into account standard sources of decoherence. We provide an operational parameter regime using present day and planned technology.",
+   "cats": "quant-ph,cond-mat.mes-hall"
+  },
+  {
+   "id": "2209.01015v3",
+   "date": "2022-09-01",
+   "title": "Objective Collapse Equation Maintains Conservation Laws With No New Constants",
+   "abs": "Modified versions of the Schrödinger equation have been proposed in order to incorporate the description of measurement processes into the mathematical structure of quantum theory. Typically, these proposals introduce new physical constants, and imply small violations of momentum and energy conservation. These problematic features can be eliminated by assuming that wave function collapse is induced by the individual interactions that establish correlations between systems. The generation of a sufficient number of small, random shifts of amplitude between interacting and noninteracting branches of the wave function can bring about collapse on a scale consistent with our macroscopic experience. Two-particle interaction potential energies can be used as the basis for a collapse term added to the Schrödinger equation. The range of the interactions sets the distance scale of the collapse effects; the ratio of potential energies to the total relativistic energies of the particles determines the magnitude of the amplitude shifts, and the rate at which the interactions proceed fixes the timing parameters. Consistency with conservation laws in individual experiments is maintained because the collapse operator automatically takes into account the small, residual entanglement between the measured system and systems with which it has previously exchanged conserved quantities during interactions. Conservation is exact for momentum and orbital angular momentum, and it holds for energy within the accuracy allowed by the limited forms of energy describable in nonrelativistic theory.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2607.05581v1",
+   "date": "2026-07-06",
+   "title": "Nonlocal transfer of quantized toroidal magnetic flux",
+   "abs": "We propose a nonlocal flux-transfer experiment in which a quantized magnetic-field excitation confined within one toroidal superconducting structure is coherently transferred to a spatially separated toroid without magnetic-field occupation of the intervening region. The transfer arises from quantized Aharonov-Bohm-type vector potential coupling mediated by a superconducting loop threading the toroids, which, however, remains in the ground state, acting only through a global fluxoid constraint. A direct experimental signature would be the observation of correlated, time-resolved flux exchange between remote toroids in a SQUID readout. We analyze an apparent signaling paradox related to this interaction as a probe of the broader question of whether spatiotemporal quantum coherence is fundamentally bounded. The proposed setup can provide an experimental testbed for addressing foundational questions such as the existence of an objective collapse of a wavefunction or the fundamental limits of macroscopic quantum coherence which is relevant to large scale quantum computers.",
+   "cats": "quant-ph,cond-mat.supr-con"
+  },
+  {
+   "id": "2605.26200v1",
+   "date": "2026-05-25",
+   "title": "Workflow Closure Is Not Scientific Closure in Auto-Research Systems",
+   "abs": "This paper argues that workflow closure is not scientific closure in auto-research systems. Current systems can increasingly complete research-like loops internally, moving from idea generation to experiment execution, writing, and self-evaluation. That achievement is real, but it does not by itself give the resulting outputs scientific standing. We argue that trustworthy auto-research should not aim for autonomous self-sufficiency, but should aim for autonomous execution under non-autonomous epistemic control. Based on a survey of more than 100 recent papers and repositories in this rapidly emerging area, together with a structured audit of 21 representative systems, we diagnose a recurring and structurally connected failure pattern: objective collapse, in which single-proxy targets replace multi-objective scientific aims; validation collapse, in which internal self-evaluation replaces independent validation; and acceptance collapse, in which benchmark scores or publication-shaped artifacts replace mechanisms for domain-level critique, reuse, and integration. These collapses are not inherent limits of autonomy but correctable design choices. Accordingly, we outline potential remedies across objective signal, validation, and output pathway to spark community discussion.",
+   "cats": "cs.SE,cs.AI"
+  },
+  {
+   "id": "2611.22428v1",
+   "date": "2026-11-17",
+   "title": "Generating Massive Mechanical Superpositions through Qubit-Mediated Interference",
+   "abs": "We propose a method towards demonstrating a quantum superposition of a massive mechanical resonator without the need for exact ground-state cooling, a requirement that becomes increasingly difficult to satisfy for low-frequency resonators. Our scheme relies on coupling the resonator to a spin-qubit. Using magnetic force coupling between the motion of the mechanical resonator and the spin-qubit, the resonator is forced into attracted and repelled states as the spin-qubit is coherently controlled. Interference between the resonator states can be observed when a series of $\\tfracπ{2}$-pulses is applied to the spin-qubit within the coherence time of the resonator. The protocol describes a true which-path interference experiment suitable for use at ultra-low temperatures, since it requires only three $\\tfracπ{2}$-pulses, separated in time by half a mechanical period, thus minimizing the heat-load and duration of the experiment. By analysing the experimental requirements necessary to successfully execute the protocol, we show that the protocol is suitable for resonators in a broad regime of resonance frequencies, ranging from 1kHz resonators, which have the advantage of a relatively high spin-coupling, to resonators of more than 100kHz, whose mechanical mode is easier to cool. We show that interference remains visible for resonator mode occupations exceeding 10 phonons. Lastly, we observe that an implementation of the protocol with low-frequency mechanical resonators provides a promising approach towards testing objective collapse models.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2305.04780v1",
+   "date": "2023-05-08",
+   "title": "Probing gravity-related decoherence with a 16 $μ$g Schrödinger cat state",
+   "abs": "The Schrödinger equation predicts the validity of the superposition principle at any scale, yet we do not experience cats being in a superposition of \"dead\" and \"alive\" in our everyday lives. Modifications to quantum theory at the fundamental level may be responsible for the objective collapse of the wave function above a critical mass, thereby breaking down the superposition principle and restoring classical behavior at the macroscopic scale. One possibility is that these modifications are related to gravity, as described by the Diósi-Penrose wavefunction collapse model. Here, we investigate this model using experimental measurements on the decoherence of a Schrödinger cat state of a mechanical resonator with an effective mass of 16 micrograms.",
+   "cats": "quant-ph"
+  }
+ ],
+ "cmb_dipole": [
+  {
+   "id": "2108.13228v3",
+   "date": "2021-08-30",
+   "title": "On Larger $H_0$ Values in the CMB Dipole Direction",
+   "abs": "On the assumption that quasars (QSO) and gamma-ray bursts (GRB) represent \\textit{standardisable candles}, we provide evidence that the Hubble constant $H_0$ adopts larger values in hemispheres aligned with the CMB dipole direction. If substantiated, this trend signals a departure from FLRW cosmology. In particular, QSOs show a definite trend, whereas our findings in GRBs are consistent with an isotropic Universe, but we show in a sample of GRBs calibrated with Type Ia supernovae (SN) that this conclusion may change as one focuses on GRBs more closely (mis)aligned with the CMB dipole direction. The statistical significance in QSOs alone is $\\gtrsim 2 σ$ and when combined with similar trends in strong lensing, Type Ia SN and calibrated GRBs, this increases to $\\sim 3 σ$. Our findings are consistent with reported discrepancies in the cosmic dipole and anisotropies in galaxy cluster scaling relations. The reported variations in $H_0$ across the sky suggest that Hubble tension may be a symptom of a deeper cosmological malaise.",
+   "cats": "astro-ph.CO,gr-qc,hep-ph,hep-th"
+  },
+  {
+   "id": "2111.12186v1",
+   "date": "2021-11-23",
+   "title": "The CMB Dipole: Eppur Si Muove",
+   "abs": "The largest temperature anisotropy in the cosmic microwave background (CMB) is the dipole. The simplest interpretation of the dipole is that it is due to our motion with respect to the rest frame of the CMB. As well as creating the $\\ell$=1 mode of the CMB sky, this motion affects all astrophysical observations by modulating and aberrating sources across the sky. It can be seen in galaxy clustering, and in principle its time derivative through a dipole-shaped acceleration pattern in quasar positions. Additionally, the dipole modulates the CMB temperature anisotropies with the same frequency dependence as the thermal Sunyaev-Zeldovich (tSZ) effect and so these modulated CMB anisotropies can be extracted from the tSZ maps produced by Planck. Unfortunately, this measurement cannot determine if the dipole is due to our motion, but it does provide an independent measure of the dipole and a validation of the y maps. This measurement, and a description of the first-order terms of the CMB dipole, are outlined here.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2606.00551v1",
+   "date": "2026-05-30",
+   "title": "Testing the cosmological principle with quasars",
+   "abs": "The inferred velocity is consistent at the 1.56 σ level with the value of 370 km/s from a purely kinematic interpretation of the CMB dipole. Based on the motion direction component analysis, we have not found any significant deviation from cosmological principle in current released quasars data. The cosmological principle posits that the universe is homogeneous and isotropic on the large scales. In history, the cosmological principle was confirmed by various cosmological observations from CMB to large scale structure. However, several new challenges to the cosmological principle were reported in recent years, particularly in radio observations from overdispersed radio source counts to quasars. Here, we firstly present studies on the peculiar velocity of large-scale anisotropy by measuring the dipole signal from the DESI DR1 catalogue with a sample of 1,176,570 quasars (0.8 < z < 3.0). Our analysis reveals the peculiar velocity of $|v| = 443.8 \\pm 204.1$ km/s towards $(l, b) = (107.4^\\circ \\pm 86.8^\\circ, 28.4^\\circ \\pm 45.2^\\circ)$ in Galactic coordinates.The motion direction deviates from the CMB dipole (264.02$^\\circ$, 48.253$^\\circ$). The inferred velocity is consistent at the 1.56 $σ$ level with the value of 370 km/s from a purely kinematic interpretation of the CMB dipole. Based on the motion direction component analysis, we have not found any significant deviation from cosmological principle in current released quasars data.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2405.09762v2",
+   "date": "2024-05-16",
+   "title": "Reassessment of the dipole in the distribution of quasars on the sky",
+   "abs": "We investigate recent claims by Secrest et al. of an anomalously large amplitude of the dipole in the distribution of CatWISE-selected quasars on the sky. Two main issues indicate that the systematic uncertainties in the derived quasar-density dipole are underestimated. Firstly, the spatial distribution of the quasars is not a pure dipole, possessing low-order multipoles of comparable size to the dipole. These multipoles are unexpected and presumably caused by unknown systematic effects; we cannot be confident that the dipole amplitude is not also affected by the same systematics until the origin of these fluctuations is understood. Secondly, the 50 percent sky cut associated with the quasar catalogue strongly couples the multipoles, meaning that the power estimate at ell=1 contains significant contributions from ell>1. In particular, the dominant quadrupole mode in the Galactic mask strongly couples the dipole with the octupole, leading to a large uncertainty in the dipole amplitude. Together these issues mean that the dipole in the quasar catalogue has an uncertainty large enough that consistency with the cosmic microwave background (CMB) dipole cannot be ruled out. More generally, current data sets are insufficiently clean to robustly measure the quasar dipole and future studies will require samples that are larger (preferably covering more of the sky) and free of systematic effects to make strong claims regarding their consistency with the CMB dipole.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "1104.2356v2",
+   "date": "2011-04-13",
+   "title": "The Microlensing Properties of a Sample of 87 Lensed Quasars",
+   "abs": "Gravitational microlensing is a powerful tool for probing the physical properties of quasar accretion disks and properties of the lens galaxy such as its dark matter fraction and mean stellar mass. Unfortunately the number of lensed quasars ($\\sim 90$) exceeds our monitoring capabilities. Thus, estimating their microlensing properties is important for identifying good microlensing candidates as well as for the expectations of future surveys. In this work we estimate the microlensing properties of a sample of 87 lensed quasars. While the median Einstein radius crossing time scale is 20.6 years, the median source crossing time scale is 7.3 months. Broadly speaking, this means that on $\\sim 10$ year timescales roughly half the lenses will be quiescent, with the source in a broad demagnified valley, and roughly half will be active with the source lying in the caustic ridges. We also found that the location of the lens system relative to the CMB dipole has a modest effect on microlensing timescales, and in theory microlensing could be used to confirm the kinematic origin of the dipole. As a corollary of our study we analyzed the accretion rate parameters in a sub-sample of 32 lensed quasars. At fixed black hole mass, it is possible to sample a broad range of luminosities (i.e., Eddington factors) if it becomes feasible to monitor fainter lenses.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2311.14938v2",
+   "date": "2023-11-25",
+   "title": "The Cosmic Dipole in the Quaia Sample of Quasars: A Bayesian Analysis",
+   "abs": "We present a Bayesian analysis of the Quaia sample of 1.3 million quasars as a test of the cosmological principle. This principle postulates that the universe is homogeneous and isotropic on sufficiently large scales, forming the basis of prevailing cosmological models. However, recent analyses of quasar samples have found a matter dipole inconsistent with the inferred kinematic dipole of the Cosmic Microwave Background (CMB), representing a tension with the expectations of the cosmological principle. Here, we explore various hypotheses for the distribution of quasars in Quaia, finding that the sample is influenced by selection effects with significant contamination near the galactic plane. After excising these regions, we find significant evidence that the Quaia quasar dipole is consistent with the CMB dipole, both in terms of the expected amplitude and direction. This result is in conflict with recent analyses, lending support to the cosmological principle and the interpretation that the observed dipole is due to our local departure from the Hubble flow.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2009.14826v2",
+   "date": "2020-09-30",
+   "title": "A Test of the Cosmological Principle with Quasars",
+   "abs": "We study the large-scale anisotropy of the Universe by measuring the dipole in the angular distribution of a flux-limited, all-sky sample of 1.36 million quasars observed by the Wide-field Infrared Survey Explorer (WISE). This sample is derived from the new CatWISE2020 catalog, which contains deep photometric measurements at 3.4 and 4.6 $μ$m from the cryogenic, post-cryogenic, and reactivation phases of the WISE mission. While the direction of the dipole in the quasar sky is similar to that of the cosmic microwave background (CMB), its amplitude is over twice as large as expected, rejecting the canonical, exclusively kinematic interpretation of the CMB dipole with a p-value of $5\\times10^{-7}$ ($4.9σ$ for a normal distribution, one-sided), the highest significance achieved to date in such studies. Our results are in conflict with the cosmological principle, a foundational assumption of the concordance $Λ$CDM model.",
+   "cats": "astro-ph.CO,gr-qc,hep-ph"
+  },
+  {
+   "id": "2212.07733v2",
+   "date": "2022-12-15",
+   "title": "Testing the Cosmological Principle with CatWISE Quasars: A Bayesian Analysis of the Number-Count Dipole",
+   "abs": "The Cosmological Principle, that the Universe is homogeneous and isotropic on sufficiently large scales, underpins the standard model of cosmology. However, a recent analysis of 1.36 million infrared-selected quasars has identified a significant tension in the amplitude of the number-count dipole compared to that derived from the CMB, thus challenging the Cosmological Principle. Here we present a Bayesian analysis of the same quasar sample, testing various hypotheses using the Bayesian evidence. We find unambiguous evidence for the presence of a dipole in the distribution of quasars with a direction that is consistent with the dipole identified in the CMB. However, the amplitude of the dipole is found to be 2.7 times larger than that expected from the conventional kinematic explanation of the CMB dipole, with a statistical significance of $5.7σ$. To compare these results with theoretical expectations, we sharpen the $Λ$CDM predictions for the probability distribution of the amplitude, taking into account a number of observational and theoretical systematics. In particular, we show that the presence of the Galactic plane mask causes a considerable loss of dipole signal due to a leakage of power into higher multipoles, exacerbating the discrepancy in the amplitude. By contrast, we show using probabilistic arguments that the source evolution of quasars improves the discrepancy, but only mildly so. These results support the original findings of an anomalously large quasar dipole, independent of the statistical methodology used.",
+   "cats": "astro-ph.CO,gr-qc"
+  }
+ ],
+ "desi_evolving_de": [
+  {
+   "id": "2404.08056v3",
+   "date": "2024-04-11",
+   "title": "Interpreting DESI's evidence for evolving dark energy",
+   "abs": "The latest results on baryon acoustic oscillations from DESI (Dark Energy Spectroscopic Instrument), when combined with cosmic microwave background and supernova data, show indications of a deviation from a cosmological constant in favour of evolving dark energy. Use of a pivot scale for the equation of state $w$ shows that this evidence is concentrated in the derivative of $w$ rather than its mean offset from $-1$, indicating a new cosmic coincidence where the mean equation of state matches that of the $Λ$CDM model precisely in the region probed by the observations. An equivalent way to express this is to say that the dark energy hits the maximum value that it will ever achieve within the observed window. We argue that conclusions on dark energy evolution are strongly driven by the assumed parameter priors and that this coincidence, which we are naming the PhantomX coincidence (where X stands for crossing), may be a signature of this.",
+   "cats": "astro-ph.CO,gr-qc"
+  },
+  {
+   "id": "2407.02558v2",
+   "date": "2024-07-02",
+   "title": "Modified gravity interpretation of the evolving dark energy in light of DESI data",
+   "abs": "The Dark Energy Spectroscopic Instrument (DESI) collaboration has recently released measurements of baryon acoustic oscillation (BAO) from the first year of observations. A joint analysis of DESI BAO, CMB, and SN Ia probes indicates a preference for time-evolving dark energy. We evaluate the robustness of this preference by replacing the DESI distance measurements at $z<0.8$ with the SDSS BAO measurements in a similar redshift range. Assuming the $w_0w_a$CDM model, we find an evolution of the dark energy equation of state parameters consistent with $Λ$CDM. Our analysis of $χ^2$ statistics across various BAO datasets shows that DESI's preference for evolving dark energy is primarily driven by the two LRG samples at $z_{\\rm eff}=0.51$ and $z_{\\rm eff}=0.71$, with the latter having the most significant impact. Taking this preference seriously, we study a general Horndeski scalar-tensor theory, which provides a physical mechanism to safely cross the phantom divide, $w=-1$. Utilizing the Effective Field Theory of dark energy and adopting the $w_0w_a$CDM background cosmological model, we derive constraints on the parameters $w_0=-0.856\\pm0.062$ and $w_a=-0.53_{-0.26}^{+0.28}$ at $68\\%$ CL from Planck CMB, Planck and ACT CMB lensing, DESI BAO, and Pantheon+ datasets, showing good consistency with the standard $w_0w_a$CDM model. The modified gravity model gives results discrepant with $Λ$CDM at the $2.4σ$ level, while for $w_0w_a$CDM it is at $2.5σ$, based on the best-fit $χ^2$ values. We conclude that modified gravity offers a viable physical explanation for DESI's preference for evolving dark energy.",
+   "cats": "astro-ph.CO,hep-ph"
+  },
+  {
+   "id": "2404.05722v4",
+   "date": "2024-04-08",
+   "title": "Quintessential interpretation of the evolving dark energy in light of DESI",
+   "abs": "The recent result of Dark Energy Spectroscopic Instrument (DESI) in combination with other cosmological data shows evidence of the evolving dark energy parameterized by $w_0w_a$CDM model. We interpret this result in terms of a quintessential scalar field and demonstrate that it can explain the DESI result even though it becomes eventually phantom in the past. Relaxing the assumption on the functional form of the equation-of-state parameter $w=w(a)$, we also discuss a more realistic quintessential model. The implications of the DESI result for Swampland conjectures, cosmic birefringence, and the fate of the Universe are discussed as well.",
+   "cats": "astro-ph.CO,gr-qc,hep-ph,hep-th"
+  },
+  {
+   "id": "2611.40843v1",
+   "date": "2026-11-30",
+   "title": "Evolving dark energy after DESI: Nearby supernovae and an AdS future",
+   "abs": "We discuss the indications of evolving dark energy from fits to DESI baryon acoustic oscillation (BAO) measurements, compressed CMB data and the DES-SN5YR supernova sample. In fits using first-year DESI BAO data, excluding supernovae at $z<0.1$ substantially weakens the preference for evolving dark energy. The three-year DESI BAO measurements, however, favour a departure from $Λ$CDM when combined with CMB data alone. Both truncated parametrizations and canonical scalar-field models fit the combined data well without requiring a phantom phase. To explore the implications for the future expansion of the Universe, we consider a simple scalar-field model with a Higgs-like potential that accommodates a recent decrease in the dark energy density. Given the adopted datasets and priors, the posterior probability of a negative potential minimum is $93.8\\%$. Such a minimum would eventually lead to a reversal of the expansion and cosmological collapse.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2508.10514v8",
+   "date": "2025-08-14",
+   "title": "Evidence for evolving dark energy from DESI DR2 BAO and Pantheon$^+$, DES-Dovekie, and Union3",
+   "abs": "Evidences for evolving dark energy are shown using baryon acoustic oscillation measurements from the recent Dark Energy Spectroscopic Instrument Data Release 2 , combined with different Type Ia supernova datasets (Pantheon$^+$, DES-Dovekie, and Union3) and the CMB compressed likelihood. We examine several dark energy parameterizations, including the Logarithmic, Exponential, CPL, BA, JBP, Thawing, Mirage, and GEDE models. Analyzing the DESI DR2 measurements alone, we find that evidence for evolving dark energy is primarily driven by the LRG1-2 tracers, as their inclusion yields a preferred value of $w_0 > -1$. However, as each tracer provides only limited observables, this preference can result in an underconstrained and potentially unstable inference. Further, we find that each dark energy model predicts values in the $w_0 > -1$, $w_a < 0$ quadrant, a region characterized by the Quintom-B type dark energy scenario. The logarithmic bayes factor shows that, among all models, the Mirage model shows the inconclusive-to-moderate evidence across all dataset combinations. Consistently, the statistical significance remains modest, with $Nσ\\sim 1.1$-$2.3$, and no model showing a robust preference for dynamical dark energy using late-time datasets alone. The evolution of $w(z)$ shows a phantom crossing around $z \\sim 0.5$ in most dynamical dark energy models, and the evolution of $f_{\\mathrm{DE}}(z)$ converges to $f_{\\mathrm{DE}}(0) = 1$ in all dark energy models.",
+   "cats": "astro-ph.CO,gr-qc,hep-th"
+  },
+  {
+   "id": "2607.27410v3",
+   "date": "2026-07-29",
+   "title": "DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints",
+   "abs": "We present Alcock-Paczyński (AP) measurements from the full shape of Lyman-$α$ (Ly$α$) forest correlation functions measured from the second data release (DR2) of the Dark Energy Spectroscopic Instrument (DESI). Our measurements include information from the Ly$α$ forest auto-correlation and its cross-correlation with quasars. We constrain the AP effect with $1\\%$ precision at an effective redshift $z_\\mathrm{eff}=2.33$, which is twice as tight as the Baryon Acoustic Oscillation (BAO) constraint from the same data. When using the joint Ly$α$ AP and BAO results, we measure the ratios $D_\\text{H}(z_\\mathrm{eff})/r_\\text{d}=8.600 \\pm 0.066$ and $D_\\text{M}(z_\\mathrm{eff})/r_\\text{d}=39.32 \\pm 0.33$, where $D_\\text{M}$ is the transverse comoving distance, $D_\\text{H}$ is the Hubble distance, and $r_\\text{d}$ is the sound horizon at the drag epoch. Assuming $Λ$CDM, Ly$α$ forest measurements combined with a nucleosynthesis prior produce a constraint on the Hubble constant $H_0=66.5\\pm1.3\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$. The Ly$α$ AP result corresponds to a matter fraction constraint $Ω_\\text{m}=0.325\\pm0.018$ in $Λ$CDM, which is $1.4σ$ higher than DESI BAO. This impacts the DESI results relative to the Cosmic Microwave Background (CMB), slightly reducing their discrepancy from $2.4σ$ to $2.2σ$. We present updated constraints on extended models using the joint DESI DR2 BAO and Ly$α$ forest full shape data, together with external data sets. When considering a time-evolving dark energy equation of state parametrized by $w_0$ and $w_a$, we find it is preferred over $Λ$CDM at $2.7σ$ for the combination of DESI and CMB data, and at $3.2σ$ when also including supernovae. With the new Ly$α$ AP measurement, DESI provides its most precise anchor for the expansion history at $z > 1$ in the matter-dominated Universe.",
+   "cats": "astro-ph.CO"
+  },
+  {
+   "id": "2509.13318v1",
+   "date": "2025-09-16",
+   "title": "How Theory-Informed Priors Affect DESI Evidence for Evolving Dark Energy",
+   "abs": "Recent measurements of baryon acoustic oscillations (BAO) from the Dark Energy Spectroscopic Instrument (DESI) have been interpreted to suggest that dark energy may be evolving. In this work, we examine how prior choices affect such conclusions. Specifically, we study the biases introduced by the customary use of uniform priors on the Chevallier-Polarski-Linder (CPL) parameters, $w_0$ and $w_a$, when assessing evidence for evolving dark energy. To do so, we construct theory-informed priors on $(w_0, w_a)$ using a normalizing flow (NF), trained on two representative quintessence models, which learns the distribution of these parameters conditional on the underlying $Λ$CDM parameters. In the combined $\\textit{Planck}$ CMB + DESI BAO analysis we find that the apparent tension with a cosmological constant in the CPL framework can be reduced from $\\sim 3.1σ$ to $\\sim 1.3σ$ once theory-informed priors are applied, rendering the result effectively consistent with $Λ$CDM. For completeness, we also analyze combinations that include Type Ia supernova data, showing similar shifts toward the $Λ$CDM limit. Taken together, the observed sensitivity to prior choices in these analyses arises because uniform priors - often mischaracterized as \"uninformative\" - can actually bias inferences toward unphysical parameter regions. Consequently, our results underscore the importance of adopting physically motivated priors to ensure robust cosmological inferences, especially when evaluating new hypotheses with only marginal statistical support. Lastly, our NF-based framework achieves these results by post-processing existing MCMC chains, requiring $\\approx 1$ hour of additional CPU compute time on top of the base analysis - a dramatic speedup over direct model sampling that highlights the scalability of this approach for testing diverse theoretical models.",
+   "cats": "astro-ph.CO,hep-ph"
+  },
+  {
+   "id": "2408.07175v3",
+   "date": "2024-08-13",
+   "title": "Evolving Dark Energy or Supernovae Systematics?",
+   "abs": "Recent results from the Dark Energy Spectroscopic Instrument (DESI) collaboration have been interpreted as evidence for evolving dark energy. However, this interpretation is strongly dependent on which Type Ia supernova (SN) sample is combined with DESI measurements of baryon acoustic oscillations (BAO) and observations of the cosmic microwave background (CMB) radiation. The strength of the evidence for evolving dark energy ranges from ~3.9 sigma for the Dark Energy 5 year (DES5Y) SN sample to ~2.5 sigma for the Pantheon+ sample. The cosmology inferred from Pantheon+ sample alone is consistent with the Planck LCDM model and shows no preference for evolving dark energy. In contrast, the the DES5Y SN sample favours evolving dark energy and is discrepant with the Planck LCDM model at about the 3 sigma level. Given these difference, it is important to question whether they are caused by systematics in the SN compilations. A comparison of SN common to both the DES5Y and Pantheon+ compilations shows evidence for an offset of ~0.04 mag. between low and high redshifts. Systematics of this order can bring the DES5Y sample into good agreement with the Planck LCDM cosmology and Pantheon+. I comment on a recent paper by the DES collaboration that rejects this possibility.",
+   "cats": "astro-ph.CO"
+  }
+ ],
+ "stochastic_grav": [
+  {
+   "id": "2412.11197v1",
+   "date": "2024-12-15",
+   "title": "The hydrodynamic approximation of the semiclassical dissipation kernel in stochastic gravity",
+   "abs": "Semiclassical stochastic gravity is aimed at studying extended structure formation in the early universe. Rigorous developments in this area include the semiclassical noise and dissipation kernels which are obtained in terms of quantum stress energy tensor composed of scalar fields. The present article forms an important step in an effort to extend the theory in the decoherence limit and hydrodynamic approximation of the scalar fields. Such extensions will make it possible to analyse the extended structure formation around the decoherence era of the inflaton field in cosmology. On the other hand, modelling dissipation in fluids and effective fluids is a challenge and long standing mathematical physics related hurdles have posed difficulties for progress in this direction.The present article marks the beginning of a new way to model dissipation in an effective fluid using the widely accepted correspondence between the semiclassical fields and effective fluid approximation. A similar approach has been recently carried out for noise (fluctuations) kernel correspondence between the two, we now touch upon dissipation in the relativistic effective fluids.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "gr-qc/0211090v1",
+   "date": "2002-11-27",
+   "title": "Stochastic Gravity: A Primer with Applications",
+   "abs": "Stochastic semiclassical gravity of the 90's is a theory naturally evolved from semiclassical gravity of the 70's and 80's. It improves on the semiclassical Einstein equation with source given by the expectation value of the stress-energy tensor of quantum matter fields in curved spacetimes by incorporating an additional source due to their fluctuations. In stochastic semiclassical gravity the main object of interest is the noise kernel, the vacuum expectation value of the (operator-valued) stress-energy bi-tensor, and the centerpiece is the (stochastic) Einstein-Langevin equation. We describe this new theory via two approaches: the axiomatic and the functional. The axiomatic approach is useful to see the structure of the theory from the framework of semiclassical gravity. The functional approach uses the Feynman-Vernon influence functional and the Schwinger-Keldysh close-time-path effective action methods which are convenient for computations. It also brings out the open systems concepts and the statistical and stochastic contents of the theory such as dissipation, fluctuations, noise and decoherence. We then describe the application of stochastic gravity to the backreaction problems in cosmology and black hole physics. Intended as a first introduction to this subject, this article places more emphasis on pedagogy than completeness.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "gr-qc/9902064v1",
+   "date": "1999-02-22",
+   "title": "Stochastic Gravity",
+   "abs": "We give a summary of the status of current research in stochastic semiclassical gravity and suggest directions for further investigations. This theory generalizes the semiclassical Einstein equation to an Einstein-Langevin equation with a stochastic source term arising from the fluctuations of the energy-momentum tensor of quantum fields. We mention recent efforts in applying this theory to the study of black hole fluctuations and backreaction problems, linear response of hot flat space, and structure formation in inflationary cosmology. To explore the physical meaning and implications of this stochastic regime in relation to both classical and quantum gravity, we find it useful to take the view that semiclassical gravity is mesoscopic physics and that general relativity is the hydrodynamic limit of certain spacetime quantum substructures. Three basic issues - stochasticity, collectivity, correlations- and three processes - dissipation, fluctuations, decoherence- underscore the transformation from quantum micro structure and interaction to the emergence of classical macro structure and dynamics. We discuss ways to probe into the high energy activity from below and make two suggestions: via effective field theory and the correlation hierarchy. We discuss how stochastic behavior at low energy in an effective theory and how correlation noise associated with coarse-grained higher correlation functions in an interacting quantum field could carry nontrivial information about the high energy sector. Finally we describe processes deemed important at the Planck scale, including tunneling and pair creation, wave scattering in random geometry, growth of fluctuations and forms, Planck scale resonance states, and spacetime foams.",
+   "cats": "gr-qc"
+  },
+  {
+   "id": "2109.03422v2",
+   "date": "2021-09-08",
+   "title": "Correspondences of matter fluctuations in semiclassical and classical gravity for cosmological spacetime-II",
+   "abs": "A correspondence between fluctuations of non-minimally coupled scalar fields and that of an effective fluid with heat flux and anisotropic stresses, is shown. Though the correspondence between respective stress tensors of scalar fields and fluids is known and widely used in literature, the fluctuations in the two cases still await a formal correspondence and are open to investigation in all details. Using results obtained in the newly established theory of semiclassical stochastic gravity which focuses on the fluctuations of the quantum stress tensor, we show new relations in this regard. This development is expected to give insight to the mesoscopic phenomena for gravitating systems, and enable backreaction studies of the fluctuations on the perturbations of astrophysical objects. Such a development is aimed to enhance the perturbative analysis for cosmological spacetimes and astrophysical objects specifically in the decoherence limit. A kinetic theory, which can be based on stochastic fluctuations vs particle picture in curved spacetime may find useful insights from such correspondences in future work.",
+   "cats": "gr-qc,astro-ph.HE"
+  },
+  {
+   "id": "2003.02221v4",
+   "date": "2020-03-03",
+   "title": "Estimation theory and gravity",
+   "abs": "It is shown that if the Euclidean path integral measure of a minimally coupled free quantum scalar field on a classical metric background is interpreted as probability of observing the field configuration given the background metric then the maximum likelihood estimate of the metric satisfies Euclidean Einstein field equations with the stress-energy tensor of the 'observed' field as the source. In the case of a slowly varying metric the maximum likelihood estimate is very close to its actual value. Then by virtue of the asymptotic normality of the maximum likelihood estimate the fluctuations of the metric are Gaussian and governed by the Fisher information bi-tensor. Cramer-Rao bound can be interpreted as uncertainty relations between metric and stress-energy tensor. A plausible prior distribution for the metric fluctuations in a Bayesian framework is introduced. Using this distribution, we calculate the decoherence functional acting on the field by integrating out the metric fluctuations around flat space. Our approach can be interpreted as a formulation of Euclidean version of stochastic gravity in the language of estimation theory.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "gr-qc/0204069v1",
+   "date": "2002-04-22",
+   "title": "A Kinetic Theory Approach to Quantum Gravity",
+   "abs": "We describe a kinetic theory approach to quantum gravity -- by which we mean a theory of the microscopic structure of spacetime, not a theory obtained by quantizing general relativity. A figurative conception of this program is like building a ladder with two knotted poles: quantum matter field on the right and spacetime on the left. Each rung connecting the corresponding knots represent a distinct level of structure. The lowest rung is hydrodynamics and general relativity; the next rung is semiclassical gravity, with the expectation value of quantum fields acting as source in the semiclassical Einstein equation. We recall how ideas from the statistical mechanics of interacting quantum fields helped us identify the existence of noise in the matter field and its effect on metric fluctuations, leading to the establishment of the third rung: stochastic gravity, described by the Einstein-Langevin equation. Our pathway from stochastic to quantum gravity is via the correlation hierarchy of noise and induced metric fluctuations. Three essential tasks beckon: 1) Deduce the correlations of metric fluctuations from correlation noise in the matter field; 2) Reconstituting quantum coherence -- this is the reverse of decoherence -- from these correlation functions 3) Use the Boltzmann-Langevin equations to identify distinct collective variables depicting recognizable metastable structures in the kinetic and hydrodynamic regimes of quantum matter fields and how they demand of their corresponding spacetime counterparts. This will give us a hierarchy of generalized stochastic equations -- call them the Boltzmann-Einstein hierarchy of quantum gravity -- for each level of spacetime structure, from the macroscopic (general relativity) through the mesoscopic (stochastic gravity) to the microscopic (quantum gravity).",
+   "cats": "gr-qc"
+  }
+ ],
+ "muon_g2_anomaly": [
+  {
+   "id": "2311.12730v1",
+   "date": "2023-11-21",
+   "title": "Measurement of the muon magnetic anomaly $a_μ$ in the Muon $g-2$ experiment at Fermilab",
+   "abs": "The Fermilab Muon $g-2$ experiment measures the muon anomalous magnetic moment with high precision. Together with recent improvements on the theory front, the first results of the experiment confirm the long-standing discrepancy between the experimental measurements and the Standard Model predictions. The observed value of $a_μ({\\rm FNAL}) = 116\\,592\\,040(54) \\times 10^{-11} ~ (\\text{0.46\\,ppm})$, combined with the previous experimental measurement, results in a discrepancy of $ (251 \\pm 59)\\times 10^{-11}$ with the theoretical prediction, corresponding to $4.2 ~σ$. This note presents the first results, the current status and the future prospects of the Muon g-2 experiment at Fermilab.",
+   "cats": "hep-ex,physics.ins-det"
+  },
+  {
+   "id": "2112.13126v2",
+   "date": "2021-12-24",
+   "title": "Muon g-2 in a Type-X 2HDM assisted by inert scalars: probing at the LHC",
+   "abs": "A scenario augmenting the well known Type-X Two-Higgs doublet model (2HDM) with an additional inert doublet is proposed. The Type-X 2HDM is known to offer a solution to the muon $g-2$ anomaly for a light pseudoscalar. We show that the proposed framework can accomodate a heavier pseudoscalar on account of two-loop Barr-Zee (BZ) contributions to muon $g-2$ stemming from the inert doublet. We subsequently explore an interesting $τ^+τ^- + $ missing transverse energy signal that can be used to probe the present scenario at the 14 TeV LHC.",
+   "cats": "hep-ph"
+  },
+  {
+   "id": "2107.14114v3",
+   "date": "2021-07-29",
+   "title": "Charged lepton flavor violation in light of Muon $g-2$",
+   "abs": "The recent confirmation of the muon $g-2$ anomaly by the Fermilab g-2 experiment may harbinger a new era in $μ$ and $τ$ physics. In the context of general two Higgs doublet model, the discrepancy can be explained via one-loop exchange of sub-TeV exotic scalar and pseudoscalars, namely $H$ and $A$, that have flavor changing neutral couplings $ρ_{τμ}$ and $ρ_{μτ}$ at $\\sim 20$ times the usual tau Yukawa coupling, $λ_τ$. Taking $ρ_{\\ell\\ell^\\prime}\\sim λ_{ \\rm min(\\ell, \\ell^\\prime)}$, we show that the above solution to muon $g-2$ then predicts enhanced rates of various charged lepton flavor violating processes, which should be accessible at upcoming experiments. We cover muon related processes such as $μ\\to e γ$, $μ\\to eee$ and $μN \\to e N$, and $τ$ decays $τ\\to μγ$ and $τ\\to μμμ$. A similar one-loop diagram with $ρ_{eτ}= ρ_{τe} = {\\cal O}(λ_e)$ induces $μ\\to eγ$, bringing the rate right into the sensitivity of the MEG~II experiment. The $μeγ$ dipole can be probed further by $μ\\to 3e$ and $μN \\to e N$. With its promised sensitivity range and ability to use different nuclei, the $μN \\to eN$ conversion experiments can not only make discovery, but access the extra diagonal quark Yukawa couplings $ρ_{qq}$. For the $τ$ lepton, we find that $τ\\to μγ$ would probe $ρ_{ττ}$ down to $λ_τ$ or lower, while $τ\\to 3μ$ would probe $ρ_{μμ}$ to ${\\cal O}(λ_μ)$.",
+   "cats": "hep-ph"
+  },
+  {
+   "id": "1505.05153v3",
+   "date": "2015-05-19",
+   "title": "Muon g-2 in Anomaly Mediated SUSY Breaking",
+   "abs": "Motivated by two experimental facts, the muon g-2 anomaly and the observed Higgs boson mass around 125 GeV, we propose a simple model of anomaly mediation, which can be seen as a generalization of mixed modulus-anomaly mediation. In our model, the discrepancy of the muon g-2 and the Higgs boson mass around 125 GeV are easily accommodated. The required mass splitting between the strongly and weakly interacting SUSY particles are naturally achieved by the contribution from anomaly mediation. This model is easily consistent with SU(5) or SO(10) grand unified theory.",
+   "cats": "hep-ph"
+  },
+  {
+   "id": "2104.03239v2",
+   "date": "2021-04-07",
+   "title": "Heavy Bino and Slepton for Muon g-2 Anomaly",
+   "abs": "In light of very recent E989 experimental result, we investigate the possibility that heavy sparticles explain the muon g-2 anomaly. We focus on the bino-smuon loop in an effective SUSY scenario, where a light gravitino plays the role of dark matter and other sparticles are heavy. Due to the enhancement of left-right mixing of smuons by heavy higgsinos, the contribution of bino-smuon loop can sizably increase the prediction of muon g-2 to the experimental value. Under collider and vacuum stability constraints, we find that TeV scale bino and smuon can still account for the new muon g-2 anomaly. The implications for LHC phenomenology are also discussed.",
+   "cats": "hep-ph"
+  },
+  {
+   "id": "1408.4256v3",
+   "date": "2014-08-19",
+   "title": "Muon g-2 Anomaly and Dark Leptonic Gauge Boson",
+   "abs": "One of the major motivations to search for a dark gauge boson of MeV-GeV scale is the long-standing muon g-2 anomaly. Because of active searches such as fixed target experiments and rare meson decays, the muon g-2 favored parameter region has been rapidly reduced. With the most recent data, it is practically excluded now in the popular dark photon model. We overview the issue and investigate a potentially alternative model based on the gauged lepton number or U(1)_L. The muon g-2 favored parameter region of the U(1)_L survives all the constraints that were critical in the dark photon case, yet it is disfavored by the new constraints from the large flux neutrino experiments.",
+   "cats": "hep-ph,hep-ex"
+  },
+  {
+   "id": "2306.02542v1",
+   "date": "2023-06-05",
+   "title": "The influence of supersymmetric quirk particles on the W mass increment and the muon g-2 anomaly",
+   "abs": "In quirk assisted Standard Model, the couplings between the exotic particles \"quirks\" and the gauge bosons may contribute to the W mass and muon g-2 anomaly reported by FermiLab. We calculate the contributions from supersymmetric quirk particles as an example. Imposing the theoretical constraints, we found that the CDF II W-boson mass increment constrains strictly the mixing and coupling parameters and the quirk mass m_F, while muon g-2 anomaly cannot be explained by the exotic particles with their large masses.",
+   "cats": "hep-ph"
+  },
+  {
+   "id": "1808.02424v3",
+   "date": "2018-08-07",
+   "title": "Muon $g-2$ in a $U(1)$-symmetric Two-Higgs-Doublet Model",
+   "abs": "We show in this paper that, in a $U(1)$-symmetric two-Higgs-doublet model (2HDM), the two additional neutral Higgs bosons would become nearly degenerate in the large $\\tanβ$ regime, under the combined constraints from both theoretical arguments and experimental measurements. As a consequence, the excess observed in the anomalous magnetic moment of the muon could not be addressed in the considered framework, following the usual argument where these two neutral scalars are required to manifest a large mass hierarchy. On the other hand, we find that, with an $\\mathcal{O}(1)$ top-Yukawa coupling and a relatively light charged Higgs boson, large contributions from the two-loop Barr-Zee type diagrams can account for the muon $g-2$ anomaly at the 1$σ$ level, in spite of a large cancellation between the scalar and pseudoscalar contributions. Furthermore, the same scenario can survive the tight constraints from the $B$-physics observables.",
+   "cats": "hep-ph,hep-ex"
+  }
+ ],
+ "quantum_ref_frame": [
+  {
+   "id": "2504.00569v3",
+   "date": "2025-04-01",
+   "title": "Quantum Galilei group as quantum reference frame transformations",
+   "abs": "Quantum groups have been widely explored as a tool to encode possible nontrivial generalisations of reference frame transformations, relevant in quantum gravity. In quantum information, it was found that the reference frames can be associated to quantum particles, leading to quantum reference frames transformations. The connection between these two frameworks is still unexplored, but if clarified it will lead to a more profound understanding of symmetries in quantum mechanics and quantum gravity. Here, we establish a correspondence between quantum reference frame transformations and transformations generated by a quantum deformation of the Galilei group with commutative time, taken at first order in the quantum deformation parameter. This is found once the quantum group noncommutative transformation parameters are represented on the phase space of a quantum particle, and upon setting the quantum deformation parameter to be proportional to the inverse of the mass of the particle serving as the quantum reference frame. These results allow us to show that quantum reference frame transformations are physically relevant when the state of the quantum reference frame is in a quantum superposition of semiclassical states. We conjecture that the all-order quantum Galilei group describes quantum reference frame transformations between more general quantum states of the quantum reference frame.",
+   "cats": "quant-ph,gr-qc,hep-th,math-ph"
+  },
+  {
+   "id": "2512.19790v2",
+   "date": "2025-12-22",
+   "title": "Subsystem entanglement and separability in quantum reference frames",
+   "abs": "We find a necessary condition for subsystems to become entangled after a quantum reference frame transformation. We then distinguish between subsystems that admit separable descriptions relative to a quantum reference frame, and those that do not. On the one hand, we show that separable descriptions maximize the entanglement internal to the subsystem, and relate our results with the conservation of entanglement and coherence under quantum reference frame transformations. On the other hand, systems that do not admit a separable description relative to any subsystem display a form of entanglement that is genuine to the quantum reference frame formalism.",
+   "cats": "quant-ph,hep-th,physics.hist-ph"
+  },
+  {
+   "id": "2610.17225v1",
+   "date": "2026-10-12",
+   "title": "Quantum Reference Frames in terms of Tetrads",
+   "abs": "We adapt to the context of quantum theory the treatment, familiar in relativity theory, of a reference frame as a tetrad. Since a tetrad is a set of four orthonormal vectors at a spacetime point, it encodes a timelike direction, three orthogonal spatial directions, and units; and so it gives a configuration in spacetime (a spatial orientation and state of motion) of an idealized infinitesimal apparatus (``rulers and a clock\"). So a natural ``first guess\" is that the state of a quantum reference frame should be an assignment of complex amplitudes to a set of tetrads. We develop this idea, in terms of bundles over spacetime of bases of the tangent spaces. This paper is a companion to two other papers. It emphasises the main conceptual aspects of our proposal, while the other two papers give physical details. It also explains the main contrast between those two papers. Namely: (i) the first considers a single spacetime geometry, so that a quantum reference frame, on our proposal, gives a superposition of perspectives on that geometry; while (ii) the second considers the spacetime manifold with no geometry given a priori, which will imply that a quantum reference frame, on our proposal, can describe a superposition of perspectives on a superposition of geometries---not ``just\" a superposition of perspectives on a single geometry. The main mathematical idea for representing this contrast will be choosing between (i) the orthonormal frame bundle, for a given spacetime geometry; (ii) the frame bundle in the usual sense of containing all bases of all spacetime points' tangent spaces.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "2103.05022v5",
+   "date": "2021-03-08",
+   "title": "Transformation of Spin in Quantum Reference Frames",
+   "abs": "In physical experiments, reference frames are standardly modelled through a specific choice of coordinates used to describe the physical systems, but they themselves are not considered as such. However, any reference frame is a physical system that ultimately behaves according to quantum mechanics. We develop a framework for rotational (i.e. spin) quantum reference frames, with respect to which quantum systems with spin degrees of freedom are described. We give an explicit model for such frames as systems composed of three spin coherent states of angular momentum $j$ and introduce the transformations between them by upgrading the Euler angles occurring in classical $\\textrm{SO}(3)$ spin transformations to quantum mechanical operators acting on the states of the reference frames. To ensure that an arbitrary rotation can be applied on the spin we take the limit of infinitely large $j$, in which case the angle operator possesses a continuous spectrum. We prove that rotationally invariant Hamiltonians (such as that of the Heisenberg model) are invariant under a larger group of quantum reference frame transformations. Our result is the first development of the quantum reference frame formalism for a non-Abelian group.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "2110.13199v2",
+   "date": "2021-10-25",
+   "title": "Relative subsystems and quantum reference frame transformations",
+   "abs": "Recently there has been much effort in developing a quantum generalisation of reference frame transformations. Despite important progress, a complete understanding of their principles is still lacking. In particular, we argue that previous proposals could yield reversible transformations between arbitrary quantum reference frames only when applied to the whole universe. In contrast, here we derive quantum reference frame transformations from first principles, using only standard quantum theory. Our framework, naturally based on incoherent rather than coherent group averaging, yields reversible transformations that only depend on the reference frames and system of interest. We find more general transformations than those studied so far, which are valid only in a restricted subspace. Importantly, our framework contains additional degrees of freedom in the form of an \"extra particle,\" which carries information about the quantum features of reference frame states. Our formalism is valid for a broad range of symmetry groups. We study the centrally extended Galilei group specifically, highlighting key differences from previous proposals.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "2506.11787v2",
+   "date": "2025-06-13",
+   "title": "Superluminal Quantum Reference Frames",
+   "abs": "While particles cannot travel faster than the speed of light, nor can information, this assumption has over the years been frequently questioned. Most recently, it has been argued [New J. Phys. 22, 033038 (2020)] that in a world with superluminal observers local determinism is impossible, linking the two pillars of physics-quantum theory and relativity-suggesting that the latter serves as the foundation for the former. Motivated by this approach, in this work, we extend the framework of quantum reference frames to incorporate superluminal Lorentz transformations. We apply this conceptual result to examine an apparent paradox where particles acquire negative energies after undergoing a superluminal Lorentz boost and propose a resolution within our framework. We also discuss Bell experiments under superluminal quantum reference frame transformations, showing that involved probabilities remain conserved.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "2303.14002v4",
+   "date": "2023-03-24",
+   "title": "Operational Quantum Reference Frame Transformations",
+   "abs": "Quantum reference frames are needed in quantum theory for much the same reasons that reference frames are in classical theories: to manifest invariance in line with fundamental relativity principles and to provide a basis for the definition of observable quantities. Though around since the 1960s, and used in a wide range of applications, only recently has the means for transforming descriptions between different quantum reference frames been tackled in detail. In this work, we provide a general, operationally motivated framework for quantum reference frames and their transformations, holding for locally compact groups. The work is built around the notion of operational equivalence, in which quantum states that cannot be physically distinguished are identified. For example, we describe the collection of relative observables as a subspace of the algebra of invariants on the composite of system and frame, and from here the set of relative states is constructed through the identification of states which cannot be distinguished by relative observables. Through the notion of framed observables -- the formation of joint observables of system and frame -- of which the relative observables can be understood as examples, quantum reference frame transformations are then maps between equivalence classes of relative states which respect the framing. We give an explicit realisation in the setting that the initial frame admits a highly localized state with respect to the frame observable. The transformations are invertible exactly when the final frame also has such a localizability property. The procedure we present is in operational agreement with other recent inequivalent constructions on the domain of common applicability, but extends them in a number of ways, and weakens claims of entanglement generation through frame changes.",
+   "cats": "quant-ph,math-ph"
+  },
+  {
+   "id": "1007.2292v2",
+   "date": "2010-07-14",
+   "title": "Physics within a quantum reference frame",
+   "abs": "We investigate the physics of quantum reference frames. Specifically, we study several simple scenarios involving a small number of quantum particles, whereby we promote one of these particles to the role of a quantum observer and ask what is the description of the rest of the system, as seen by this observer? We highlight the interesting aspects of such questions by presenting a number of apparent paradoxes. By unravelling these paradoxes we get a better understanding of the physics of quantum reference frames.",
+   "cats": "quant-ph"
+  }
+ ]
+}

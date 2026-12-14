@@ -1,0 +1,30 @@
+{
+ "A": {
+  "gate": "A",
+  "target": "a0 de MOND simples em SPARC",
+  "lit": 1.2e-10,
+  "measured": 8.340884765952237e-11,
+  "ratio": 0.6950737304960197,
+  "passed": true,
+  "note": "reproduz a escala de a0"
+ },
+ "B": {
+  "gate": "B",
+  "target": "piso rigido em 1.8e-11",
+  "points_below": 382,
+  "points_above_3sigma": 124,
+  "passed": true,
+  "note": "tem poder: refuta com margem"
+ },
+ "C": {
+  "gate": "C",
+  "target": "estrutura RAR sobrevive ao embaralhamento",
+  "a0_real": 9.189484281420112e-11,
+  "chi2_real": 712.1411655354794,
+  "a0_shuffled": 1.9836651086047416e-10,
+  "chi2_shuffled": 9840.171260200528,
+  "ratio": 13.817725665109418,
+  "passed": 1.0,
+  "note": "controle negativo funciona: embaralhar destroi o ajuste"
+ }
+}

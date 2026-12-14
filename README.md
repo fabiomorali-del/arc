@@ -1,0 +1,64 @@
+# 00 — arc: análise de teorias
+
+Projeto de 2026-12-14. Objetivo: pegar teorias heterodoxas publicadas no arXiv,
+passá-las por testes que o próprio autor não fez (ou fez favoravelmente), e
+separar o que sobrevive do que morre — com números, não com opinião.
+
+## Regra do laboratório
+
+Nenhuma afirmação do tipo "esta teoria é promissora" sem um dos três:
+
+1. um número rodado neste host, sobre dado público com hash registrado;
+2. uma refutação precisa com o número de sigma e o teste que a produz;
+3. declaração explícita de que é leitura de abstract, sem execução.
+
+Validado = rodou, com log. Não validado = registro de leitura, marcado.
+
+## Estado
+
+| # | Documento | O que contém |
+|---|---|---|
+| 01 | [01-teste-piso-aceleracao-SPARC](01-teste-piso-aceleracao-SPARC.md) | **RESULTADO.** QMI de Gillot (2507.11524) refutada como descrição da RAR: piso rígido em 1,8e-11 excluído por 124 pontos a >3σ (pior 38σ); ajuste QMI perde para MOND por Δχ²=12 088 |
+| 02 | arxiv_scan.json / arxiv_scan2.json | 37 queries, 289 papers únicos coletados em 2026-12-14 |
+
+## Tripé de validação (`scripts/tripe.py`)
+
+Todo instrumento passa por três portões antes de medir qualquer coisa:
+
+| portão | pergunta | como falha |
+|---|---|---|
+| A — reprodução | o instrumento recupera um número que a literatura já mediu? | se não reproduz, o estimador está errado e nada abaixo vale |
+| B — poder | o instrumento derruba o que deveria morrer? | se não derruba um caso sabidamente falso, ele não distingue nada |
+| C — controle negativo | com a estrutura destruída, sobra sinal? | se "acha" estrutura onde não há, o achado é do estimador |
+
+Estado em 2026-12-14, com SPARC:
+
+- A: **PASS** — a0 de MOND recuperado em 8,34e-11 contra 1,20e-10 da literatura (razão 0,70)
+- B: **PASS** — 124 pontos excluem o piso rígido a >3σ
+- C: **PASS** — trocar g_obs entre pontos aleatoriamente piora o χ² 13,8×,
+  e o a0 "ajustado" ao ruído sai 1,98e-10, longe do real
+
+O portão C é o que dá sentido ao A: sem ele, "reproduziu a0" pode ser
+propriedade de qualquer conjunto de pontos com a dispersão certa.
+
+## Método
+
+Fases 0–8 (auditoria → formalização → gargalos → exploração divergente →
+filtro de novidade → estresse → síntese → falsificabilidade → fronteira).
+Classificação epistêmica em toda afirmação: [FATO] / [HEURÍSTICA] /
+[HIPÓTESE] / [ESPECULAÇÃO].
+
+## Como reproduzir
+
+```bash
+# dado (269 KB)
+curl -sL -o data/SPARC_Lelli2016c.mrt https://astroweb.case.edu/SPARC/MassModels_Lelli2016c.mrt
+sha256sum data/SPARC_Lelli2016c.mrt   # 9108994b12cc401b94a1768beca61c53ec354779385c9c9cc571049f3043244c
+
+# tripé (11 s)
+python scripts/tripe.py
+# experimento 01
+python scripts/sparc_rar_test.py data/SPARC_Lelli2016c.mrt
+```
+
+Dependências: numpy. Nada de GPU para esta linha.
