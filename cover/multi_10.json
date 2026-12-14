@@ -1,0 +1,50 @@
+{
+ "n": 10,
+ "lb": 107,
+ "ub": 120,
+ "seed_used": false,
+ "results": [
+  {
+   "restart": 0,
+   "size": null,
+   "cover_ok": false,
+   "seconds": 3.9,
+   "code": null
+  },
+  {
+   "restart": 1,
+   "size": null,
+   "cover_ok": false,
+   "seconds": 3.7,
+   "code": null
+  },
+  {
+   "restart": 2,
+   "size": null,
+   "cover_ok": false,
+   "seconds": 3.7,
+   "code": null
+  },
+  {
+   "restart": 3,
+   "size": null,
+   "cover_ok": false,
+   "seconds": 3.6,
+   "code": null
+  },
+  {
+   "restart": 4,
+   "size": null,
+   "cover_ok": false,
+   "seconds": 3.4,
+   "code": null
+  },
+  {
+   "restart": 5,
+   "size": null,
+   "cover_ok": false,
+   "seconds": 3.7,
+   "code": null
+  }
+ ]
+}
