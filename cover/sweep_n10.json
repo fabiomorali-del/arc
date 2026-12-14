@@ -1,0 +1,50 @@
+[
+ {
+  "n": 10,
+  "d": 1,
+  "target_c": 60,
+  "hit": false,
+  "size": null,
+  "time": 9.0
+ },
+ {
+  "n": 10,
+  "d": 1,
+  "target_c": 60,
+  "hit": false,
+  "size": null,
+  "time": 8.6
+ },
+ {
+  "n": 10,
+  "d": 2,
+  "target_c": 30,
+  "hit": false,
+  "size": null,
+  "time": 1.5
+ },
+ {
+  "n": 10,
+  "d": 2,
+  "target_c": 30,
+  "hit": false,
+  "size": null,
+  "time": 1.5
+ },
+ {
+  "n": 10,
+  "d": 3,
+  "target_c": 15,
+  "hit": false,
+  "size": null,
+  "time": 0.5
+ },
+ {
+  "n": 10,
+  "d": 3,
+  "target_c": 15,
+  "hit": false,
+  "size": null,
+  "time": 0.5
+ }
+]

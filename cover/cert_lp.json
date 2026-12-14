@@ -1,0 +1,92 @@
+[
+ {
+  "n": 8,
+  "y_den": 9,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "256/9",
+  "obj_float": 28.444444444444443,
+  "lb": 29,
+  "size": 256
+ },
+ {
+  "n": 9,
+  "y_den": 10,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "256/5",
+  "obj_float": 51.2,
+  "lb": 52,
+  "size": 512
+ },
+ {
+  "n": 10,
+  "y_den": 11,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "1024/11",
+  "obj_float": 93.0909090909091,
+  "lb": 94,
+  "size": 1024
+ },
+ {
+  "n": 11,
+  "y_den": 12,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "512/3",
+  "obj_float": 170.66666666666666,
+  "lb": 171,
+  "size": 2048
+ },
+ {
+  "n": 12,
+  "y_den": 13,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "4096/13",
+  "obj_float": 315.0769230769231,
+  "lb": 316,
+  "size": 4096
+ },
+ {
+  "n": 13,
+  "y_den": 14,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "4096/7",
+  "obj_float": 585.1428571428571,
+  "lb": 586,
+  "size": 8192
+ },
+ {
+  "n": 14,
+  "y_den": 15,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "16384/15",
+  "obj_float": 1092.2666666666667,
+  "lb": 1093,
+  "size": 16384
+ },
+ {
+  "n": 15,
+  "y_den": 16,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "2048",
+  "obj_float": 2048.0,
+  "lb": 2048,
+  "size": 32768
+ },
+ {
+  "n": 16,
+  "y_den": 17,
+  "feasible": true,
+  "min_ball_sum": "1",
+  "obj": "65536/17",
+  "obj_float": 3855.0588235294117,
+  "lb": 3856,
+  "size": 65536
+ }
+]
