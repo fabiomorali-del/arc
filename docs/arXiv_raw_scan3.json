@@ -1,0 +1,149 @@
+{
+ "woodward_mach": [
+  {
+   "id": "1301.6178v1",
+   "date": "2013-01-25",
+   "title": "Experimental Null test of a Mach Effect Thruster",
+   "abs": "The Mach Effect Thruster (MET) is a device which utilizes fluctuations in the rest masses of accelerating objects (capacitor stacks, in which internal energy changes take place) to produce a steady linear thrust. The theory has been given in detail elsewhere [1, 2] and references therein, so here we discuss only an experiment. We show how to obtain thrust using a heavy reaction mass at one end of our capacitor stack and a lighter end cap on the other. Then we show how this thrust can be eliminated by having two heavy masses at either end of the stack with a central mounting bracket. We show the same capacitor stack being used as a thruster and then eliminate the thrust by arranging equal brass masses on either end, so that essentially the capacitor stack is trying to push in both directions at once. This arrangement in theory would only allow for a small oscillation but no net thrust. We find the thrust does indeed disappear in the experiment, as predicted. The device (in thruster mode) could in principle be used for propulsion [1, 2]. Experimental apparatus based on a very sensitive thrust balance is briefly described. The experimental protocol employed to search for expected Mach effects is laid out, and the results of this experimental investigation are described.",
+   "cats": "physics.ins-det,physics.space-ph"
+  },
+  {
+   "id": "astro-ph/9606117v2",
+   "date": "1996-06-19",
+   "title": "Quantum Mach effect by Sagnac Phase Shift on Cooper pairs in rf-SQUID",
+   "abs": "The inertial drag on Cooper pairs in a rotating rf-SQUID ring leads to an asymmetry in the Hamiltonian potential able to force the average magnetic field versus in the ring along the angular velocity one. This effect is a Sagnac signature of Cooper pairs at a quantum level and it may probe the fundamental quantum Mach principle within detectability levels.",
+   "cats": "astro-ph,cs.ET"
+  },
+  {
+   "id": "2110.09812v1",
+   "date": "2021-10-19",
+   "title": "Graphene's non-equilibrium fermions reveal Doppler-shifted magnetophonon resonances accompanied by Mach supersonic and Landau velocity effects",
+   "abs": "Oscillatory magnetoresistance measurements on graphene have revealed a wealth of novel physics. These phenomena are typically studied at low currents. At high currents, electrons are driven far from equilibrium with the atomic lattice vibrations so that their kinetic energy can exceed the thermal energy of the phonons. Here, we report three non-equilibrium phenomena in monolayer graphene at high currents: (i) a \"Doppler-like\" shift and splitting of the frequencies of the transverse acoustic (TA) phonons emitted when the electrons undergo inter-Landau level (LL) transitions; (ii) an intra-LL Mach effect with the emission of TA phonons when the electrons approach supersonic speed, and (iii) the onset of elastic inter-LL transitions at a critical carrier drift velocity, analogous to the superfluid Landau velocity. All three quantum phenomena can be unified in a single resonance equation. They offer avenues for research on out-of-equilibrium phenomena in other two-dimensional fermion systems.",
+   "cats": "cond-mat.mes-hall"
+  },
+  {
+   "id": "2505.07827v1",
+   "date": "2025-04-29",
+   "title": "MACH: Multi-Agent Coordination for RSU-centric Handovers",
+   "abs": "This paper introduces MACH, a novel approach for optimizing task handover in vehicular computing scenarios. To ensure fast and latency-aware placement of tasks, the decision-making -- where and when should tasks be offloaded -- is carried out decentralized at the Road Side Units (RSUs) who also execute the tasks. By shifting control to the network edge, MACH moves away from the traditional centralized or vehicle-based handover method. Still, it focuses on contextual factors, such as the current RSU load and vehicle trajectories. Thus, MACH improves the overall Quality of Service (QoS) while fairly balancing computational loads between RSUs. To evaluate the effectiveness of our approach, we develop a robust simulation environment composed of real-world traffic data, dynamic network conditions, and different infrastructure capacities. For scenarios that demand low latency and high reliability, our experimental results demonstrate how MACH significantly improves the adaptability and efficiency of vehicular computations. By decentralizing control to the network edge, MACH effectively reduces communication overhead and optimizes resource utilization, offering a robust framework for task handover management.",
+   "cats": "cs.NI,cs.MA"
+  }
+ ],
+ "mach_thruster": [],
+ "grav_decoherence": [
+  {
+   "id": "2011.08270v2",
+   "date": "2020-11-16",
+   "title": "Gravitational decoherence of photons",
+   "abs": "Models of gravitational decoherence are not commonly applied to ultra-relativistic systems, including photons. As a result, few quantum optical tests of gravitational decoherence have been developed. In this paper, we generalize the gravitational decoherence model of Anastopoulos and Hu (arXiv:1305.5231) to photons. In this model, decoherence originates from a bath of stochastic gravitational perturbations, possibly of fundamental origin. We derive a master equation for general states of the electromagnetic (EM) field; the only free parameter is a noise temperature $Θ$ of the gravitational fluctuations. We find that interference experiments with long baselines, accessible in near-future experiments, can, in principle, lead to strong constraints in $Θ$.",
+   "cats": "gr-qc,quant-ph"
+  },
+  {
+   "id": "1706.05677v2",
+   "date": "2017-06-18",
+   "title": "Gravitational Decoherence",
+   "abs": "We discuss effects of loss of coherence in low energy quantum systems caused by or related to gravitation, referred to as gravitational decoherence. These effects, resulting from random metric fluctuations, for instance, promise to be accessible by relatively inexpensive table-top experiments, way before the scales where true quantum gravity effects become important. Therefore, they can provide a first experimental view on gravity in the quantum regime. We will survey models of decoherence induced both by classical and quantum gravitational fluctuations; it will be manifest that a clear understanding of gravitational decoherence is still lacking. Next we will review models where quantum theory is modified, under the assumption that gravity causes the collapse of the wave functions, when systems are large enough. These models challenge the quantum-gravity interplay, and can be tested experimentally. In the last part we have a look at the state of the art of experimental research. We will review efforts aiming at more and more accurate measurements of gravity (G and g) and ideas for measuring conventional and unconventional gravity effects on nonrelativistic quantum systems.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "1401.0946v1",
+   "date": "2014-01-05",
+   "title": "A classical channel model for gravitational decoherence",
+   "abs": "We show that, by treating the gravitational interaction between two mechanical resonators as a classical measurement channel, a gravitational decoherence model results that is equivalent to a model first proposed by Diosi. The resulting decoherence model implies that the classically mediated gravitational interaction between two gravitationally coupled resonators cannot create entanglement. The gravitational decoherence rate ( and the complementary heating rate) is of the order of the gravitationally induced normal mode splitting of the two resonators.",
+   "cats": "quant-ph,gr-qc"
+  },
+  {
+   "id": "1506.04414v2",
+   "date": "2015-06-14",
+   "title": "Gravitational Decoherence for Mesoscopic Systems",
+   "abs": "We extend the recent gravitational decoherence analysis of Pikovski et al. to an individual mesoscopic system with internal state characterized by a coherent superposition of energy eigenstates. We express the Pikovski et al. effect directly in terms of the energy variance, and show that the interferometric visibility is bounded from below. Hence unlike collisional decoherence, the visibility does not approach zero at large times, although for a large system it can become very small.",
+   "cats": "quant-ph,cond-mat.mes-hall,math-ph"
+  },
+  {
+   "id": "2111.05441v1",
+   "date": "2021-11-09",
+   "title": "Gravitational Decoherence in Deep Space Experiments",
+   "abs": "Among the many worthwhile quantum experiments taking advantage of long baselines in space, this white paper points to the far-reaching significance of gravitational decoherence experiments. These experiments can provide clues as to whether gravity is of a fundamental or an effective nature. They can also discriminate between the predictions of quantum field theory in curved spacetime, our default theory for quantum phenomena in background gravitational fields, and other popular alternative quantum theories.",
+   "cats": "gr-qc,hep-th,quant-ph"
+  },
+  {
+   "id": "1305.5231v3",
+   "date": "2013-05-22",
+   "title": "A Master Equation for Gravitational Decoherence: Probing the Textures of Spacetime",
+   "abs": "We give a first principles derivation of a master equation for the evolution of a quantum matter field in a linearly perturbed Minkowski spacetime, based solely on quantum field theory and general relativity. We make no additional assumptions nor introduce extra ingredients, as is often done in alternative quantum theories. When the quantum matter field is projected to a one-particle state, the master equation for a non-relativistic quantum particle in a weak gravitational field predicts decoherence in the energy basis, in contrast to most existing theories of gravitational decoherence. We point out the gauge nature of time and space reparameterizations in matter-gravity couplings, and warn that `intrinsic' decoherence or alternative quantum theories invoking stochastic dynamics arising from temporal or spatial fluctuations violate this fundamental symmetry of classical general relativity. Interestingly we find that the decoherence rate depends on extra parameters other than the Planck scale, an important feature of gravitational decoherence. This is similar to the dependence of the decoherence rate of a quantum Brownian particle to the temperature and spectral density of the environment it interacts with. The corresponding features when gravity acts as an environment in decohering quantum objects are what we call the `textures' of spacetime. We point out the marked difference between the case when gravity is represented as a background spacetime versus the case when gravity acts like a thermodynamic bath to quantum particles. This points to the possibility of using gravitational decoherence measurements to discern whether gravity is intrinsically elemental or emergent.",
+   "cats": "gr-qc,quant-ph"
+  },
+  {
+   "id": "1502.01386v1",
+   "date": "2015-02-04",
+   "title": "Environmental gravitational decoherence and a tensor noise model",
+   "abs": "We discuss decrease of coherence in a massive system due to the emission of gravitational waves. In particular we investigate environmental gravitational decoherence in the context of an interference experiment. The time-evolution of the reduced density matrix is solved analytically using the path-integral formalism. Furthermore, we study the impact of a tensor noise onto the coherence properties of massive systems. We discuss that a particular choice of tensor noise shows similarities to a mechanism proposed by Diosi and Penrose.",
+   "cats": "gr-qc,quant-ph"
+  },
+  {
+   "id": "1503.00577v1",
+   "date": "2015-03-02",
+   "title": "Understanding nature from experimental observations: a theory independent test for gravitational decoherence",
+   "abs": "Quantum mechanics and the theory of gravity are presently not compatible. A particular question is whether gravity causes decoherence - an unavoidable source of noise. Several models for gravitational decoherence have been proposed, not all of which can be described quantum mechanically. In parallel, several experiments have been proposed to test some of these models, where the data obtained by such experiments is analyzed assuming quantum mechanics. Since we may need to modify quantum mechanics to account for gravity, however, one may question the validity of using quantum mechanics as a calculational tool to draw conclusions from experiments concerning gravity. Here we propose an experiment to estimate gravitational decoherence whose conclusions hold even if quantum mechanics would need to be modified. We first establish a general information-theoretic notion of decoherence which reduces to the standard measure within quantum mechanics. Second, drawing on ideas from quantum information, we propose a very general experiment that allows us to obtain a quantitative estimate of decoherence of any physical process for any physical theory satisfying only very mild conditions.Finally, we propose a concrete experiment using optomechanics to estimate gravitational decoherence in any such theory, including quantum mechanics as a special case. Our work raises the interesting question whether other properties of nature could similarly be established from experimental observations alone - that is, without already having a rather well formed theory of nature like quantum mechanics to make sense of experimental data.",
+   "cats": "quant-ph,gr-qc"
+  }
+ ],
+ "levitated_decoh": [
+  {
+   "id": "1812.09875v1",
+   "date": "2018-12-24",
+   "title": "Cold Damping of an Optically Levitated Nanoparticle to micro-Kelvin Temperatures",
+   "abs": "We implement a cold damping scheme to cool one mode of the center-of-mass motion of an optically levitated nanoparticle in ultrahigh vacuum from room temperature to a record-low temperature of 100 micro-Kelvin. The measured temperature dependence on feedback gain and thermal decoherence rate is in excellent agreement with a parameter-free model. We determine the imprecision-backaction product for our system and provide a roadmap towards ground-state cooling of optically levitated nanoparticles.",
+   "cats": "physics.optics"
+  },
+  {
+   "id": "2409.08827v4",
+   "date": "2024-09-13",
+   "title": "Three-Dimensional and Selective Displacement Sensing of a Levitated Nanoparticle via Spatial Mode Decomposition",
+   "abs": "We propose and experimentally demonstrate a novel detection method that significantly improves the precision of real-time measurement of the three-dimensional displacement of a levitated dipolar scatterer. Our technique relies on spatial mode sorting of the light scattered by the levitated object, allowing us to selectively extract the position information of all translational degrees of freedom with minimal losses. To this end, we collect all the light back-scattered from a levitated nanoparticle using a parabolic mirror and couple it into a spatial mode sorter. We measure displacement sensitivities ($\\sqrt{S_{\\mathrm{imp}, x}}, \\sqrt{S_{\\mathrm{imp}, y}}, \\sqrt{S_{\\mathrm{imp}, z}}$) $=$ (1.7, 2.4, 1.0) $\\times$ $10^{-14}$ m/$\\sqrt{\\mathrm{Hz}}$ below the zero-point motion ($x_{\\mathrm{zpm}}, y_{\\mathrm{zpm}}, z_{\\mathrm{zpm}}$) $=$ (2.2, 2.4, 1.6) $\\times$ $10^{-12}$ m of the levitated particle considered here. In the regime where environmental decoherence is not limited by gas collision we estimate that our method can reach measurement efficiencies of $(η_{^{\\mathrm{tot}}}^{_{x}}, η_{^{\\mathrm{tot}}}^{_{y}}, η_{^{\\mathrm{tot}}}^{_{z}}) = (0.13, 0.18, 0.33) > 1/9$, which would enable the 3D motional quantum ground state of a levitated optomechanical system.",
+   "cats": "physics.optics,quant-ph"
+  },
+  {
+   "id": "2611.27634v1",
+   "date": "2026-11-20",
+   "title": "Quantum control of an electrically levitated nanoparticle with a trapped ion",
+   "abs": "Quantum control of levitated nanoparticles offers a route towards macroscopic quantum states. Here we propose a novel way to achieve it for a nanoparticle levitated electrically in a linear Paul trap together with a single ion, a system recently realized experimentally. By suitably engineering the trap's AC potential, one can parametrically modulate the ion-nanoparticle distance and thus the Coulomb coupling to enable a resonant interaction. For realistic parameters, we calculate that this enables sympathetic cooling of the nanoparticle to its motional ground state by a single, continuously laser-cooled ion. Additional AC drives enable the preparation of squeezed nanoparticle states and of ion-nanoparticle entanglement. Moreover, non-Gaussian states such as Fock and cat states, prepared in the ion with standard trapped-ion techniques, can be transferred to the nanoparticle with high fidelities. We provide complete protocols for each of these states, including all known decoherence sources. Our results establish electrically trapped ion-nanoparticle systems as a platform for quantum control of levitated matter.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2606.03676v1",
+   "date": "2026-06-02",
+   "title": "Macroscopic Spin GHZ States with a Levitated Ferromagnet",
+   "abs": "The generation of macroscopic quantum states can drive both fundamental physics and quantum technologies. This work proposes a top-down approach to the generation of macroscopic spin GHZ states using a levitated ferromagnet, where a strong locking between the collective spin and the lattice rotation enables mechanical control of the collective spin. We quantify the metrological advantage of the resulting macrospin superposition state by showing that Heisenberg scaling of the quantum Fisher information is achievable. Roles of symmetry and geometry are analyzed in terms of decoherence due to gas collisions, identifying accessible conditions for experimental realization. The usefulness of a macrospin superposition state of a levitated cylindrical ferromagnet in testing spin-dependent wavefunction collapse models is also discussed.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2601.22283v1",
+   "date": "2026-01-29",
+   "title": "Three-dimensional squeezing of optically levitated nanospheres",
+   "abs": "We propose a protocol to measure impulses beyond the standard quantum limit. The protocol reduces noise in all three spatial dimensions and consists of squeezing a mechanical system's state via a series of jumps in the frequency of the harmonic potential. We quantify how decoherence in a realistic system of an optically levitated, dielectric nanoparticle limits the ultimate sensitivity. We predict that $\\sim$10 dB of squeezing is achievable with current technology, enabling quantum-enhanced detection of weak impulses.",
+   "cats": "quant-ph,hep-ex,physics.ins-det"
+  },
+  {
+   "id": "1907.06046v1",
+   "date": "2019-07-13",
+   "title": "An ultra-narrow line width levitated nano-oscillator for testing dissipative wavefunction collapse",
+   "abs": "Levitated nano-oscillators are seen as promising platforms for testing fundamental physics and testing quantum mechanics in a new high mass regime. Levitation allows extreme isolation from the environment, reducing the decoherence processes that are crucial for these sensitive experiments. A fundamental property of any oscillator is its line width and mechanical quality factor, Q. Narrow line widths in the microHertz regime and mechanical Q's as high as $10^{12}$ have been predicted for levitated systems, but to date, the poor stability of these oscillators over long periods have prevented direct measurement in high vacuum. Here we report on the measurement of an ultra-narrow line width levitated nano-oscillator, whose line width of $81\\pm\\,23\\,μ$Hz is only limited by residual gas pressure at high vacuum. This narrow line width allows us to put new experimental bounds on dissipative models of wavefunction collapse including continuous spontaneous localisation and Diósi-Penrose and illustrates its utility for future precision experiments that aim to test the macroscopic limits of quantum mechanics.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "2408.06838v1",
+   "date": "2024-08-13",
+   "title": "Characterisation of a levitated sub-mg ferromagnetic cube in a planar alternating-current magnetic Paul trap",
+   "abs": "Microscopic levitated objects are a promising platform for inertial sensing, testing gravity at small scales, optomechanics in the quantum regime, and large-mass superpositions. However, existing levitation techniques harnessing optical and electrical fields suffer from noise induced by elevated internal temperatures and charge noise, respectively. Meissner-based magnetic levitation circumvents both sources of decoherence but requires cryogenic environments. Here we characterize a sub-mg ferromagnetic cube levitated in an alternating-current planar magnetic Paul trap at room temperature. We show behavior in line with the Mathieu equations and quality factors of up to 2500 for the librational modes. Besides technological sensing applications, this technique sets out a path for MHz librational modes in the micron-sized particle limit, allowing for magnetic coupling to superconducting circuits and spin-based quantum systems.",
+   "cats": "quant-ph"
+  },
+  {
+   "id": "1902.01282v1",
+   "date": "2019-02-04",
+   "title": "Theory for Cavity Cooling of Levitated Nanoparticles via Coherent Scattering: Master Equation Approach",
+   "abs": "We develop a theory for cavity cooling of the center-of-mass motion of a levitated nanoparticle through coherent scattering into an optical cavity. We analytically determine the full coupled Hamiltonian for the nanoparticle, cavity, and free electromagnetic field. By tracing out the latter, we obtain a Master Equation for the cavity and the center of mass motion, where the decoherence rates ascribed to recoil heating, gas pressure, and trap displacement noise are calculated explicitly. Then, we benchmark our model by reproducing published experimental results for three-dimensional cooling. Finally, we use our model to demonstrate the possibility of ground-state cooling along each of the three motional axes. Our work illustrates the potential of cavity-assisted coherent scattering to reach the quantum regime of levitated nanomechanics.",
+   "cats": "quant-ph,physics.optics"
+  }
+ ]
+}

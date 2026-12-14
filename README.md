@@ -21,6 +21,7 @@ Validado = rodou, com log. Não validado = registro de leitura, marcado.
 | 01 | [01-teste-piso-aceleracao-SPARC](01-teste-piso-aceleracao-SPARC.md) | **RESULTADO.** QMI de Gillot (2507.11524) refutada como descrição da RAR: piso rígido em 1,8e-11 excluído por 124 pontos a >3σ (pior 38σ); ajuste QMI perde para MOND por Δχ²=12 088 |
 | 02 | [02-triagem-candidatas](02-triagem-candidatas.md) | 289 papers triados: 11 passam nos quatro critérios, com fila ordenada e motivo de exclusão dos outros |
 | 03 | [03-espaco-g2-MI-vs-DM](03-espaco-g2-MI-vs-DM.md) | **RESULTADO.** Área zero em g2 (MI, 1710.03096) não se cumpre: 3,45σ interno→externo. Mas a assimetria com o teste invertido (1,48σ) mostra que o número é dominado por viés de extrapolação com 3 pontos internos. Kill criteria definido |
+| 04 | [04-loop-verificador-exato](04-loop-verificador-exato.md) | **RESULTADO.** Arquitetura gerador/verificador exato/loop com ilhas sobre códigos binários A(n,d). Certificador dual em aritmética racional: 41/41 válidos, 19/41 apertados, 0 violações. Delsarte de 1ª ordem é pior que a literatura publicada em 20/20 casos abertos. Loop evolutivo verifica tudo e alcança 20–54% do ótimo: o gargalo é o gerador, não o verificador |
 
 ## Tripé de validação (`scripts/tripe.py`)
 
@@ -60,6 +61,21 @@ sha256sum data/SPARC_Lelli2016c.mrt   # 9108994b12cc401b94a1768beca61c53ec354779
 python scripts/tripe.py
 # experimento 01
 python scripts/sparc_rar_test.py data/SPARC_Lelli2016c.mrt
+
+# experimento 04 — verificador exato e loop (numpy/scipy necessários)
+cd loop
+python delsarte.py                    # sanidades de Krawtchouk
+python test_delsarte.py               # 41 certificados vs tabela de Brouwer
+python probe_open.py                  # 20 intervalos abertos
+python evolve.py evolve_result.json 4 120
 ```
 
-Dependências: numpy. Nada de GPU para esta linha.
+Dependências: numpy, scipy (experimentos 01–04). Nada de GPU nesta linha.
+
+## Fonte externa citada
+
+Tabela de limites para códigos binários: A. E. Brouwer,
+"Table of general binary codes", `aeb.win.tue.nl/codes/binary-1.html`,
+consultada em 2026-12-14. É contra ela que `loop/test_delsarte.py` valida —
+e foi ela que revelou que o `A(8,4)=20` que eu tinha escrito de cabeça estava
+errado (é 16).

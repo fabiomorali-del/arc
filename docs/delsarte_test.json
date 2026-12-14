@@ -1,0 +1,799 @@
+{
+ "constructions": [
+  {
+   "name": "rep6_d6",
+   "n": 6,
+   "d": 6,
+   "valid": true,
+   "size": 2,
+   "min_distance": 6,
+   "reason": null
+  },
+  {
+   "name": "rep5_d4",
+   "n": 5,
+   "d": 4,
+   "valid": true,
+   "size": 2,
+   "min_distance": 5,
+   "reason": null
+  },
+  {
+   "name": "ham3_d3",
+   "n": 7,
+   "d": 3,
+   "valid": false,
+   "size": null,
+   "min_distance": null,
+   "reason": "palavras repetidas"
+  },
+  {
+   "name": "ham4_d3",
+   "n": 15,
+   "d": 3,
+   "valid": false,
+   "size": null,
+   "min_distance": null,
+   "reason": "palavras repetidas"
+  },
+  {
+   "name": "simplex3",
+   "n": 7,
+   "d": 4,
+   "valid": true,
+   "size": 8,
+   "min_distance": 4,
+   "reason": null
+  }
+ ],
+ "certificates": [
+  {
+   "n": 5,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=2)",
+   "bound": 4,
+   "bound_float": 4.0,
+   "known_A": 4,
+   "bound_exact": "4/1"
+  },
+  {
+   "n": 5,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=2)",
+   "bound": 4,
+   "bound_float": 2.6666666666666665,
+   "known_A": 2,
+   "bound_exact": "7/2"
+  },
+  {
+   "n": 6,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 8,
+   "bound_float": 8.0,
+   "known_A": 8,
+   "bound_exact": "8/1"
+  },
+  {
+   "n": 6,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=2)",
+   "bound": 4,
+   "bound_float": 4.0,
+   "known_A": 4,
+   "bound_exact": "4/1"
+  },
+  {
+   "n": 6,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 2,
+   "bound_float": 2.0,
+   "known_A": 2,
+   "bound_exact": "2/1"
+  },
+  {
+   "n": 7,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 16,
+   "bound_float": 16.0,
+   "known_A": 16,
+   "bound_exact": "16/1"
+  },
+  {
+   "n": 7,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 8,
+   "bound_float": 8.0,
+   "known_A": 8,
+   "bound_exact": "8/1"
+  },
+  {
+   "n": 7,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 3,
+   "bound_float": 2.4000000000000004,
+   "known_A": 2,
+   "bound_exact": "12/5"
+  },
+  {
+   "n": 8,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=12)",
+   "bound": 26,
+   "bound_float": 25.6,
+   "known_A": 20,
+   "bound_exact": "128/5"
+  },
+  {
+   "n": 8,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=60)",
+   "bound": 16,
+   "bound_float": 15.999999999999998,
+   "known_A": 16,
+   "bound_exact": "16/1"
+  },
+  {
+   "n": 8,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 3,
+   "bound_float": 3.0,
+   "known_A": 2,
+   "bound_exact": "3/1"
+  },
+  {
+   "n": 8,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 3,
+   "bound_float": 2.0,
+   "known_A": 2,
+   "bound_exact": "7/3"
+  },
+  {
+   "n": 9,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 43,
+   "bound_float": 42.66666666666666,
+   "known_A": 40,
+   "bound_exact": "128/3"
+  },
+  {
+   "n": 9,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=120)",
+   "bound": 26,
+   "bound_float": 25.599999999999998,
+   "known_A": 20,
+   "bound_exact": "128/5"
+  },
+  {
+   "n": 9,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=2)",
+   "bound": 6,
+   "bound_float": 4.0,
+   "known_A": 4,
+   "bound_exact": "11/2"
+  },
+  {
+   "n": 9,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 3,
+   "bound_float": 2.2857142857142856,
+   "known_A": 2,
+   "bound_exact": "5/2"
+  },
+  {
+   "n": 10,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=24)",
+   "bound": 86,
+   "bound_float": 85.33333333333336,
+   "known_A": 72,
+   "bound_exact": "256/3"
+  },
+  {
+   "n": 10,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=24)",
+   "bound": 43,
+   "bound_float": 42.666666666666664,
+   "known_A": 40,
+   "bound_exact": "128/3"
+  },
+  {
+   "n": 10,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=2)",
+   "bound": 6,
+   "bound_float": 6.0,
+   "known_A": 6,
+   "bound_exact": "6/1"
+  },
+  {
+   "n": 10,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=6)",
+   "bound": 3,
+   "bound_float": 2.6666666666666665,
+   "known_A": 2,
+   "bound_exact": "8/3"
+  },
+  {
+   "n": 11,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=24)",
+   "bound": 171,
+   "bound_float": 170.66666666666669,
+   "known_A": 144,
+   "bound_exact": "512/3"
+  },
+  {
+   "n": 11,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=100000)",
+   "bound": 86,
+   "bound_float": 85.33333333333336,
+   "known_A": 72,
+   "bound_exact": "256/3"
+  },
+  {
+   "n": 11,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=12)",
+   "bound": 12,
+   "bound_float": 12.0,
+   "known_A": 12,
+   "bound_exact": "12/1"
+  },
+  {
+   "n": 11,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=60)",
+   "bound": 4,
+   "bound_float": 3.1999999999999997,
+   "known_A": 2,
+   "bound_exact": "16/5"
+  },
+  {
+   "n": 12,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=24)",
+   "bound": 293,
+   "bound_float": 292.5714285714285,
+   "known_A": 256,
+   "bound_exact": "2048/7"
+  },
+  {
+   "n": 12,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=1000)",
+   "bound": 171,
+   "bound_float": 170.6666666666666,
+   "known_A": 144,
+   "bound_exact": "512/3"
+  },
+  {
+   "n": 12,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=1000)",
+   "bound": 24,
+   "bound_float": 24.0,
+   "known_A": 24,
+   "bound_exact": "24/1"
+  },
+  {
+   "n": 12,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=24)",
+   "bound": 4,
+   "bound_float": 4.0,
+   "known_A": 4,
+   "bound_exact": "4/1"
+  },
+  {
+   "n": 13,
+   "d": 3,
+   "ok": true,
+   "method": "rationalized(den<=12)",
+   "bound": 512,
+   "bound_float": 512.0,
+   "known_A": 256,
+   "bound_exact": "512/1"
+  },
+  {
+   "n": 13,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=1000)",
+   "bound": 293,
+   "bound_float": 292.5714285714286,
+   "known_A": 256,
+   "bound_exact": "2048/7"
+  },
+  {
+   "n": 13,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=1000)",
+   "bound": 40,
+   "bound_float": 40.0,
+   "known_A": 32,
+   "bound_exact": "40/1"
+  },
+  {
+   "n": 13,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=2)",
+   "bound": 8,
+   "bound_float": 5.333333333333333,
+   "known_A": 4,
+   "bound_exact": "15/2"
+  },
+  {
+   "n": 14,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=100000)",
+   "bound": 512,
+   "bound_float": 512.0000000000002,
+   "known_A": 512,
+   "bound_exact": "512/1"
+  },
+  {
+   "n": 14,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=120)",
+   "bound": 64,
+   "bound_float": 64.00000000000001,
+   "known_A": 64,
+   "bound_exact": "64/1"
+  },
+  {
+   "n": 14,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=2)",
+   "bound": 8,
+   "bound_float": 8.0,
+   "known_A": 8,
+   "bound_exact": "8/1"
+  },
+  {
+   "n": 15,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=1000)",
+   "bound": 1024,
+   "bound_float": 1024.0000000000005,
+   "known_A": 1024,
+   "bound_exact": "1024/1"
+  },
+  {
+   "n": 15,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=100000)",
+   "bound": 128,
+   "bound_float": 128.0,
+   "known_A": 128,
+   "bound_exact": "128/1"
+  },
+  {
+   "n": 15,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=24)",
+   "bound": 16,
+   "bound_float": 16.0,
+   "known_A": 16,
+   "bound_exact": "16/1"
+  },
+  {
+   "n": 16,
+   "d": 4,
+   "ok": true,
+   "method": "rationalized(den<=1000)",
+   "bound": 2048,
+   "bound_float": 2048.000000000007,
+   "known_A": 2048,
+   "bound_exact": "2048/1"
+  },
+  {
+   "n": 16,
+   "d": 6,
+   "ok": true,
+   "method": "rationalized(den<=100000)",
+   "bound": 256,
+   "bound_float": 256.0,
+   "known_A": 256,
+   "bound_exact": "256/1"
+  },
+  {
+   "n": 16,
+   "d": 8,
+   "ok": true,
+   "method": "rationalized(den<=60)",
+   "bound": 34,
+   "bound_float": 32.0,
+   "known_A": 32,
+   "bound_exact": "203/6"
+  }
+ ],
+ "violations": [],
+ "cases": [
+  {
+   "n": 5,
+   "d": 3,
+   "lb": 4,
+   "known_A": 4,
+   "ub": 4,
+   "gap": 0
+  },
+  {
+   "n": 5,
+   "d": 4,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 4,
+   "gap": 2
+  },
+  {
+   "n": 6,
+   "d": 3,
+   "lb": 8,
+   "known_A": 8,
+   "ub": 8,
+   "gap": 0
+  },
+  {
+   "n": 6,
+   "d": 4,
+   "lb": 4,
+   "known_A": 4,
+   "ub": 4,
+   "gap": 0
+  },
+  {
+   "n": 6,
+   "d": 6,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 2,
+   "gap": 0
+  },
+  {
+   "n": 7,
+   "d": 3,
+   "lb": 16,
+   "known_A": 16,
+   "ub": 16,
+   "gap": 0
+  },
+  {
+   "n": 7,
+   "d": 4,
+   "lb": 8,
+   "known_A": 8,
+   "ub": 8,
+   "gap": 0
+  },
+  {
+   "n": 7,
+   "d": 6,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 3,
+   "gap": 1
+  },
+  {
+   "n": 8,
+   "d": 3,
+   "lb": 20,
+   "known_A": 20,
+   "ub": 26,
+   "gap": 6
+  },
+  {
+   "n": 8,
+   "d": 4,
+   "lb": 16,
+   "known_A": 16,
+   "ub": 16,
+   "gap": 0
+  },
+  {
+   "n": 8,
+   "d": 6,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 3,
+   "gap": 1
+  },
+  {
+   "n": 8,
+   "d": 8,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 3,
+   "gap": 1
+  },
+  {
+   "n": 9,
+   "d": 3,
+   "lb": 40,
+   "known_A": 40,
+   "ub": 43,
+   "gap": 3
+  },
+  {
+   "n": 9,
+   "d": 4,
+   "lb": 20,
+   "known_A": 20,
+   "ub": 26,
+   "gap": 6
+  },
+  {
+   "n": 9,
+   "d": 6,
+   "lb": 4,
+   "known_A": 4,
+   "ub": 6,
+   "gap": 2
+  },
+  {
+   "n": 9,
+   "d": 8,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 3,
+   "gap": 1
+  },
+  {
+   "n": 10,
+   "d": 3,
+   "lb": 72,
+   "known_A": 72,
+   "ub": 86,
+   "gap": 14
+  },
+  {
+   "n": 10,
+   "d": 4,
+   "lb": 40,
+   "known_A": 40,
+   "ub": 43,
+   "gap": 3
+  },
+  {
+   "n": 10,
+   "d": 6,
+   "lb": 6,
+   "known_A": 6,
+   "ub": 6,
+   "gap": 0
+  },
+  {
+   "n": 10,
+   "d": 8,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 3,
+   "gap": 1
+  },
+  {
+   "n": 11,
+   "d": 3,
+   "lb": 144,
+   "known_A": 144,
+   "ub": 171,
+   "gap": 27
+  },
+  {
+   "n": 11,
+   "d": 4,
+   "lb": 72,
+   "known_A": 72,
+   "ub": 86,
+   "gap": 14
+  },
+  {
+   "n": 11,
+   "d": 6,
+   "lb": 12,
+   "known_A": 12,
+   "ub": 12,
+   "gap": 0
+  },
+  {
+   "n": 11,
+   "d": 8,
+   "lb": 2,
+   "known_A": 2,
+   "ub": 4,
+   "gap": 2
+  },
+  {
+   "n": 12,
+   "d": 3,
+   "lb": 256,
+   "known_A": 256,
+   "ub": 293,
+   "gap": 37
+  },
+  {
+   "n": 12,
+   "d": 4,
+   "lb": 144,
+   "known_A": 144,
+   "ub": 171,
+   "gap": 27
+  },
+  {
+   "n": 12,
+   "d": 6,
+   "lb": 24,
+   "known_A": 24,
+   "ub": 24,
+   "gap": 0
+  },
+  {
+   "n": 12,
+   "d": 8,
+   "lb": 4,
+   "known_A": 4,
+   "ub": 4,
+   "gap": 0
+  },
+  {
+   "n": 13,
+   "d": 3,
+   "lb": 256,
+   "known_A": 256,
+   "ub": 512,
+   "gap": 256
+  },
+  {
+   "n": 13,
+   "d": 4,
+   "lb": 256,
+   "known_A": 256,
+   "ub": 293,
+   "gap": 37
+  },
+  {
+   "n": 13,
+   "d": 6,
+   "lb": 32,
+   "known_A": 32,
+   "ub": 40,
+   "gap": 8
+  },
+  {
+   "n": 13,
+   "d": 8,
+   "lb": 4,
+   "known_A": 4,
+   "ub": 8,
+   "gap": 4
+  },
+  {
+   "n": 14,
+   "d": 4,
+   "lb": 512,
+   "known_A": 512,
+   "ub": 512,
+   "gap": 0
+  },
+  {
+   "n": 14,
+   "d": 6,
+   "lb": 64,
+   "known_A": 64,
+   "ub": 64,
+   "gap": 0
+  },
+  {
+   "n": 14,
+   "d": 8,
+   "lb": 8,
+   "known_A": 8,
+   "ub": 8,
+   "gap": 0
+  },
+  {
+   "n": 15,
+   "d": 4,
+   "lb": 1024,
+   "known_A": 1024,
+   "ub": 1024,
+   "gap": 0
+  },
+  {
+   "n": 15,
+   "d": 6,
+   "lb": 128,
+   "known_A": 128,
+   "ub": 128,
+   "gap": 0
+  },
+  {
+   "n": 15,
+   "d": 8,
+   "lb": 16,
+   "known_A": 16,
+   "ub": 16,
+   "gap": 0
+  },
+  {
+   "n": 16,
+   "d": 4,
+   "lb": 2048,
+   "known_A": 2048,
+   "ub": 2048,
+   "gap": 0
+  },
+  {
+   "n": 16,
+   "d": 6,
+   "lb": 256,
+   "known_A": 256,
+   "ub": 256,
+   "gap": 0
+  },
+  {
+   "n": 16,
+   "d": 8,
+   "lb": 32,
+   "known_A": 32,
+   "ub": 34,
+   "gap": 2
+  }
+ ],
+ "summary": {
+  "n_constructions": 5,
+  "n_certificates": 41,
+  "n_certified": 41,
+  "n_violations": 0,
+  "n_tight": 19
+ }
+}

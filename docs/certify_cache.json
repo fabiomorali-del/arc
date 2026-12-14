@@ -1,0 +1,142 @@
+{
+ "17,4": {
+  "ok": true,
+  "bound_int": 3641,
+  "bound_float": 3640.888888888901,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "17,6": {
+  "ok": true,
+  "bound_int": 426,
+  "bound_float": 425.55844155844153,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "18,4": {
+  "ok": true,
+  "bound_int": 6554,
+  "bound_float": 6553.600000000004,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "18,6": {
+  "ok": true,
+  "bound_int": 683,
+  "bound_float": 682.6666666666667,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "19,4": {
+  "ok": true,
+  "bound_int": 13108,
+  "bound_float": 13107.200000016626,
+  "method": "rationalized(den<=1000)",
+  "reason": null
+ },
+ "19,6": {
+  "ok": true,
+  "bound_int": 1290,
+  "bound_float": 1289.4814814814765,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "20,4": {
+  "ok": true,
+  "bound_int": 26215,
+  "bound_float": 26214.400000000413,
+  "method": "rationalized(den<=1000)",
+  "reason": null
+ },
+ "20,6": {
+  "ok": true,
+  "bound_int": 2374,
+  "bound_float": 2373.0793650793644,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "21,4": {
+  "ok": true,
+  "bound_int": 47663,
+  "bound_float": 47662.54545454643,
+  "method": "rationalized(den<=1000)",
+  "reason": null
+ },
+ "21,6": {
+  "ok": true,
+  "bound_int": 4444,
+  "bound_float": 4443.118644067733,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "21,10": {
+  "ok": true,
+  "bound_int": 64,
+  "bound_float": 64.00000000000006,
+  "method": "rationalized(den<=1000)",
+  "reason": null
+ },
+ "22,10": {
+  "ok": true,
+  "bound_int": 96,
+  "bound_float": 95.31914893617021,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "23,10": {
+  "ok": true,
+  "bound_int": 152,
+  "bound_float": 151.86440677966107,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "24,10": {
+  "ok": true,
+  "bound_int": 280,
+  "bound_float": 280.0,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "25,10": {
+  "ok": true,
+  "bound_int": 552,
+  "bound_float": 551.3846153846152,
+  "method": "exact_vertex",
+  "reason": null
+ },
+ "25,12": {
+  "ok": true,
+  "bound_int": 76,
+  "bound_float": 75.13043478260875,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "26,12": {
+  "ok": true,
+  "bound_int": 114,
+  "bound_float": 113.31147540983606,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "27,10": {
+  "ok": true,
+  "bound_int": 1766,
+  "bound_float": 1765.517241379313,
+  "method": "rationalized(den<=100000)",
+  "reason": null
+ },
+ "27,12": {
+  "ok": true,
+  "bound_int": 171,
+  "bound_float": 170.66666666666669,
+  "method": "rationalized(den<=1000)",
+  "reason": null
+ },
+ "28,12": {
+  "ok": true,
+  "bound_int": 288,
+  "bound_float": 287.9999999999999,
+  "method": "rationalized(den<=1000)",
+  "reason": null
+ }
+}

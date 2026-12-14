@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 docs/gillot_2507.11524.html
 *.err
+loop/__pycache__/
